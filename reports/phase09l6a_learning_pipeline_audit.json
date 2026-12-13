@@ -1,0 +1,3146 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "development_certificate_sha256": "3cef1f67acfed502ae1d5445db89db4fa98685d4e4e2df9e1f7b6a1dc933dcaf",
+  "profile_target_totals": {
+    "development": 39198,
+    "learning": 1574262,
+    "advanced": 31210644
+  },
+  "learning_targets": {
+    "currencies": 6,
+    "tax_rates": 4,
+    "fiscal_periods": 60,
+    "payment_methods": 4,
+    "exchange_rates": 7010,
+    "branches": 8,
+    "departments": 32,
+    "employees": 160,
+    "suppliers": 150,
+    "product_categories": 40,
+    "warehouses": 12,
+    "accounts": 90,
+    "expense_categories": 25,
+    "bank_accounts": 16,
+    "fixed_asset_categories": 10,
+    "customers": 10000,
+    "products": 1500,
+    "budget_versions": 5,
+    "budgets": 6000,
+    "fixed_assets": 300,
+    "loans": 15,
+    "loan_repayment_schedules": 180,
+    "sales_orders": 50000,
+    "sales_order_items": 150000,
+    "purchase_orders": 10000,
+    "purchase_order_items": 30000,
+    "inventory_balances": 10000,
+    "inventory_movements": 200000,
+    "customer_invoices": 45000,
+    "customer_invoice_items": 135000,
+    "customer_payments": 42000,
+    "customer_payment_allocations": 45000,
+    "customer_credit_notes": 2250,
+    "customer_credit_note_items": 4500,
+    "customer_credit_note_allocations": 2000,
+    "customer_refunds": 500,
+    "supplier_invoices": 9500,
+    "supplier_invoice_items": 28500,
+    "supplier_payments": 9000,
+    "supplier_payment_allocations": 9500,
+    "supplier_credit_notes": 475,
+    "supplier_credit_note_items": 950,
+    "supplier_credit_note_allocations": 400,
+    "supplier_refunds": 100,
+    "expenses": 10000,
+    "bank_transactions": 75000,
+    "bank_transfers": 500,
+    "bank_reconciliations": 960,
+    "bank_reconciliation_items": 75000,
+    "journal_entries": 150000,
+    "journal_entry_lines": 450000,
+    "fixed_asset_transactions": 2000,
+    "loan_transactions": 500
+  },
+  "scripts_inspected": 85,
+  "stages_needing_manual_portability_review": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+  ],
+  "missing_or_ambiguous_stages": [],
+  "processed_inputs": {
+    "retail_classified.csv": {
+      "exists": true,
+      "bytes": 200727284
+    },
+    "exchange_rates.csv": {
+      "exists": true,
+      "bytes": 565691
+    },
+    "fx_calendar_lookup.csv": {
+      "exists": true,
+      "bytes": 347010
+    }
+  },
+  "free_disk_bytes": 658136920064,
+  "script_inventory": [
+    {
+      "stage": 8,
+      "file": "08_generate_reference_data.py",
+      "sha256": "b4f5c28d21897dfcfd534e6b7049abc5136bb16be11061afd09dc71545deb410",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 23,
+          "literal": "development"
+        },
+        {
+          "line": 23,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 9,
+      "file": "09_generate_organisational_data.py",
+      "sha256": "6564718a9438511eca2c79aebd9d11f180eaa1e5752384daae963df12b5478c3",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 31,
+          "literal": "development"
+        },
+        {
+          "line": 31,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "file": "10_generate_commercial_data.py",
+      "sha256": "c8dfd8947018d7d28a911a64eb9cde6c1341983a6722854059dc92d05ae211b0",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 44,
+          "literal": "development"
+        },
+        {
+          "line": 44,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 11,
+      "file": "11_generate_accounting_foundation.py",
+      "sha256": "1756f01c9c63b36eda52a6bca7c1085b83643313cb5369c0999709d6fcf2e8e7",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 42,
+          "literal": "development"
+        },
+        {
+          "line": 42,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 12,
+      "file": "12_generate_opening_balances.py",
+      "sha256": "acaaf8905cfd42c6e28ab8ad1e602b45659d991df9dbfe1d38e44281398a84be",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 66,
+          "literal": "development"
+        },
+        {
+          "line": 66,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 13,
+      "file": "13_generate_procurement.py",
+      "sha256": "260f2d29e999e8d4d96ac7bb99b2ac521a5670f0b8342762ce37d27ea5a919d1",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 64,
+          "literal": "development"
+        },
+        {
+          "line": 64,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 14,
+      "file": "14_generate_sales.py",
+      "sha256": "2e57958bf9c07c245fb504252e27586be59f16295ba13f5adb88a818efadcede",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 71,
+          "literal": "development"
+        },
+        {
+          "line": 71,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 15,
+      "file": "15_generate_inventory.py",
+      "sha256": "ad17a8242c570cde4a4a83646aa35704161c113a70b38a8dc99d4acc1bb10c75",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 73,
+          "literal": "development"
+        },
+        {
+          "line": 73,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 16,
+      "file": "16_generate_customer_invoices.py",
+      "sha256": "5e2a426d9187fbb7f7f99c1611ec0403b4f1549a103d0f6b09484a77b083c88f",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 59,
+          "literal": "development"
+        },
+        {
+          "line": 59,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 17,
+      "file": "17_generate_customer_payments.py",
+      "sha256": "b95457f34f15f92dc11ec71c9069fcef8e1e902dc8705f4a9037f2c21f741353",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 76,
+          "literal": "development"
+        },
+        {
+          "line": 76,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 18,
+      "file": "18_generate_supplier_invoices.py",
+      "sha256": "c4efa565830222b9fde3adc211a04a45d40a6cb2046220e4ff83efd4922956ce",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 66,
+          "literal": "development"
+        },
+        {
+          "line": 66,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 19,
+      "file": "19_generate_supplier_payments.py",
+      "sha256": "32c49a9fb0ce93247a889a42a735715a9060a07dcc472034a2cb360a89d1aeb3",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 72,
+          "literal": "development"
+        },
+        {
+          "line": 72,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 20,
+      "file": "20_generate_credit_notes_refunds.py",
+      "sha256": "2a31b996d367b41b5191bc3e05f162843226bf3005b17d619ee7a492eac23729",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 92,
+          "literal": "development"
+        },
+        {
+          "line": 92,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 21,
+      "file": "21_generate_expenses.py",
+      "sha256": "d46a5ad54d76a24907096b77c283db3a57626d1216a2c4a78eff94bbf333d706",
+      "development_literal_count": 3,
+      "review_locations": [
+        {
+          "line": 21,
+          "literal": "Professional development"
+        },
+        {
+          "line": 67,
+          "literal": "development"
+        },
+        {
+          "line": 67,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 22,
+      "file": "22_generate_bank_transactions.py",
+      "sha256": "6e3536e2aeac0ae93cca12138354a347f9345053cc4bb5905f4a8933ada0cbe2",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 57,
+          "literal": "development"
+        },
+        {
+          "line": 57,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 23,
+      "file": "23_generate_bank_transfers.py",
+      "sha256": "ab10b85b61e473578d3e64abcb76a520da6e684efd8b953d545429014cdfc6df",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 61,
+          "literal": "development"
+        },
+        {
+          "line": 61,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 24,
+      "file": "24_generate_bank_reconciliations.py",
+      "sha256": "18f94d815306b7afbb8a42ca38747fa1d2b5df441a879b5431bab289a4947b43",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 64,
+          "literal": "development"
+        },
+        {
+          "line": 64,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "file": "25_generate_fixed_assets.py",
+      "sha256": "ed864330f1f693d3d604a18b1c4267c37febcf43585b6ecb1bfc0de4bb0a4b3a",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 67,
+          "literal": "development"
+        },
+        {
+          "line": 67,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 26,
+      "file": "26_generate_loans.py",
+      "sha256": "7f561dcf2446c44094bf7f223c08f4949afded9d9566bc44dc7a535d862b61bf",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 68,
+          "literal": "development"
+        },
+        {
+          "line": 68,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 27,
+      "file": "27_generate_general_ledger.py",
+      "sha256": "9016f6c64dddb5c5df72726b8bad602529ea77446aa03b2330cce44e0486d298",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 100,
+          "literal": "development"
+        },
+        {
+          "line": 100,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 28,
+      "file": "28_generate_budgets.py",
+      "sha256": "beb9ef2d40cd9993784b1a245d72fc51b7f0ed7e9fc09a597d44a72004cad72b",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 71,
+          "literal": "development"
+        },
+        {
+          "line": 71,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 29,
+      "file": "29_integrate_bank_transactions.py",
+      "sha256": "8a9c2c81f95ac28697aaae5b480a13b04ca449e9b0b172fc426935a6fc3bba02",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 60,
+          "literal": "development"
+        },
+        {
+          "line": 60,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "file": "30_integrate_bank_reconciliations.py",
+      "sha256": "8aad22249c2bcb6dce94b3606a1918fc869bc5379255f741830f1bee4a3fb691",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 79,
+          "literal": "development"
+        },
+        {
+          "line": 79,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 31,
+      "file": "31_reconcile_financial_subledgers.py",
+      "sha256": "487b7dfb51e749ff70aef05b511f0c45642164eb28aff49b184d6fa0c6091e53",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 77,
+          "literal": "development"
+        },
+        {
+          "line": 77,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 32,
+      "file": "32_build_dataset_manifest.py",
+      "sha256": "f6308d7effb98616cafb3f25c33d0983b268af4677936527c8ea5158ecab38d3",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 99,
+          "literal": "development"
+        },
+        {
+          "line": 99,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 33,
+      "file": "33_validate_integrated_financial_dataset.py",
+      "sha256": "abb230b6902dde84bcc33236e72ac8c9a2229b303e654518285496a9c9f26318",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 58,
+          "literal": "development"
+        },
+        {
+          "line": 58,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 34,
+      "file": "34_run_generation_pipeline.py",
+      "sha256": "98e88441e5e4e3303fee40bfe4bd1c906a215cfb7d5adc22c9cc7e95dfd17fd8",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 122,
+          "literal": "development"
+        },
+        {
+          "line": 122,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 35,
+      "file": "35_validate_pipeline_reproducibility.py",
+      "sha256": "feade3598b3eeaabd8c2dfeaa53ae9a6992c048988f7789c4836c948263d837d",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 96,
+          "literal": "development"
+        },
+        {
+          "line": 96,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 36,
+      "file": "36_test_pipeline_failure_scenarios.py",
+      "sha256": "687332d28e03bd6b37d35477314d9a36f980bf1899fdda3387c4b6c69acbd092",
+      "development_literal_count": 10,
+      "review_locations": [
+        {
+          "line": 1,
+          "literal": "Development-only mutation tests against isolated copies; never edit live CSVs."
+        },
+        {
+          "line": 15,
+          "literal": "development"
+        },
+        {
+          "line": 15,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 17,
+          "literal": "phase09k3_development_negative_testing.json"
+        },
+        {
+          "line": 20,
+          "literal": "_development_"
+        },
+        {
+          "line": 26,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 29,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 59,
+          "literal": "data/generated/development/reference/manifest.json"
+        },
+        {
+          "line": 110,
+          "literal": "development"
+        },
+        {
+          "line": 110,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 37,
+      "file": "37_analyse_dataset_business_realism.py",
+      "sha256": "baf58d4af6219e08ad1f0baad38a281e6a757e45b30f348d49f5ace22e41fd3e",
+      "development_literal_count": 4,
+      "review_locations": [
+        {
+          "line": 1,
+          "literal": "Read-only development diagnostics; warnings are not accounting failures."
+        },
+        {
+          "line": 61,
+          "literal": "Descriptive development diagnostics; GBP-only invoice and allocation calculations; draft snapshots; heuristic warnings not industry benchmarks; turnover uses opening/closing averag"
+        },
+        {
+          "line": 66,
+          "literal": "development"
+        },
+        {
+          "line": 66,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 38,
+      "file": "38_validate_accounting_event_traceability.py",
+      "sha256": "fe67332afc2e1b76a822fa299162b4a6a5f29c2538e3a88931b033bfc8f2b28d",
+      "development_literal_count": 3,
+      "review_locations": [
+        {
+          "line": 1,
+          "literal": "Read-only event-to-draft-GL traceability for the GBP development dataset."
+        },
+        {
+          "line": 88,
+          "literal": "development"
+        },
+        {
+          "line": 88,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 39,
+      "file": "39_validate_inventory_costing_replay.py",
+      "sha256": "8527586170b745d377a3080b125ad15c6bf64970d6ba49c30aca433184d27918",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 79,
+          "literal": "development"
+        },
+        {
+          "line": 79,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 40,
+      "file": "40_validate_extended_financial_controls.py",
+      "sha256": "2f0f35f6da6d69809196d84eb74476e4f21920f7e1b4862cef39823cfe2e8e6b",
+      "development_literal_count": 3,
+      "review_locations": [
+        {
+          "line": 1,
+          "literal": "Development-only independent document, bank, asset and loan checks."
+        },
+        {
+          "line": 92,
+          "literal": "development"
+        },
+        {
+          "line": 92,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 41,
+      "file": "41_validate_semantic_mapping.py",
+      "sha256": "1071447acfe6f1ea191c8d3fb3f7d7c25bd3088437bb4326642580bcd50ce926",
+      "development_literal_count": 2,
+      "review_locations": [
+        {
+          "line": 82,
+          "literal": "development"
+        },
+        {
+          "line": 82,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 42,
+      "file": "42_validate_development_readiness.py",
+      "sha256": "0e76abf4ba3fe668eabb17da6fbc4e24bd9b444a570ace2decb810c39c58d0ea",
+      "development_literal_count": 4,
+      "review_locations": [
+        {
+          "line": 1,
+          "literal": "Consolidate development evidence; never certify database load readiness."
+        },
+        {
+          "line": 14,
+          "literal": "_development_readiness.json"
+        },
+        {
+          "line": 72,
+          "literal": "development"
+        },
+        {
+          "line": 72,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 43,
+      "file": "43_configure_business_calibration.py",
+      "sha256": "c09772c6f5122274a1190ec9e6a5a95f9a179620a1c03de19d28558ddf28808c",
+      "development_literal_count": 15,
+      "review_locations": [
+        {
+          "line": 1,
+          "literal": "Preserve the validated development baseline and propose calibration targets.\nNo active generator or configuration is modified.\n"
+        },
+        {
+          "line": 30,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 34,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 37,
+          "literal": "phase09k6_development_development_readiness.json"
+        },
+        {
+          "line": 39,
+          "literal": "development_validation_gate_pass"
+        },
+        {
+          "line": 41,
+          "literal": "development"
+        },
+        {
+          "line": 46,
+          "literal": "phase09k5d_development_field_coverage.csv"
+        },
+        {
+          "line": 51,
+          "literal": "phase09k5d_development_semantic_mapping_validation.json"
+        },
+        {
+          "line": 52,
+          "literal": "phase09k5d_development_field_coverage.csv"
+        },
+        {
+          "line": 62,
+          "literal": "data/generated_archive/development"
+        },
+        {
+          "line": 68,
+          "literal": "data/generated/development/"
+        },
+        {
+          "line": 89,
+          "literal": "development"
+        },
+        {
+          "line": 90,
+          "literal": "phase09l1_development_business_calibration.json"
+        },
+        {
+          "line": 97,
+          "literal": "development"
+        },
+        {
+          "line": 97,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 44,
+      "file": "44_generate_demand_plan.py",
+      "sha256": "5c1785441a548b28ba94272e1e5e3b1dc9829eaa9ab7f114bec453bb00633c01",
+      "development_literal_count": 10,
+      "review_locations": [
+        {
+          "line": 32,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 34,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 34,
+          "literal": "config/development.json"
+        },
+        {
+          "line": 34,
+          "literal": "phase09l1_development_business_calibration.json"
+        },
+        {
+          "line": 35,
+          "literal": "development"
+        },
+        {
+          "line": 42,
+          "literal": "data/calibration/development/demand_plan"
+        },
+        {
+          "line": 50,
+          "literal": "development"
+        },
+        {
+          "line": 52,
+          "literal": "phase09l2a_development_demand_plan.json"
+        },
+        {
+          "line": 55,
+          "literal": "development"
+        },
+        {
+          "line": 55,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 45,
+      "file": "45_simulate_inventory_replenishment.py",
+      "sha256": "a8a2c66058b90eafe5e41f5607141a554d8cfd3fc81a2120f2c04aa4a11b14a2",
+      "development_literal_count": 9,
+      "review_locations": [
+        {
+          "line": 43,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 45,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 45,
+          "literal": "data/calibration/development/demand_plan"
+        },
+        {
+          "line": 45,
+          "literal": "phase09l2a_development_demand_plan.json"
+        },
+        {
+          "line": 45,
+          "literal": "config/development.json"
+        },
+        {
+          "line": 61,
+          "literal": "development"
+        },
+        {
+          "line": 63,
+          "literal": "phase09l2b_development_replenishment_simulation.json"
+        },
+        {
+          "line": 66,
+          "literal": "development"
+        },
+        {
+          "line": 66,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 46,
+      "file": "46_optimise_replenishment_policy.py",
+      "sha256": "82ebe7e95139fd4b590a21636a0bb1784aef458d63c9ecefe466acb7cec98178",
+      "development_literal_count": 10,
+      "review_locations": [
+        {
+          "line": 10,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 12,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 13,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 15,
+          "literal": "phase09l2a_development_demand_plan.json"
+        },
+        {
+          "line": 15,
+          "literal": "phase09l2b_development_replenishment_simulation.json"
+        },
+        {
+          "line": 23,
+          "literal": "config/development.json"
+        },
+        {
+          "line": 65,
+          "literal": "development"
+        },
+        {
+          "line": 67,
+          "literal": "phase09l2b1_development_replenishment_optimisation.json"
+        },
+        {
+          "line": 70,
+          "literal": "development"
+        },
+        {
+          "line": 70,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 47,
+      "file": "47_calibrate_demand_density.py",
+      "sha256": "93d9d5a4e3b1e53acb4f5b68ccde73d9052751e360c04c8ac207f426593bbb42",
+      "development_literal_count": 11,
+      "review_locations": [
+        {
+          "line": 38,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 40,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 40,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 40,
+          "literal": "config/development.json"
+        },
+        {
+          "line": 45,
+          "literal": "phase09l2a_development_demand_plan.json"
+        },
+        {
+          "line": 45,
+          "literal": "phase09l2b1_development_replenishment_optimisation.json"
+        },
+        {
+          "line": 58,
+          "literal": "candidate_development.json"
+        },
+        {
+          "line": 60,
+          "literal": "development"
+        },
+        {
+          "line": 62,
+          "literal": "phase09l2b2_development_density_calibration.json"
+        },
+        {
+          "line": 65,
+          "literal": "development"
+        },
+        {
+          "line": 65,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 48,
+      "file": "48_validate_calibrated_operational_plan.py",
+      "sha256": "d77acb52f4b1d26c01199323fe881acc4cee1e0d9ac973634fbf1901346bdf8e",
+      "development_literal_count": 9,
+      "review_locations": [
+        {
+          "line": 9,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 11,
+          "literal": "phase09l2c_development_operational_plan_validation.json"
+        },
+        {
+          "line": 12,
+          "literal": "data/calibration/development/density_calibration"
+        },
+        {
+          "line": 12,
+          "literal": "phase09l2b2_development_density_calibration.json"
+        },
+        {
+          "line": 12,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 20,
+          "literal": "candidate_development.json"
+        },
+        {
+          "line": 32,
+          "literal": "development"
+        },
+        {
+          "line": 36,
+          "literal": "development"
+        },
+        {
+          "line": 36,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 49,
+      "file": "49_integrate_calibrated_generators.py",
+      "sha256": "144ef7c8eb3005d08c521db9e73ad4dea2df55d0e0f518696314caf851928e8c",
+      "development_literal_count": 18,
+      "review_locations": [
+        {
+          "line": 20,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 22,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 22,
+          "literal": "data/calibration/development/density_calibration"
+        },
+        {
+          "line": 22,
+          "literal": "phase09l2c_development_operational_plan_validation.json"
+        },
+        {
+          "line": 28,
+          "literal": "candidate_development.json"
+        },
+        {
+          "line": 31,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 31,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 31,
+          "literal": "config/development.json"
+        },
+        {
+          "line": 58,
+          "literal": "development"
+        },
+        {
+          "line": 65,
+          "literal": "development-calibrated-procurement"
+        },
+        {
+          "line": 69,
+          "literal": "development"
+        },
+        {
+          "line": 82,
+          "literal": "development-calibrated-sales"
+        },
+        {
+          "line": 84,
+          "literal": "development"
+        },
+        {
+          "line": 84,
+          "literal": "development"
+        },
+        {
+          "line": 89,
+          "literal": "development"
+        },
+        {
+          "line": 90,
+          "literal": "phase09l2c2_development_operational_integration.json"
+        },
+        {
+          "line": 93,
+          "literal": "development"
+        },
+        {
+          "line": 93,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 50,
+      "file": "50_regenerate_calibrated_financials.py",
+      "sha256": "9590caba248402a3bf619d0296550dea9d8b9020406301c03da174b9679be11f",
+      "development_literal_count": 13,
+      "review_locations": [
+        {
+          "line": 16,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 18,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 18,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 18,
+          "literal": "phase09l2c2_development_operational_integration.json"
+        },
+        {
+          "line": 26,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 26,
+          "literal": "development"
+        },
+        {
+          "line": 27,
+          "literal": "phase09l2c3_development_financial_regeneration.json"
+        },
+        {
+          "line": 30,
+          "literal": "development"
+        },
+        {
+          "line": 32,
+          "literal": "development"
+        },
+        {
+          "line": 33,
+          "literal": "development"
+        },
+        {
+          "line": 34,
+          "literal": "development"
+        },
+        {
+          "line": 46,
+          "literal": "development"
+        },
+        {
+          "line": 46,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 51,
+      "file": "51_analyse_calibrated_financial_realism.py",
+      "sha256": "b1836d76548fbbc48cb3d31b026d4ab658b36af6733e9d32de83115ccc296794",
+      "development_literal_count": 9,
+      "review_locations": [
+        {
+          "line": 16,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 18,
+          "literal": "phase09l2c3_development_financial_regeneration.json"
+        },
+        {
+          "line": 18,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 21,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 30,
+          "literal": "config/development.json"
+        },
+        {
+          "line": 50,
+          "literal": "development"
+        },
+        {
+          "line": 52,
+          "literal": "phase09l3_development_financial_realism.json"
+        },
+        {
+          "line": 55,
+          "literal": "development"
+        },
+        {
+          "line": 55,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 52,
+      "file": "52_calibrate_opening_capital.py",
+      "sha256": "fb415c4001244915cda593a88d54a40495e4610c3ce531fe8e6530b9e8c8d5eb",
+      "development_literal_count": 9,
+      "review_locations": [
+        {
+          "line": 30,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 32,
+          "literal": "phase09l2c3_development_financial_regeneration.json"
+        },
+        {
+          "line": 32,
+          "literal": "phase09l3_development_financial_realism.json"
+        },
+        {
+          "line": 33,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 36,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 48,
+          "literal": "development"
+        },
+        {
+          "line": 50,
+          "literal": "phase09l3a_development_opening_capital.json"
+        },
+        {
+          "line": 53,
+          "literal": "development"
+        },
+        {
+          "line": 53,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 53,
+      "file": "53_integrate_opening_capital.py",
+      "sha256": "4f7b10257fc15a09f7b00b0d4e7e5063e7e7c3aaf2773a56a80cfe9031350a48",
+      "development_literal_count": 20,
+      "review_locations": [
+        {
+          "line": 54,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 57,
+          "literal": "development"
+        },
+        {
+          "line": 57,
+          "literal": "config/development.json"
+        },
+        {
+          "line": 100,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 102,
+          "literal": "phase09l2c3_development_financial_regeneration.json"
+        },
+        {
+          "line": 102,
+          "literal": "phase09l3a_development_opening_capital.json"
+        },
+        {
+          "line": 102,
+          "literal": "phase09l2c2_development_operational_integration.json"
+        },
+        {
+          "line": 103,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 103,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 107,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 119,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 119,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 119,
+          "literal": "development"
+        },
+        {
+          "line": 145,
+          "literal": "development"
+        },
+        {
+          "line": 150,
+          "literal": "development"
+        },
+        {
+          "line": 152,
+          "literal": "development"
+        },
+        {
+          "line": 153,
+          "literal": "development"
+        },
+        {
+          "line": 155,
+          "literal": "development"
+        },
+        {
+          "line": 168,
+          "literal": "development"
+        },
+        {
+          "line": 168,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 54,
+      "file": "54_validate_fx_readiness.py",
+      "sha256": "b8d20665a0af805a42788c19df9d8588dfa66098d0060a7de308dfae44d11bd2",
+      "development_literal_count": 9,
+      "review_locations": [
+        {
+          "line": 40,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 41,
+          "literal": "phase09l4a_development_fx_readiness.json"
+        },
+        {
+          "line": 41,
+          "literal": "development"
+        },
+        {
+          "line": 43,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 43,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 46,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 51,
+          "literal": "config/development.json"
+        },
+        {
+          "line": 63,
+          "literal": "development"
+        },
+        {
+          "line": 63,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "file": "55_plan_fx_order_pricing.py",
+      "sha256": "60ef14990f7c89e55aa68acedb9dd81752944b2f18f0e81308bfc18e5c5abc20",
+      "development_literal_count": 10,
+      "review_locations": [
+        {
+          "line": 38,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 40,
+          "literal": "phase09l4a_development_fx_readiness.json"
+        },
+        {
+          "line": 40,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 40,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 42,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 51,
+          "literal": "config/development.json"
+        },
+        {
+          "line": 60,
+          "literal": "development"
+        },
+        {
+          "line": 60,
+          "literal": "phase09l4b_development_fx_pricing_plan.json"
+        },
+        {
+          "line": 63,
+          "literal": "development"
+        },
+        {
+          "line": 63,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 56,
+      "file": "56_plan_fx_settlements.py",
+      "sha256": "8cf56270cbd58e59b19b5d228584ee63b6eebaa17a21e8d6619cdc8508c615d5",
+      "development_literal_count": 9,
+      "review_locations": [
+        {
+          "line": 44,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 46,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 46,
+          "literal": "phase09l4b_development_fx_pricing_plan.json"
+        },
+        {
+          "line": 46,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 46,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 65,
+          "literal": "development"
+        },
+        {
+          "line": 65,
+          "literal": "phase09l4c_development_fx_settlement_plan.json"
+        },
+        {
+          "line": 68,
+          "literal": "development"
+        },
+        {
+          "line": 68,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 57,
+      "file": "57_plan_fx_cashflows.py",
+      "sha256": "e5a7cd70b15fdf39ceb19ecf7d1a36b0499b6370dbb1a96647f97813c179daaf",
+      "development_literal_count": 10,
+      "review_locations": [
+        {
+          "line": 34,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 36,
+          "literal": "phase09l4c_development_fx_settlement_plan.json"
+        },
+        {
+          "line": 36,
+          "literal": "phase09l4b_development_fx_pricing_plan.json"
+        },
+        {
+          "line": 36,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 36,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 41,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 56,
+          "literal": "development"
+        },
+        {
+          "line": 56,
+          "literal": "phase09l4c2_development_fx_cashflow_plan.json"
+        },
+        {
+          "line": 59,
+          "literal": "development"
+        },
+        {
+          "line": 59,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 58,
+      "file": "58_plan_fx_bank_funding.py",
+      "sha256": "062137911b5019fd4479bc890f9865f995f56170bbc5bb3fc6641480a0415b6e",
+      "development_literal_count": 9,
+      "review_locations": [
+        {
+          "line": 30,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 32,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 32,
+          "literal": "phase09l4c2_development_fx_cashflow_plan.json"
+        },
+        {
+          "line": 32,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 35,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 46,
+          "literal": "development"
+        },
+        {
+          "line": 47,
+          "literal": "phase09l4c3_development_fx_bank_funding.json"
+        },
+        {
+          "line": 50,
+          "literal": "development"
+        },
+        {
+          "line": 50,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 59,
+      "file": "59_reprice_fx_invoice_lines.py",
+      "sha256": "45f76c2e5d6adb4e19eda5bf8f646cfd1c773e740c4687007b75595ced11bb12",
+      "development_literal_count": 12,
+      "review_locations": [
+        {
+          "line": 29,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 31,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 31,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 31,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 35,
+          "literal": "4b_development_fx_pricing_plan"
+        },
+        {
+          "line": 35,
+          "literal": "4c_development_fx_settlement_plan"
+        },
+        {
+          "line": 35,
+          "literal": "4c2_development_fx_cashflow_plan"
+        },
+        {
+          "line": 35,
+          "literal": "4c3_development_fx_bank_funding"
+        },
+        {
+          "line": 54,
+          "literal": "development"
+        },
+        {
+          "line": 54,
+          "literal": "phase09l4d1_development_fx_invoice_lines.json"
+        },
+        {
+          "line": 57,
+          "literal": "development"
+        },
+        {
+          "line": 57,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "file": "60_plan_fx_subledger.py",
+      "sha256": "08fcc9d5fbea8c6bbfc7f66fdad674f6f860e84f588b1345ae111a53d8c8f072",
+      "development_literal_count": 9,
+      "review_locations": [
+        {
+          "line": 40,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 42,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 42,
+          "literal": "phase09l4d1_development_fx_invoice_lines.json"
+        },
+        {
+          "line": 42,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 42,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 55,
+          "literal": "development"
+        },
+        {
+          "line": 55,
+          "literal": "phase09l4d2_development_fx_subledger_plan.json"
+        },
+        {
+          "line": 58,
+          "literal": "development"
+        },
+        {
+          "line": 58,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 61,
+      "file": "61_revalue_fx_cashflows.py",
+      "sha256": "e5e492f9e6a34fcb319dcf4f8e91d20025f36b166d5854dc4446894e2f622792",
+      "development_literal_count": 12,
+      "review_locations": [
+        {
+          "line": 28,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 30,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 30,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 30,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 38,
+          "literal": "4d2_development_fx_subledger_plan"
+        },
+        {
+          "line": 38,
+          "literal": "4d1_development_fx_invoice_lines"
+        },
+        {
+          "line": 38,
+          "literal": "4c3_development_fx_bank_funding"
+        },
+        {
+          "line": 38,
+          "literal": "4c2_development_fx_cashflow_plan"
+        },
+        {
+          "line": 53,
+          "literal": "development"
+        },
+        {
+          "line": 53,
+          "literal": "phase09l4d3_development_fx_revalued_cashflows.json"
+        },
+        {
+          "line": 56,
+          "literal": "development"
+        },
+        {
+          "line": 56,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 62,
+      "file": "62_integrate_fx_commercial_documents.py",
+      "sha256": "e7b08ebc4ceb3fb4cf852da3349fa4bc95c811928a571d068e1c6bf23139e942",
+      "development_literal_count": 12,
+      "review_locations": [
+        {
+          "line": 21,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 23,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 23,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 23,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 31,
+          "literal": "4b_development_fx_pricing_plan"
+        },
+        {
+          "line": 31,
+          "literal": "4d1_development_fx_invoice_lines"
+        },
+        {
+          "line": 31,
+          "literal": "4d2_development_fx_subledger_plan"
+        },
+        {
+          "line": 31,
+          "literal": "4d3_development_fx_revalued_cashflows"
+        },
+        {
+          "line": 48,
+          "literal": "development"
+        },
+        {
+          "line": 48,
+          "literal": "phase09l4d4_development_fx_commercial_integration.json"
+        },
+        {
+          "line": 51,
+          "literal": "development"
+        },
+        {
+          "line": 51,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 63,
+      "file": "63_integrate_fx_subledgers.py",
+      "sha256": "0fe1311d907e43fab80be20c1e7d817f3d01615634dba07946de41b0b65f127a",
+      "development_literal_count": 11,
+      "review_locations": [
+        {
+          "line": 15,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 17,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 17,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 17,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 25,
+          "literal": "4d4_development_fx_commercial_integration"
+        },
+        {
+          "line": 25,
+          "literal": "4d2_development_fx_subledger_plan"
+        },
+        {
+          "line": 25,
+          "literal": "4d3_development_fx_revalued_cashflows"
+        },
+        {
+          "line": 69,
+          "literal": "development"
+        },
+        {
+          "line": 69,
+          "literal": "phase09l4d5_development_fx_subledger_integration.json"
+        },
+        {
+          "line": 72,
+          "literal": "development"
+        },
+        {
+          "line": 72,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 64,
+      "file": "64_integrate_fx_bank_transactions.py",
+      "sha256": "56f51f7d5daaae48a665b82afb82bf07aefa0082caf67be2e18f43fea2638f86",
+      "development_literal_count": 9,
+      "review_locations": [
+        {
+          "line": 38,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 40,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 40,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 40,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 43,
+          "literal": "phase09l4d5_development_fx_subledger_integration.json"
+        },
+        {
+          "line": 68,
+          "literal": "development"
+        },
+        {
+          "line": 68,
+          "literal": "phase09l4d6_development_fx_bank_integration.json"
+        },
+        {
+          "line": 71,
+          "literal": "development"
+        },
+        {
+          "line": 71,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 65,
+      "file": "65_integrate_fx_inventory.py",
+      "sha256": "9280e9b77581a06caa11015b4a72ec9013150a95a73a2ede75720bf3c37b6f22",
+      "development_literal_count": 12,
+      "review_locations": [
+        {
+          "line": 27,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 29,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 29,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 29,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 37,
+          "literal": "4d4_development_fx_commercial_integration"
+        },
+        {
+          "line": 37,
+          "literal": "4d5_development_fx_subledger_integration"
+        },
+        {
+          "line": 37,
+          "literal": "4d6_development_fx_bank_integration"
+        },
+        {
+          "line": 41,
+          "literal": "data/generated/development/procurement"
+        },
+        {
+          "line": 51,
+          "literal": "development"
+        },
+        {
+          "line": 51,
+          "literal": "phase09l4d7_development_fx_inventory_integration.json"
+        },
+        {
+          "line": 54,
+          "literal": "development"
+        },
+        {
+          "line": 54,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 66,
+      "file": "66_reconcile_fx_procurement.py",
+      "sha256": "6a13f9f034d55a28c5661be142c64a92a3b7799f33a00974583e1f8766d34282",
+      "development_literal_count": 10,
+      "review_locations": [
+        {
+          "line": 24,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 26,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 26,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 26,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 34,
+          "literal": "4d4_development_fx_commercial_integration"
+        },
+        {
+          "line": 34,
+          "literal": "4d7_development_fx_inventory_integration"
+        },
+        {
+          "line": 37,
+          "literal": "development"
+        },
+        {
+          "line": 37,
+          "literal": "phase09l4d8_development_fx_procurement_reconciliation.json"
+        },
+        {
+          "line": 40,
+          "literal": "development"
+        },
+        {
+          "line": 40,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 67,
+      "file": "67_plan_realised_fx.py",
+      "sha256": "67fd2a67b0deae0d82405880b3948ca56ab8afeeb71abff55ae3512128d8cd56",
+      "development_literal_count": 12,
+      "review_locations": [
+        {
+          "line": 35,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 37,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 37,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 37,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 45,
+          "literal": "4d4_development_fx_commercial_integration"
+        },
+        {
+          "line": 45,
+          "literal": "4d5_development_fx_subledger_integration"
+        },
+        {
+          "line": 45,
+          "literal": "4d6_development_fx_bank_integration"
+        },
+        {
+          "line": 45,
+          "literal": "4d8_development_fx_procurement_reconciliation"
+        },
+        {
+          "line": 56,
+          "literal": "development"
+        },
+        {
+          "line": 56,
+          "literal": "phase09l4d9_development_fx_realised_bridge.json"
+        },
+        {
+          "line": 59,
+          "literal": "development"
+        },
+        {
+          "line": 59,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 68,
+      "file": "68_plan_fx_revaluation.py",
+      "sha256": "d77a7a1888d67a8af5b300e67e868a416407231b07af2d1c75c03d7550bafc2f",
+      "development_literal_count": 11,
+      "review_locations": [
+        {
+          "line": 18,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 20,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 20,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 20,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 28,
+          "literal": "4d6_development_fx_bank_integration"
+        },
+        {
+          "line": 28,
+          "literal": "4d9_development_fx_realised_bridge"
+        },
+        {
+          "line": 29,
+          "literal": "config/development.json"
+        },
+        {
+          "line": 53,
+          "literal": "development"
+        },
+        {
+          "line": 54,
+          "literal": "phase09l4d10_development_fx_revaluation.json"
+        },
+        {
+          "line": 57,
+          "literal": "development"
+        },
+        {
+          "line": 57,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 69,
+      "file": "69_plan_bank_fx_carrying.py",
+      "sha256": "48c7de8c11d039f61d51a30886bff7bf6b601e8760df775180604dc5774d40c1",
+      "development_literal_count": 10,
+      "review_locations": [
+        {
+          "line": 26,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 28,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 28,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 28,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 36,
+          "literal": "4d6_development_fx_bank_integration"
+        },
+        {
+          "line": 36,
+          "literal": "4d10_development_fx_revaluation"
+        },
+        {
+          "line": 52,
+          "literal": "development"
+        },
+        {
+          "line": 53,
+          "literal": "phase09l4d11_development_fx_bank_carrying.json"
+        },
+        {
+          "line": 56,
+          "literal": "development"
+        },
+        {
+          "line": 56,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 70,
+      "file": "70_regenerate_fx_general_ledger.py",
+      "sha256": "e415ffa19eb861725fbbf05dd0714fafeb97f82b5baacd1594268539dd612551",
+      "development_literal_count": 16,
+      "review_locations": [
+        {
+          "line": 13,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 15,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 15,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 15,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 24,
+          "literal": "4d4_development_fx_commercial_integration"
+        },
+        {
+          "line": 24,
+          "literal": "4d5_development_fx_subledger_integration"
+        },
+        {
+          "line": 24,
+          "literal": "4d6_development_fx_bank_integration"
+        },
+        {
+          "line": 24,
+          "literal": "4d7_development_fx_inventory_integration"
+        },
+        {
+          "line": 24,
+          "literal": "4d8_development_fx_procurement_reconciliation"
+        },
+        {
+          "line": 24,
+          "literal": "4d9_development_fx_realised_bridge"
+        },
+        {
+          "line": 24,
+          "literal": "4d10_development_fx_revaluation"
+        },
+        {
+          "line": 24,
+          "literal": "4d11_development_fx_bank_carrying"
+        },
+        {
+          "line": 99,
+          "literal": "development"
+        },
+        {
+          "line": 100,
+          "literal": "phase09l4e_development_fx_general_ledger.json"
+        },
+        {
+          "line": 103,
+          "literal": "development"
+        },
+        {
+          "line": 103,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 71,
+      "file": "71_integrate_fx_bank_reconciliation.py",
+      "sha256": "e0ba2041fcf784dc6691b354dfbbcadf7d67cf510e1fdc574a31169ab4b16244",
+      "development_literal_count": 12,
+      "review_locations": [
+        {
+          "line": 12,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 14,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 14,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 14,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 23,
+          "literal": "4d5_development_fx_subledger_integration"
+        },
+        {
+          "line": 23,
+          "literal": "4d6_development_fx_bank_integration"
+        },
+        {
+          "line": 23,
+          "literal": "4d11_development_fx_bank_carrying"
+        },
+        {
+          "line": 23,
+          "literal": "4e_development_fx_general_ledger"
+        },
+        {
+          "line": 58,
+          "literal": "development"
+        },
+        {
+          "line": 59,
+          "literal": "phase09l4f_development_fx_bank_reconciliation.json"
+        },
+        {
+          "line": 62,
+          "literal": "development"
+        },
+        {
+          "line": 62,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 72,
+      "file": "72_validate_fx_financial_statements.py",
+      "sha256": "e11de6b8dbfe9e9ec02e81c167e6775fd99c932a7914856230d5a6bff0fa2fb9",
+      "development_literal_count": 14,
+      "review_locations": [
+        {
+          "line": 9,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 11,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 11,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 11,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 19,
+          "literal": "4d5_development_fx_subledger_integration"
+        },
+        {
+          "line": 19,
+          "literal": "4d6_development_fx_bank_integration"
+        },
+        {
+          "line": 19,
+          "literal": "4d7_development_fx_inventory_integration"
+        },
+        {
+          "line": 19,
+          "literal": "4d8_development_fx_procurement_reconciliation"
+        },
+        {
+          "line": 19,
+          "literal": "4e_development_fx_general_ledger"
+        },
+        {
+          "line": 19,
+          "literal": "4f_development_fx_bank_reconciliation"
+        },
+        {
+          "line": 39,
+          "literal": "development"
+        },
+        {
+          "line": 40,
+          "literal": "phase09l4g_development_fx_financial_statements.json"
+        },
+        {
+          "line": 43,
+          "literal": "development"
+        },
+        {
+          "line": 43,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 73,
+      "file": "73_regenerate_fx_canonical_dataset.py",
+      "sha256": "10816d96cff29cfb08999eb9a2fa5fdae10f2600372c237811d9ecdfc31534bb",
+      "development_literal_count": 20,
+      "review_locations": [
+        {
+          "line": 7,
+          "literal": ".generation_development.lock"
+        },
+        {
+          "line": 10,
+          "literal": "data/generated/development/canonical_dataset_manifest.json"
+        },
+        {
+          "line": 10,
+          "literal": "phase09l3b_development_capital_integration.json"
+        },
+        {
+          "line": 10,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 23,
+          "literal": "4d4_development_fx_commercial_integration"
+        },
+        {
+          "line": 23,
+          "literal": "4d5_development_fx_subledger_integration"
+        },
+        {
+          "line": 23,
+          "literal": "4d6_development_fx_bank_integration"
+        },
+        {
+          "line": 23,
+          "literal": "4d7_development_fx_inventory_integration"
+        },
+        {
+          "line": 23,
+          "literal": "4d8_development_fx_procurement_reconciliation"
+        },
+        {
+          "line": 23,
+          "literal": "4d9_development_fx_realised_bridge"
+        },
+        {
+          "line": 23,
+          "literal": "4d10_development_fx_revaluation"
+        },
+        {
+          "line": 23,
+          "literal": "4d11_development_fx_bank_carrying"
+        },
+        {
+          "line": 23,
+          "literal": "4e_development_fx_general_ledger"
+        },
+        {
+          "line": 23,
+          "literal": "4f_development_fx_bank_reconciliation"
+        },
+        {
+          "line": 23,
+          "literal": "4g_development_fx_financial_statements"
+        },
+        {
+          "line": 32,
+          "literal": "data/generated/development"
+        },
+        {
+          "line": 53,
+          "literal": "development"
+        },
+        {
+          "line": 54,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 60,
+          "literal": "development"
+        },
+        {
+          "line": 60,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 74,
+      "file": "74_validate_fx_subledgers.py",
+      "sha256": "1e44d4d1a946e7cebe4387dcfd6f38249086c859f66d75db7d5219ac1379f221",
+      "development_literal_count": 5,
+      "review_locations": [
+        {
+          "line": 17,
+          "literal": "reports/phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 69,
+          "literal": "development"
+        },
+        {
+          "line": 70,
+          "literal": "reports/phase09l5b_development_fx_subledgers.json"
+        },
+        {
+          "line": 72,
+          "literal": "development"
+        },
+        {
+          "line": 72,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 75,
+      "file": "75_validate_fx_schema_compatibility.py",
+      "sha256": "bada9eab6da850c6e9f861fa14424d037cd82bb2384f751bc68b850b5ae906d7",
+      "development_literal_count": 6,
+      "review_locations": [
+        {
+          "line": 29,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 29,
+          "literal": "phase09l5b_development_fx_subledgers.json"
+        },
+        {
+          "line": 79,
+          "literal": "development"
+        },
+        {
+          "line": 80,
+          "literal": "phase09l5c_development_fx_schema_compatibility.json"
+        },
+        {
+          "line": 82,
+          "literal": "development"
+        },
+        {
+          "line": 82,
+          "literal": "development"
+        }
+      ]
+    },
+    {
+      "stage": 76,
+      "file": "76_validate_fx_semantic_controls.py",
+      "sha256": "910207348019eb5865e1c096f704553e4bb780062b710cadea7ac50a0679b30c",
+      "development_literal_count": 5,
+      "review_locations": [
+        {
+          "line": 15,
+          "literal": "development"
+        },
+        {
+          "line": 15,
+          "literal": "development"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5c_development_fx_schema_compatibility.json"
+        },
+        {
+          "line": 58,
+          "literal": "phase09l5d_development_fx_semantic_controls.json"
+        }
+      ]
+    },
+    {
+      "stage": 77,
+      "file": "77_validate_fx_posting_controls.py",
+      "sha256": "ff5b449d8a9283dac9363316f8e2b9c4a4933fc85a7d6540a9446b126fddeb16",
+      "development_literal_count": 5,
+      "review_locations": [
+        {
+          "line": 47,
+          "literal": "development"
+        },
+        {
+          "line": 47,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 47,
+          "literal": "phase09l5d_development_fx_semantic_controls.json"
+        },
+        {
+          "line": 47,
+          "literal": "development"
+        },
+        {
+          "line": 56,
+          "literal": "phase09l5e_development_fx_posting_controls.json"
+        }
+      ]
+    },
+    {
+      "stage": 78,
+      "file": "78_validate_fx_document_controls.py",
+      "sha256": "3ed08e75189f89dc7fc948167931b21df95e4f3dda6342c86bddd25fa10bbc9f",
+      "development_literal_count": 5,
+      "review_locations": [
+        {
+          "line": 55,
+          "literal": "development"
+        },
+        {
+          "line": 55,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 55,
+          "literal": "phase09l5e_development_fx_posting_controls.json"
+        },
+        {
+          "line": 55,
+          "literal": "development"
+        },
+        {
+          "line": 64,
+          "literal": "phase09l5f_development_fx_document_controls.json"
+        }
+      ]
+    },
+    {
+      "stage": 79,
+      "file": "79_validate_fx_operational_controls.py",
+      "sha256": "d60d5822c5d738a40f92587a56ac1833ca41cef2b425da6f220bb6a4fd3e37f4",
+      "development_literal_count": 6,
+      "review_locations": [
+        {
+          "line": 1,
+          "literal": "Offline operational replay for the canonical development dataset."
+        },
+        {
+          "line": 71,
+          "literal": "development"
+        },
+        {
+          "line": 71,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 71,
+          "literal": "phase09l5f_development_fx_document_controls.json"
+        },
+        {
+          "line": 71,
+          "literal": "development"
+        },
+        {
+          "line": 80,
+          "literal": "phase09l5g_development_fx_operational_controls.json"
+        }
+      ]
+    },
+    {
+      "stage": 80,
+      "file": "80_validate_fx_advanced_constraints.py",
+      "sha256": "b5ffcedbcc739e789ec11cd2fa404d28c67a462144e7edcd6d4bda143545bf28",
+      "development_literal_count": 5,
+      "review_locations": [
+        {
+          "line": 45,
+          "literal": "development"
+        },
+        {
+          "line": 45,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 45,
+          "literal": "phase09l5g_development_fx_operational_controls.json"
+        },
+        {
+          "line": 45,
+          "literal": "development"
+        },
+        {
+          "line": 54,
+          "literal": "phase09l5h_development_fx_advanced_constraints.json"
+        }
+      ]
+    },
+    {
+      "stage": 81,
+      "file": "81_validate_fx_live_schema.py",
+      "sha256": "aebebab6b750177ed6dc61ea6b2acd95519778928eab4cfcc5894f89c289d94f",
+      "development_literal_count": 5,
+      "review_locations": [
+        {
+          "line": 42,
+          "literal": "development"
+        },
+        {
+          "line": 42,
+          "literal": "development"
+        },
+        {
+          "line": 43,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 43,
+          "literal": "phase09l5h_development_fx_advanced_constraints.json"
+        },
+        {
+          "line": 54,
+          "literal": "phase09l5i_development_fx_live_schema.json"
+        }
+      ]
+    },
+    {
+      "stage": 82,
+      "file": "82_validate_fx_trigger_controls.py",
+      "sha256": "78bc48db6e6a566e5b99e3458971710b04afd4a39f7d017ffd0681aac127db90",
+      "development_literal_count": 6,
+      "review_locations": [
+        {
+          "line": 10,
+          "literal": "-- Part 7A: isolated rollback-only journal tests on empty development DB.\nDO $$\nDECLARE p bigint; j bigint; a bigint; l bigint; t timestamptz;\nBEGIN\n BEGIN\n SET CONSTRAINTS ALL DEF"
+        },
+        {
+          "line": 13,
+          "literal": "development"
+        },
+        {
+          "line": 13,
+          "literal": "development"
+        },
+        {
+          "line": 14,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 14,
+          "literal": "phase09l5i_development_fx_live_schema.json"
+        },
+        {
+          "line": 43,
+          "literal": "phase09l5j_development_fx_trigger_controls.json"
+        }
+      ]
+    },
+    {
+      "stage": 83,
+      "file": "83_audit_project_loader_readiness.py",
+      "sha256": "7b78b03763ed55b16cb93a02f700781d8623ad5370f51d2d017aa6398039b28d",
+      "development_literal_count": 6,
+      "review_locations": [
+        {
+          "line": 11,
+          "literal": "development"
+        },
+        {
+          "line": 11,
+          "literal": "development"
+        },
+        {
+          "line": 20,
+          "literal": "development"
+        },
+        {
+          "line": 25,
+          "literal": "_development_fx_"
+        },
+        {
+          "line": 27,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 58,
+          "literal": "phase09l5k_development_loader_readiness.json"
+        }
+      ]
+    },
+    {
+      "stage": 84,
+      "file": "84_build_canonical_loading_contract.py",
+      "sha256": "a97c1e0ad3dcfdc653449b763c90db74a5116e3a07168529412167a5ebaac463",
+      "development_literal_count": 6,
+      "review_locations": [
+        {
+          "line": 24,
+          "literal": "development"
+        },
+        {
+          "line": 24,
+          "literal": "development"
+        },
+        {
+          "line": 26,
+          "literal": "phase09l5k_development_loader_readiness.json"
+        },
+        {
+          "line": 26,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 28,
+          "literal": "data/calibration/development"
+        },
+        {
+          "line": 67,
+          "literal": "phase09l5l_development_loading_contract.json"
+        }
+      ]
+    },
+    {
+      "stage": 85,
+      "file": "85_rehearse_reference_master_load.py",
+      "sha256": "22d899ed2495b871720bbd251bf49fb72bbf6cd94121b67fe738dccc001ef741",
+      "development_literal_count": 7,
+      "review_locations": [
+        {
+          "line": 14,
+          "literal": "development"
+        },
+        {
+          "line": 14,
+          "literal": "development"
+        },
+        {
+          "line": 15,
+          "literal": "finance_analytics_rehearsal_dev"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5l_development_loading_contract.json"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5k_development_loader_readiness.json"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 56,
+          "literal": "phase09l5m_development_reference_master_rehearsal.json"
+        }
+      ]
+    },
+    {
+      "stage": 86,
+      "file": "86_rehearse_operational_inventory_load.py",
+      "sha256": "bbdd8f0a082b12fedbb966e5a6a689234ad5401178055c72fbe977ea557264c4",
+      "development_literal_count": 7,
+      "review_locations": [
+        {
+          "line": 14,
+          "literal": "development"
+        },
+        {
+          "line": 14,
+          "literal": "development"
+        },
+        {
+          "line": 15,
+          "literal": "finance_analytics_rehearsal_dev"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5l_development_loading_contract.json"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5m_development_reference_master_rehearsal.json"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 60,
+          "literal": "phase09l5n_development_operational_inventory_rehearsal.json"
+        }
+      ]
+    },
+    {
+      "stage": 87,
+      "file": "87_rehearse_commercial_subledger_load.py",
+      "sha256": "24942ec80c4cafe27cf048413a34ac59305de8bed0dc90a20243cc125b086a04",
+      "development_literal_count": 7,
+      "review_locations": [
+        {
+          "line": 15,
+          "literal": "development"
+        },
+        {
+          "line": 15,
+          "literal": "development"
+        },
+        {
+          "line": 16,
+          "literal": "finance_analytics_rehearsal_dev"
+        },
+        {
+          "line": 17,
+          "literal": "phase09l5l_development_loading_contract.json"
+        },
+        {
+          "line": 17,
+          "literal": "phase09l5n_development_operational_inventory_rehearsal.json"
+        },
+        {
+          "line": 17,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 65,
+          "literal": "phase09l5o_development_commercial_subledger_rehearsal.json"
+        }
+      ]
+    },
+    {
+      "stage": 88,
+      "file": "88_rehearse_capital_banking_load.py",
+      "sha256": "bfc007aebd4d4d2f9ad5c8c81472d7fcaf9e9e125528b73bf2c19548661a7ce4",
+      "development_literal_count": 7,
+      "review_locations": [
+        {
+          "line": 15,
+          "literal": "development"
+        },
+        {
+          "line": 15,
+          "literal": "development"
+        },
+        {
+          "line": 16,
+          "literal": "finance_analytics_rehearsal_dev"
+        },
+        {
+          "line": 17,
+          "literal": "phase09l5l_development_loading_contract.json"
+        },
+        {
+          "line": 17,
+          "literal": "phase09l5o_development_commercial_subledger_rehearsal.json"
+        },
+        {
+          "line": 17,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 75,
+          "literal": "phase09l5p_development_capital_banking_rehearsal.json"
+        }
+      ]
+    },
+    {
+      "stage": 89,
+      "file": "89_rehearse_general_ledger_posting.py",
+      "sha256": "67a6b065aacd4fc83067a936f6aed916d431eb7db3d5d8d139746d270c7bc288",
+      "development_literal_count": 7,
+      "review_locations": [
+        {
+          "line": 14,
+          "literal": "development"
+        },
+        {
+          "line": 14,
+          "literal": "development"
+        },
+        {
+          "line": 15,
+          "literal": "finance_analytics_rehearsal_dev"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5l_development_loading_contract.json"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5p_development_capital_banking_rehearsal.json"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 62,
+          "literal": "phase09l5q_development_general_ledger_rehearsal.json"
+        }
+      ]
+    },
+    {
+      "stage": 90,
+      "file": "90_rehearse_bank_reconciliation_budgets.py",
+      "sha256": "7260e9b3a7c98fac73167cf2e5fbd4430901b02f478885e792cd8c5587644874",
+      "development_literal_count": 7,
+      "review_locations": [
+        {
+          "line": 14,
+          "literal": "development"
+        },
+        {
+          "line": 14,
+          "literal": "development"
+        },
+        {
+          "line": 15,
+          "literal": "finance_analytics_rehearsal_dev"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5l_development_loading_contract.json"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5q_development_general_ledger_rehearsal.json"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 69,
+          "literal": "phase09l5r_development_bank_budget_rehearsal.json"
+        }
+      ]
+    },
+    {
+      "stage": 91,
+      "file": "91_reconcile_loaded_financial_database.py",
+      "sha256": "cf250c093212fb571bfa13ff9571ec73bb0d741a4555d7e87a171985c3973cd3",
+      "development_literal_count": 8,
+      "review_locations": [
+        {
+          "line": 14,
+          "literal": "development"
+        },
+        {
+          "line": 14,
+          "literal": "development"
+        },
+        {
+          "line": 15,
+          "literal": "finance_analytics_rehearsal_dev"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5l_development_loading_contract.json"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5r_development_bank_budget_rehearsal.json"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 57,
+          "literal": "phase09l4g_development_fx_financial_statements.json"
+        },
+        {
+          "line": 62,
+          "literal": "phase09l5s_development_full_database_reconciliation.json"
+        }
+      ]
+    },
+    {
+      "stage": 92,
+      "file": "92_certify_development_dataset.py",
+      "sha256": "df44388c0657585eddfb3165ed38a32dab746b4434bfbfb156eb151d61a23925",
+      "development_literal_count": 16,
+      "review_locations": [
+        {
+          "line": 1,
+          "literal": "Certify bounded development rehearsal readiness, not production readiness."
+        },
+        {
+          "line": 13,
+          "literal": "development"
+        },
+        {
+          "line": 13,
+          "literal": "development"
+        },
+        {
+          "line": 15,
+          "literal": "finance_analytics_rehearsal_dev"
+        },
+        {
+          "line": 16,
+          "literal": "phase09l5l_development_loading_contract.json"
+        },
+        {
+          "line": 17,
+          "literal": "phase09l5a_development_fx_canonical_dataset.json"
+        },
+        {
+          "line": 20,
+          "literal": "Unexpected development coverage"
+        },
+        {
+          "line": 26,
+          "literal": "m_development_reference_master_rehearsal"
+        },
+        {
+          "line": 26,
+          "literal": "n_development_operational_inventory_rehearsal"
+        },
+        {
+          "line": 26,
+          "literal": "o_development_commercial_subledger_rehearsal"
+        },
+        {
+          "line": 26,
+          "literal": "p_development_capital_banking_rehearsal"
+        },
+        {
+          "line": 26,
+          "literal": "q_development_general_ledger_rehearsal"
+        },
+        {
+          "line": 26,
+          "literal": "r_development_bank_budget_rehearsal"
+        },
+        {
+          "line": 26,
+          "literal": "s_development_full_database_reconciliation"
+        },
+        {
+          "line": 46,
+          "literal": "Read-only evidence chain, CSV hashes, current catalog and counts; bounded development rehearsal certification only. No fresh source-value comparison or financial replay; same-count"
+        },
+        {
+          "line": 47,
+          "literal": "phase09l5t_development_certification.json"
+        }
+      ]
+    }
+  ],
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Static AST inventory only; literals are review candidates, not proven defects. No generation, SQL or modification of existing datasets."
+}

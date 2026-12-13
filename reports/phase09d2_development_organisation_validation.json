@@ -1,0 +1,23 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "tables": 4,
+  "rows": {
+    "branches": 2,
+    "departments": 6,
+    "employees": 20,
+    "warehouses": 2
+  },
+  "total_rows": 30,
+  "sha256": {
+    "branches": "6097df216a410334d33858ff8cb15a0e396ec4f57b0bfd10bb37fb017355db05",
+    "departments": "46eb58844c670a1696d5a8a6a6208cb9ece069e423d3a586a1dc0e990ff091cf",
+    "employees": "5ff0ef0bac590fe9f1a4e8fae975092d40a745513dbf54f3e95206fee347265c",
+    "warehouses": "2c893e13b44c7045d8fbc711157894582063bd2b39dd9ecb70c30b61350b8d1b"
+  },
+  "reference_manifest_sha256": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+  "hierarchies_validated": true,
+  "deterministic": true,
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

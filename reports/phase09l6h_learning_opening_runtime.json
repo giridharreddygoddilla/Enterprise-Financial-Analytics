@@ -1,0 +1,30 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\opening_test_jm2ipihv",
+  "parent_workspace": "data\\calibration\\learning\\master_test_ug9f8k3g",
+  "master_report_sha256": "8c677b9ea7e6f5a157dfc2d57028a88413d8e1ada7b1a2cea5d8d71880106ed9",
+  "opening_manifest_sha256": "61e4df7d272ae899b9cd924ed989a6329e1cc21e57936e39bf4da84c270ea0aa",
+  "rows": {
+    "bank_accounts": 12,
+    "inventory_balances": 1000,
+    "inventory_movements": 1000,
+    "journal_entries": 16,
+    "journal_entry_lines": 32
+  },
+  "opening_cash_gbp": "1500000",
+  "opening_inventory_gbp": "194268.74",
+  "opening_equity_gbp": "1694268.74",
+  "trial_balance_difference_gbp": "0.00",
+  "bank_accounts_per_branch": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 3
+  },
+  "capital_calibrated": false,
+  "fx_bank_topology_final": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Unmodified stage 12 runtime test. Legacy cash and stock assumptions provisional; opening journals are draft. No downstream generators or SQL."
+}

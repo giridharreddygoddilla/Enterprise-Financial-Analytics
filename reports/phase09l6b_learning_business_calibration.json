@@ -1,0 +1,390 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "audit_sha256": "03278ef058727e7f4a5003067f749a6307695b496f48b6491d68a0e0e039ab07",
+  "development_certificate_sha256": "3cef1f67acfed502ae1d5445db89db4fa98685d4e4e2df9e1f7b6a1dc933dcaf",
+  "learning_config_sha256": "3e8b2743b9b7ba5c606b6d97ea46ea8a287e99a822a09faadbb6629d30cab468",
+  "sales_order_scenarios": [
+    {
+      "sales_orders": 15000,
+      "event_scale": "3",
+      "estimated_rows": 1115567
+    },
+    {
+      "sales_orders": 25000,
+      "event_scale": "5",
+      "estimated_rows": 1834887
+    },
+    {
+      "sales_orders": 50000,
+      "event_scale": "10",
+      "estimated_rows": 3633187
+    }
+  ],
+  "selected_sales_orders": 25000,
+  "estimated_total_rows": 1834887,
+  "within_proposed_range": true,
+  "table_plan": {
+    "accounts": {
+      "development_actual": 67,
+      "original_learning_target": 90,
+      "planning_estimate": 90,
+      "basis": "dimension_or_schedule_review"
+    },
+    "bank_accounts": {
+      "development_actual": 6,
+      "original_learning_target": 16,
+      "planning_estimate": 16,
+      "basis": "dimension_or_schedule_review"
+    },
+    "bank_reconciliation_items": {
+      "development_actual": 14287,
+      "original_learning_target": 75000,
+      "planning_estimate": 71435,
+      "basis": "event_ratio_estimate"
+    },
+    "bank_reconciliations": {
+      "development_actual": 360,
+      "original_learning_target": 960,
+      "planning_estimate": 960,
+      "basis": "dimension_or_schedule_review"
+    },
+    "bank_transactions": {
+      "development_actual": 14287,
+      "original_learning_target": 75000,
+      "planning_estimate": 71435,
+      "basis": "event_ratio_estimate"
+    },
+    "bank_transfers": {
+      "development_actual": 20,
+      "original_learning_target": 500,
+      "planning_estimate": 100,
+      "basis": "event_ratio_estimate"
+    },
+    "branches": {
+      "development_actual": 2,
+      "original_learning_target": 8,
+      "planning_estimate": 8,
+      "basis": "dimension_or_schedule_review"
+    },
+    "budget_versions": {
+      "development_actual": 15,
+      "original_learning_target": 5,
+      "planning_estimate": 5,
+      "basis": "dimension_or_schedule_review"
+    },
+    "budgets": {
+      "development_actual": 11160,
+      "original_learning_target": 6000,
+      "planning_estimate": 6000,
+      "basis": "dimension_or_schedule_review"
+    },
+    "currencies": {
+      "development_actual": 6,
+      "original_learning_target": 6,
+      "planning_estimate": 6,
+      "basis": "reference_constant"
+    },
+    "customer_credit_note_allocations": {
+      "development_actual": 12,
+      "original_learning_target": 2000,
+      "planning_estimate": 60,
+      "basis": "event_ratio_estimate"
+    },
+    "customer_credit_note_items": {
+      "development_actual": 241,
+      "original_learning_target": 4500,
+      "planning_estimate": 1205,
+      "basis": "event_ratio_estimate"
+    },
+    "customer_credit_notes": {
+      "development_actual": 241,
+      "original_learning_target": 2250,
+      "planning_estimate": 1205,
+      "basis": "event_ratio_estimate"
+    },
+    "customer_invoice_items": {
+      "development_actual": 13873,
+      "original_learning_target": 135000,
+      "planning_estimate": 69365,
+      "basis": "event_ratio_estimate"
+    },
+    "customer_invoices": {
+      "development_actual": 4763,
+      "original_learning_target": 45000,
+      "planning_estimate": 23815,
+      "basis": "event_ratio_estimate"
+    },
+    "customer_payment_allocations": {
+      "development_actual": 4686,
+      "original_learning_target": 45000,
+      "planning_estimate": 23430,
+      "basis": "event_ratio_estimate"
+    },
+    "customer_payments": {
+      "development_actual": 4742,
+      "original_learning_target": 42000,
+      "planning_estimate": 23710,
+      "basis": "event_ratio_estimate"
+    },
+    "customer_refunds": {
+      "development_actual": 223,
+      "original_learning_target": 500,
+      "planning_estimate": 1115,
+      "basis": "event_ratio_estimate"
+    },
+    "customers": {
+      "development_actual": 200,
+      "original_learning_target": 10000,
+      "planning_estimate": 10000,
+      "basis": "dimension_or_schedule_review"
+    },
+    "departments": {
+      "development_actual": 6,
+      "original_learning_target": 32,
+      "planning_estimate": 32,
+      "basis": "dimension_or_schedule_review"
+    },
+    "employees": {
+      "development_actual": 20,
+      "original_learning_target": 160,
+      "planning_estimate": 160,
+      "basis": "dimension_or_schedule_review"
+    },
+    "exchange_rates": {
+      "development_actual": 7010,
+      "original_learning_target": 7010,
+      "planning_estimate": 7010,
+      "basis": "reference_constant"
+    },
+    "expense_categories": {
+      "development_actual": 12,
+      "original_learning_target": 25,
+      "planning_estimate": 25,
+      "basis": "dimension_or_schedule_review"
+    },
+    "expenses": {
+      "development_actual": 200,
+      "original_learning_target": 10000,
+      "planning_estimate": 1000,
+      "basis": "event_ratio_estimate"
+    },
+    "fiscal_periods": {
+      "development_actual": 60,
+      "original_learning_target": 60,
+      "planning_estimate": 60,
+      "basis": "reference_constant"
+    },
+    "fixed_asset_categories": {
+      "development_actual": 5,
+      "original_learning_target": 10,
+      "planning_estimate": 10,
+      "basis": "dimension_or_schedule_review"
+    },
+    "fixed_asset_transactions": {
+      "development_actual": 638,
+      "original_learning_target": 2000,
+      "planning_estimate": 3190,
+      "basis": "event_ratio_estimate"
+    },
+    "fixed_assets": {
+      "development_actual": 20,
+      "original_learning_target": 300,
+      "planning_estimate": 300,
+      "basis": "dimension_or_schedule_review"
+    },
+    "inventory_balances": {
+      "development_actual": 200,
+      "original_learning_target": 10000,
+      "planning_estimate": 10000,
+      "basis": "dimension_or_schedule_review"
+    },
+    "inventory_movements": {
+      "development_actual": 22208,
+      "original_learning_target": 200000,
+      "planning_estimate": 111040,
+      "basis": "event_ratio_estimate"
+    },
+    "journal_entries": {
+      "development_actual": 64403,
+      "original_learning_target": 150000,
+      "planning_estimate": 322015,
+      "basis": "event_ratio_estimate"
+    },
+    "journal_entry_lines": {
+      "development_actual": 144439,
+      "original_learning_target": 450000,
+      "planning_estimate": 722195,
+      "basis": "event_ratio_estimate"
+    },
+    "loan_repayment_schedules": {
+      "development_actual": 72,
+      "original_learning_target": 180,
+      "planning_estimate": 180,
+      "basis": "dimension_or_schedule_review"
+    },
+    "loan_transactions": {
+      "development_actual": 140,
+      "original_learning_target": 500,
+      "planning_estimate": 700,
+      "basis": "event_ratio_estimate"
+    },
+    "loans": {
+      "development_actual": 2,
+      "original_learning_target": 15,
+      "planning_estimate": 15,
+      "basis": "dimension_or_schedule_review"
+    },
+    "payment_methods": {
+      "development_actual": 4,
+      "original_learning_target": 4,
+      "planning_estimate": 4,
+      "basis": "reference_constant"
+    },
+    "product_categories": {
+      "development_actual": 10,
+      "original_learning_target": 40,
+      "planning_estimate": 40,
+      "basis": "dimension_or_schedule_review"
+    },
+    "products": {
+      "development_actual": 100,
+      "original_learning_target": 1500,
+      "planning_estimate": 1500,
+      "basis": "dimension_or_schedule_review"
+    },
+    "purchase_order_items": {
+      "development_actual": 8135,
+      "original_learning_target": 30000,
+      "planning_estimate": 40675,
+      "basis": "event_ratio_estimate"
+    },
+    "purchase_orders": {
+      "development_actual": 8135,
+      "original_learning_target": 10000,
+      "planning_estimate": 40675,
+      "basis": "event_ratio_estimate"
+    },
+    "sales_order_items": {
+      "development_actual": 15000,
+      "original_learning_target": 150000,
+      "planning_estimate": 75000,
+      "basis": "event_ratio_estimate"
+    },
+    "sales_orders": {
+      "development_actual": 5000,
+      "original_learning_target": 50000,
+      "planning_estimate": 25000,
+      "basis": "event_ratio_estimate"
+    },
+    "supplier_credit_note_allocations": {
+      "development_actual": 58,
+      "original_learning_target": 400,
+      "planning_estimate": 290,
+      "basis": "event_ratio_estimate"
+    },
+    "supplier_credit_note_items": {
+      "development_actual": 393,
+      "original_learning_target": 950,
+      "planning_estimate": 1965,
+      "basis": "event_ratio_estimate"
+    },
+    "supplier_credit_notes": {
+      "development_actual": 393,
+      "original_learning_target": 475,
+      "planning_estimate": 1965,
+      "basis": "event_ratio_estimate"
+    },
+    "supplier_invoice_items": {
+      "development_actual": 8049,
+      "original_learning_target": 28500,
+      "planning_estimate": 40245,
+      "basis": "event_ratio_estimate"
+    },
+    "supplier_invoices": {
+      "development_actual": 8049,
+      "original_learning_target": 9500,
+      "planning_estimate": 40245,
+      "basis": "event_ratio_estimate"
+    },
+    "supplier_payment_allocations": {
+      "development_actual": 8069,
+      "original_learning_target": 9500,
+      "planning_estimate": 40345,
+      "basis": "event_ratio_estimate"
+    },
+    "supplier_payments": {
+      "development_actual": 8400,
+      "original_learning_target": 9000,
+      "planning_estimate": 42000,
+      "basis": "event_ratio_estimate"
+    },
+    "supplier_refunds": {
+      "development_actual": 576,
+      "original_learning_target": 100,
+      "planning_estimate": 2880,
+      "basis": "event_ratio_estimate"
+    },
+    "suppliers": {
+      "development_actual": 12,
+      "original_learning_target": 150,
+      "planning_estimate": 150,
+      "basis": "dimension_or_schedule_review"
+    },
+    "tax_rates": {
+      "development_actual": 4,
+      "original_learning_target": 4,
+      "planning_estimate": 4,
+      "basis": "reference_constant"
+    },
+    "warehouses": {
+      "development_actual": 2,
+      "original_learning_target": 12,
+      "planning_estimate": 12,
+      "basis": "dimension_or_schedule_review"
+    }
+  },
+  "calibration_targets": {
+    "inventory_turnover": [
+      4,
+      8
+    ],
+    "inventory_days": [
+      45,
+      90
+    ],
+    "fulfilment_pct": [
+      90,
+      97
+    ],
+    "gross_margin_pct": [
+      30,
+      45
+    ],
+    "ebitda_margin_pct": [
+      5,
+      15
+    ],
+    "foreign_order_pct": [
+      10,
+      15
+    ],
+    "late_credit_payment_pct": [
+      10,
+      20
+    ],
+    "negative_stock_positions": 0,
+    "trial_balance_difference_gbp": "0.00"
+  },
+  "review_required": [
+    "Dimension density and warehouse assortment",
+    "Procurement demand and replenishment simulation",
+    "Opening capital and cash funding",
+    "Budget grain and version coverage",
+    "FX and derived event volumes",
+    "Profile portability and deterministic regeneration"
+  ],
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Planning estimates only; no configuration changes, simulation, generation or SQL. Dimension targets are provisional; event ratios are not quotas."
+}

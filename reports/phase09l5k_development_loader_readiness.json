@@ -1,0 +1,535 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "canonical_manifest_sha256": "25e6d7e5eb7ef488f0a9b6ebcb9dc2f3439b25385f6321de3b76a98f13c783cf",
+  "table_count": 53,
+  "total_rows": 379015,
+  "evidence_reports": 10,
+  "scripts_compiled": 82,
+  "core_empty": true,
+  "core_row_counts": {
+    "accounts": 0,
+    "bank_accounts": 0,
+    "bank_reconciliation_items": 0,
+    "bank_reconciliations": 0,
+    "bank_transactions": 0,
+    "bank_transfers": 0,
+    "branches": 0,
+    "budget_versions": 0,
+    "budgets": 0,
+    "currencies": 0,
+    "customer_credit_note_allocations": 0,
+    "customer_credit_note_items": 0,
+    "customer_credit_notes": 0,
+    "customer_invoice_items": 0,
+    "customer_invoices": 0,
+    "customer_payment_allocations": 0,
+    "customer_payments": 0,
+    "customer_refunds": 0,
+    "customers": 0,
+    "departments": 0,
+    "employees": 0,
+    "exchange_rates": 0,
+    "expense_categories": 0,
+    "expenses": 0,
+    "fiscal_periods": 0,
+    "fixed_asset_categories": 0,
+    "fixed_asset_transactions": 0,
+    "fixed_assets": 0,
+    "inventory_balances": 0,
+    "inventory_movements": 0,
+    "journal_entries": 0,
+    "journal_entry_lines": 0,
+    "loan_repayment_schedules": 0,
+    "loan_transactions": 0,
+    "loans": 0,
+    "payment_methods": 0,
+    "product_categories": 0,
+    "products": 0,
+    "purchase_order_items": 0,
+    "purchase_orders": 0,
+    "sales_order_items": 0,
+    "sales_orders": 0,
+    "supplier_credit_note_allocations": 0,
+    "supplier_credit_note_items": 0,
+    "supplier_credit_notes": 0,
+    "supplier_invoice_items": 0,
+    "supplier_invoices": 0,
+    "supplier_payment_allocations": 0,
+    "supplier_payments": 0,
+    "supplier_refunds": 0,
+    "suppliers": 0,
+    "tax_rates": 0,
+    "warehouses": 0
+  },
+  "load_policies": {
+    "accounts": "STAGE_THEN_CONTROLLED_LOAD",
+    "bank_accounts": "STAGE_THEN_CONTROLLED_LOAD",
+    "bank_reconciliation_items": "STAGE_THEN_CONTROLLED_LOAD",
+    "bank_reconciliations": "STAGE_THEN_CONTROLLED_LOAD",
+    "bank_transactions": "STAGE_THEN_CONTROLLED_LOAD",
+    "bank_transfers": "STAGE_THEN_CONTROLLED_LOAD",
+    "branches": "STAGE_THEN_CONTROLLED_LOAD",
+    "budget_versions": "STAGE_THEN_CONTROLLED_LOAD",
+    "budgets": "STAGE_THEN_CONTROLLED_LOAD",
+    "currencies": "STAGE_THEN_CONTROLLED_LOAD",
+    "customer_credit_note_allocations": "STAGE_THEN_CONTROLLED_LOAD",
+    "customer_credit_note_items": "STAGE_THEN_CONTROLLED_LOAD",
+    "customer_credit_notes": "STAGE_THEN_CONTROLLED_LOAD",
+    "customer_invoice_items": "STAGE_THEN_CONTROLLED_LOAD",
+    "customer_invoices": "STAGE_THEN_CONTROLLED_LOAD",
+    "customer_payment_allocations": "STAGE_THEN_CONTROLLED_LOAD",
+    "customer_payments": "STAGE_THEN_CONTROLLED_LOAD",
+    "customer_refunds": "STAGE_THEN_CONTROLLED_LOAD",
+    "customers": "STAGE_THEN_CONTROLLED_LOAD",
+    "departments": "STAGE_THEN_CONTROLLED_LOAD",
+    "employees": "STAGE_THEN_CONTROLLED_LOAD",
+    "exchange_rates": "STAGE_THEN_CONTROLLED_LOAD",
+    "expense_categories": "STAGE_THEN_CONTROLLED_LOAD",
+    "expenses": "STAGE_THEN_CONTROLLED_LOAD",
+    "fiscal_periods": "STAGE_THEN_CONTROLLED_LOAD",
+    "fixed_asset_categories": "STAGE_THEN_CONTROLLED_LOAD",
+    "fixed_asset_transactions": "STAGE_THEN_CONTROLLED_LOAD",
+    "fixed_assets": "STAGE_THEN_CONTROLLED_LOAD",
+    "inventory_balances": "REPLAY_COMPARISON_ONLY",
+    "inventory_movements": "STAGE_THEN_CONTROLLED_LOAD",
+    "journal_entries": "STAGE_THEN_CONTROLLED_LOAD",
+    "journal_entry_lines": "STAGE_THEN_CONTROLLED_LOAD",
+    "loan_repayment_schedules": "STAGE_THEN_CONTROLLED_LOAD",
+    "loan_transactions": "STAGE_THEN_CONTROLLED_LOAD",
+    "loans": "STAGE_THEN_CONTROLLED_LOAD",
+    "payment_methods": "STAGE_THEN_CONTROLLED_LOAD",
+    "product_categories": "STAGE_THEN_CONTROLLED_LOAD",
+    "products": "STAGE_THEN_CONTROLLED_LOAD",
+    "purchase_order_items": "STAGE_THEN_CONTROLLED_LOAD",
+    "purchase_orders": "STAGE_THEN_CONTROLLED_LOAD",
+    "sales_order_items": "STAGE_THEN_CONTROLLED_LOAD",
+    "sales_orders": "STAGE_THEN_CONTROLLED_LOAD",
+    "supplier_credit_note_allocations": "STAGE_THEN_CONTROLLED_LOAD",
+    "supplier_credit_note_items": "STAGE_THEN_CONTROLLED_LOAD",
+    "supplier_credit_notes": "STAGE_THEN_CONTROLLED_LOAD",
+    "supplier_invoice_items": "STAGE_THEN_CONTROLLED_LOAD",
+    "supplier_invoices": "STAGE_THEN_CONTROLLED_LOAD",
+    "supplier_payment_allocations": "STAGE_THEN_CONTROLLED_LOAD",
+    "supplier_payments": "STAGE_THEN_CONTROLLED_LOAD",
+    "supplier_refunds": "STAGE_THEN_CONTROLLED_LOAD",
+    "suppliers": "STAGE_THEN_CONTROLLED_LOAD",
+    "tax_rates": "STAGE_THEN_CONTROLLED_LOAD",
+    "warehouses": "STAGE_THEN_CONTROLLED_LOAD"
+  },
+  "omitted_insertable_fields": {
+    "accounts": [
+      "cash_flow_default_category",
+      "description",
+      "created_at",
+      "updated_at"
+    ],
+    "bank_accounts": [
+      "masked_account_number",
+      "overdraft_limit",
+      "closed_date",
+      "created_at",
+      "updated_at"
+    ],
+    "bank_reconciliation_items": [
+      "exception_reason",
+      "resolution_notes",
+      "created_at"
+    ],
+    "bank_reconciliations": [
+      "reconciliation_version",
+      "deposits_in_transit",
+      "outstanding_payments",
+      "bank_adjustments",
+      "ledger_adjustments",
+      "reviewed_by_employee_id",
+      "reviewed_at",
+      "closed_at",
+      "created_at"
+    ],
+    "bank_transactions": [
+      "source_dataset",
+      "created_at"
+    ],
+    "bank_transfers": [
+      "fee_currency_code",
+      "created_at"
+    ],
+    "branches": [
+      "postcode",
+      "contact_number",
+      "closed_date",
+      "created_at",
+      "updated_at"
+    ],
+    "budget_versions": [
+      "approved_by_employee_id",
+      "approved_at",
+      "created_at",
+      "updated_at"
+    ],
+    "budgets": [
+      "budget_quantity",
+      "budget_unit_amount",
+      "created_at",
+      "updated_at"
+    ],
+    "currencies": [
+      "created_at"
+    ],
+    "customer_credit_note_allocations": [
+      "reversal_of_allocation_id",
+      "performed_by_employee_id",
+      "notes",
+      "created_at"
+    ],
+    "customer_credit_note_items": [
+      "line_description",
+      "created_at",
+      "updated_at"
+    ],
+    "customer_credit_notes": [
+      "posted_at",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "customer_invoice_items": [
+      "line_description",
+      "created_at",
+      "updated_at"
+    ],
+    "customer_invoices": [
+      "posted_at",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "customer_payment_allocations": [
+      "reversal_of_allocation_id",
+      "performed_by_employee_id",
+      "notes",
+      "created_at"
+    ],
+    "customer_payments": [
+      "external_reference",
+      "posted_at",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "customer_refunds": [
+      "external_reference",
+      "posted_at",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "customers": [
+      "phone_number",
+      "address_line",
+      "postcode",
+      "created_at",
+      "updated_at"
+    ],
+    "departments": [
+      "created_at",
+      "updated_at"
+    ],
+    "employees": [
+      "termination_date",
+      "created_at",
+      "updated_at"
+    ],
+    "exchange_rates": [
+      "created_at"
+    ],
+    "expense_categories": [
+      "description",
+      "created_at",
+      "updated_at"
+    ],
+    "expenses": [
+      "supplier_id",
+      "exchange_rate_id",
+      "approved_by_employee_id",
+      "approved_at",
+      "posted_at",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "fiscal_periods": [
+      "created_at"
+    ],
+    "fixed_asset_categories": [
+      "parent_category_id",
+      "default_depreciation_rate_pct",
+      "description",
+      "is_active",
+      "created_at",
+      "updated_at"
+    ],
+    "fixed_asset_transactions": [
+      "approved_by_employee_id",
+      "posted_at",
+      "from_branch_id",
+      "to_branch_id",
+      "exchange_rate_id",
+      "exchange_rate_to_gbp",
+      "accumulated_impairment_change_gbp",
+      "disposal_proceeds_gbp",
+      "disposal_cost_gbp",
+      "supplier_invoice_item_id",
+      "journal_entry_id",
+      "reversal_of_transaction_id",
+      "description",
+      "created_at"
+    ],
+    "fixed_assets": [
+      "parent_asset_id",
+      "warehouse_id",
+      "supplier_id",
+      "purchase_order_item_id",
+      "supplier_invoice_item_id",
+      "serial_number",
+      "manufacturer",
+      "model_name",
+      "exchange_rate_id",
+      "exchange_rate_to_gbp",
+      "depreciation_rate_pct",
+      "warranty_expiry_date",
+      "condition_status",
+      "disposal_date",
+      "location_description",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "inventory_balances": [
+      "last_counted_at",
+      "created_at",
+      "updated_at"
+    ],
+    "inventory_movements": [
+      "related_warehouse_id",
+      "transfer_reference",
+      "reversal_of_movement_id",
+      "reference_type",
+      "reference_id",
+      "movement_reason",
+      "created_at"
+    ],
+    "journal_entries": [
+      "posting_date",
+      "reversal_of_journal_entry_id",
+      "approved_by_employee_id",
+      "approved_at",
+      "posted_at",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "journal_entry_lines": [
+      "cash_flow_subcategory",
+      "created_at"
+    ],
+    "loan_repayment_schedules": [
+      "schedule_version",
+      "scheduled_fees",
+      "created_at"
+    ],
+    "loan_transactions": [
+      "approved_by_employee_id",
+      "posted_at",
+      "bank_transaction_id",
+      "exchange_rate_id",
+      "exchange_rate_to_gbp",
+      "journal_entry_id",
+      "reversal_of_transaction_id",
+      "description",
+      "created_at"
+    ],
+    "loans": [
+      "reference_rate_name",
+      "interest_margin_pct",
+      "arrangement_fee",
+      "is_secured",
+      "security_description",
+      "closed_date",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "payment_methods": [
+      "created_at"
+    ],
+    "product_categories": [
+      "description",
+      "created_at",
+      "updated_at"
+    ],
+    "products": [
+      "brand_name",
+      "discontinued_date",
+      "created_at",
+      "updated_at"
+    ],
+    "purchase_order_items": [
+      "line_description",
+      "created_at",
+      "updated_at"
+    ],
+    "purchase_orders": [
+      "completed_at",
+      "supplier_reference",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "sales_order_items": [
+      "created_at",
+      "updated_at"
+    ],
+    "sales_orders": [
+      "completed_at",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "supplier_credit_note_allocations": [
+      "reversal_of_allocation_id",
+      "performed_by_employee_id",
+      "notes",
+      "created_at"
+    ],
+    "supplier_credit_note_items": [
+      "line_description",
+      "created_at",
+      "updated_at"
+    ],
+    "supplier_credit_notes": [
+      "posted_at",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "supplier_invoice_items": [
+      "line_description",
+      "created_at",
+      "updated_at"
+    ],
+    "supplier_invoices": [
+      "posted_at",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "supplier_payment_allocations": [
+      "reversal_of_allocation_id",
+      "performed_by_employee_id",
+      "notes",
+      "created_at"
+    ],
+    "supplier_payments": [
+      "external_reference",
+      "posted_at",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "supplier_refunds": [
+      "external_reference",
+      "posted_at",
+      "notes",
+      "created_at",
+      "updated_at"
+    ],
+    "suppliers": [
+      "contact_name",
+      "phone_number",
+      "address_line",
+      "city",
+      "region",
+      "tax_registration_number",
+      "created_at",
+      "updated_at"
+    ],
+    "tax_rates": [
+      "created_at"
+    ],
+    "warehouses": [
+      "postcode",
+      "closed_date",
+      "created_at",
+      "updated_at"
+    ]
+  },
+  "foreign_key_layers": [
+    [
+      "currencies",
+      "payment_methods",
+      "tax_rates"
+    ],
+    [
+      "exchange_rates",
+      "suppliers"
+    ]
+  ],
+  "unresolved_dependency_tables": [
+    "accounts",
+    "bank_accounts",
+    "bank_reconciliation_items",
+    "bank_reconciliations",
+    "bank_transactions",
+    "bank_transfers",
+    "branches",
+    "budget_versions",
+    "budgets",
+    "customer_credit_note_allocations",
+    "customer_credit_note_items",
+    "customer_credit_notes",
+    "customer_invoice_items",
+    "customer_invoices",
+    "customer_payment_allocations",
+    "customer_payments",
+    "customer_refunds",
+    "customers",
+    "departments",
+    "employees",
+    "expense_categories",
+    "expenses",
+    "fiscal_periods",
+    "fixed_asset_categories",
+    "fixed_asset_transactions",
+    "fixed_assets",
+    "inventory_balances",
+    "inventory_movements",
+    "journal_entries",
+    "journal_entry_lines",
+    "loan_repayment_schedules",
+    "loan_transactions",
+    "loans",
+    "product_categories",
+    "products",
+    "purchase_order_items",
+    "purchase_orders",
+    "sales_order_items",
+    "sales_orders",
+    "supplier_credit_note_allocations",
+    "supplier_credit_note_items",
+    "supplier_credit_notes",
+    "supplier_invoice_items",
+    "supplier_invoices",
+    "supplier_payment_allocations",
+    "supplier_payments",
+    "supplier_refunds",
+    "warehouses"
+  ],
+  "warnings": [
+    "Empty or missing .gitignore; do not stage generated data or credentials."
+  ],
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Read-only integrity and dependency inventory; cycles, omitted fields and lifecycle transformations require script 84. No loading or posting performed."
+}

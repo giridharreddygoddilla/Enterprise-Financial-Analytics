@@ -1,0 +1,20 @@
+{
+  "validation_pass": true,
+  "checks": {
+    "invoice_order_party_currency": 12812,
+    "invoice_order_date": 12812,
+    "invoice_line_order": 21922,
+    "invoice_quantity_capacity": 21922,
+    "credit_invoice_party_currency": 634,
+    "credit_invoice_date": 634,
+    "credit_line_invoice": 634,
+    "credit_quantity_capacity": 634
+  },
+  "error_counts": {},
+  "error_examples": [],
+  "profile": "development",
+  "canonical_manifest_sha256": "25e6d7e5eb7ef488f0a9b6ebcb9dc2f3439b25385f6321de3b76a98f13c783cf",
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Offline linked commercial document identity, UTC calendar-date chronology and quantity capacity checks. Credit quantity capacity is a conservative audit policy; price-only repeated credits may require review. No trigger execution or monetary capacity certification."
+}

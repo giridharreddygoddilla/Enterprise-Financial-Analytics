@@ -1,0 +1,68 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "subledger_plan_path": "data\\calibration\\development\\fx_subledger_plan_tkh1rqxy",
+  "plan_path": "data\\calibration\\development\\fx_revalued_cashflow_plan_x48b86jg",
+  "cashflow_counts": {
+    "customer_payment": 570,
+    "customer_refund": 15,
+    "supplier_payment": 956,
+    "supplier_refund": 21
+  },
+  "gbp_accounts": {
+    "1": {
+      "opening_gbp": "17100",
+      "baseline_minimum_gbp": "10061.97",
+      "projected_minimum_gbp": "8455.03",
+      "projected_closing_gbp": "18495.61",
+      "additional_opening_gbp": "1600",
+      "adjusted_minimum_gbp": "10055.03"
+    },
+    "2": {
+      "opening_gbp": "14000",
+      "baseline_minimum_gbp": "13019.89",
+      "projected_minimum_gbp": "11207.06",
+      "projected_closing_gbp": "14431.68",
+      "additional_opening_gbp": "0",
+      "adjusted_minimum_gbp": "11207.06"
+    },
+    "3": {
+      "opening_gbp": "14800",
+      "baseline_minimum_gbp": "12370.17",
+      "projected_minimum_gbp": "11305.49",
+      "projected_closing_gbp": "12123.20",
+      "additional_opening_gbp": "0",
+      "adjusted_minimum_gbp": "11305.49"
+    },
+    "4": {
+      "opening_gbp": "12700",
+      "baseline_minimum_gbp": "12562.86",
+      "projected_minimum_gbp": "12562.86",
+      "projected_closing_gbp": "16004.23",
+      "additional_opening_gbp": "0",
+      "adjusted_minimum_gbp": "12562.86"
+    }
+  },
+  "foreign_accounts": {
+    "EUR": {
+      "minimum_opening_foreign": "0",
+      "net_cash_foreign": "5863.08"
+    },
+    "USD": {
+      "minimum_opening_foreign": "0",
+      "net_cash_foreign": "5995.41"
+    }
+  },
+  "adjusted_gbp_reserve_pass": true,
+  "sha256": {
+    "foreign_cashflows.csv": "a2cabb3724ce11795954b27ae425570b6573c18f899f171e5c31131504b05d98",
+    "rerouted_cashflows.csv": "c927bdf6604f018c35302b73ed0d91024a6d9136a0803774ad6bba84d848c00e"
+  },
+  "baseline_unchanged": true,
+  "bank_funding_final": false,
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "scope": "Repriced candidate cash amounts at historical settlement rates; fixed transfers; no credit tax split, bank creation or posting"
+}

@@ -1,0 +1,45 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Generated datasets
+/data/generated/
+/data/generated_archive/
+/data/calibration/
+/data/raw/
+/data/processed/
+
+# Temporary pipeline outputs
+/reports/pipeline_runs/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files and archives
+*.tmp
+*.log
+*.zip
+*.bak

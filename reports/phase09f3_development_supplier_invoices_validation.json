@@ -1,0 +1,43 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "rows": {
+    "supplier_invoices": 177,
+    "supplier_invoice_items": 531
+  },
+  "total_rows": 708,
+  "sha256": {
+    "supplier_invoices": "7182a2f22be4139a02259b0d9e50a4a838396104e419b91201034a2194799336",
+    "supplier_invoice_items": "34f8101c9dbba417948d519d02a4cb8524299757e316140474e63e33408e7235"
+  },
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d",
+    "accounting_foundation": "e1443257eb94e2a729c8fac8cb81921e9a375e23616ced929edffad0c3bbfdac",
+    "opening_balances": "63d9988a29260025f50d61259e355904ad30cb4ed23fbce69dfd18f1324c550b",
+    "procurement": "57df6d27bceba8948b8fb05784983714a43d9d294d0416616d171c610b94ddd3",
+    "sales": "0c70701252323ab9cf3f766d8ab4fe4d598d446bc01137c68ff0eb461c392084",
+    "inventory": "38be96f6d4ba3ba91f6c850de457df717ae9ffa20668e8d3828b5c162226ab30",
+    "customer_invoices": "5c9b60943c2d2478f7616e8d19006e606f7f67aba8b30b7a792f1940c2976cc2",
+    "customer_payments": "0c054f9523d258156c86acc74d58acc29ee287585e63970f730bd31f0bd36b95"
+  },
+  "invoice_reconciliation": {
+    "receipts_gbp": "97313.15",
+    "matched_grni_gbp": "95715.83",
+    "closing_grni_gbp": "1597.32",
+    "recoverable_vat_gbp": "19143.10",
+    "payable_gbp": "114858.93",
+    "received_units": "67855",
+    "invoiced_units": "66359",
+    "uninvoiced_units": "1496",
+    "eligible_orders": 181,
+    "uninvoiced_orders": 4,
+    "difference_gbp": "0.00"
+  },
+  "supplier_invoice_accounting_events": 177,
+  "supplier_invoice_accounting_events_sha256": "641cbc3deb5d797c6dbda00aa684160cc5d422fd77259c7581342b1a3d712ed6",
+  "document_status": "DRAFT",
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

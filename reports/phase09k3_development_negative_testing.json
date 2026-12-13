@@ -1,0 +1,153 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "positive_control_pass": true,
+  "tests_total": 20,
+  "tests_passed": 20,
+  "tests_failed": 0,
+  "original_dataset_unchanged": true,
+  "database_loaded": false,
+  "semantic_mapping_complete": false,
+  "tests": [
+    {
+      "id": "NT01",
+      "scenario": "Missing canonical CSV",
+      "passed": true,
+      "expected": "customers.csv",
+      "observed": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\girid\\\\AppData\\\\Local\\\\Temp\\\\finance-negative-_j377hg1\\\\case\\\\data\\\\generated\\\\development\\\\commercial\\\\customers.csv'"
+    },
+    {
+      "id": "NT02",
+      "scenario": "Changed CSV checksum",
+      "passed": true,
+      "expected": "checksum mismatch customers",
+      "observed": "ValueError: Duplicate table or checksum mismatch customers"
+    },
+    {
+      "id": "NT03",
+      "scenario": "Missing upstream manifest",
+      "passed": true,
+      "expected": "manifest.json",
+      "observed": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\girid\\\\AppData\\\\Local\\\\Temp\\\\finance-negative-_j377hg1\\\\case\\\\data\\\\generated\\\\development\\\\reference\\\\manifest.json'"
+    },
+    {
+      "id": "NT04",
+      "scenario": "Modified upstream manifest",
+      "passed": true,
+      "expected": "Stale upstream reference",
+      "observed": "ValueError: Stale upstream reference"
+    },
+    {
+      "id": "NT05",
+      "scenario": "Unexpected CSV column",
+      "passed": true,
+      "expected": "Header mismatch customers",
+      "observed": "ValueError: Header mismatch customers"
+    },
+    {
+      "id": "NT06",
+      "scenario": "Missing required CSV column",
+      "passed": true,
+      "expected": "Header mismatch customers",
+      "observed": "ValueError: Header mismatch customers"
+    },
+    {
+      "id": "NT07",
+      "scenario": "Incorrect row count",
+      "passed": true,
+      "expected": "CSV count/width mismatch customers",
+      "observed": "ValueError: CSV count/width mismatch customers"
+    },
+    {
+      "id": "NT08",
+      "scenario": "Duplicate primary key",
+      "passed": true,
+      "expected": "Invalid PK customers",
+      "observed": "ValueError: Invalid PK customers('1',)"
+    },
+    {
+      "id": "NT09",
+      "scenario": "NULL primary key",
+      "passed": true,
+      "expected": "Invalid PK customers",
+      "observed": "ValueError: Invalid PK customers('\\\\N',)"
+    },
+    {
+      "id": "NT10",
+      "scenario": "Orphan foreign key",
+      "passed": true,
+      "expected": "Orphan ",
+      "observed": "ValueError: Orphan fk_p6_053_customer_invoices: ('999999999',)"
+    },
+    {
+      "id": "NT11",
+      "scenario": "Composite FK",
+      "passed": true,
+      "expected": "Orphan fk_p6_299_bank_transfers",
+      "observed": "ValueError: Orphan fk_p6_299_bank_transfers: ('1367', '3')"
+    },
+    {
+      "id": "NT12",
+      "scenario": "Unbalanced journal",
+      "passed": true,
+      "expected": "Unbalanced or empty journal",
+      "observed": "ValueError: Unbalanced or empty journal"
+    },
+    {
+      "id": "NT13",
+      "scenario": "Balanced but incorrect GL amounts",
+      "passed": true,
+      "expected": "Account reconciliation failed",
+      "observed": "ValueError: Account reconciliation failed"
+    },
+    {
+      "id": "NT14",
+      "scenario": "Incorrect bank transaction amount",
+      "passed": true,
+      "expected": "Account reconciliation failed",
+      "observed": "ValueError: Account reconciliation failed"
+    },
+    {
+      "id": "NT15",
+      "scenario": "Incorrect inventory snapshot valuation",
+      "passed": true,
+      "expected": "Inventory snapshot mismatch",
+      "observed": "ValueError: Inventory snapshot mismatch ('1', '1')"
+    },
+    {
+      "id": "NT16",
+      "scenario": "Excess customer allocation",
+      "passed": true,
+      "expected": "Negative document residual customer",
+      "observed": "ValueError: Negative document residual customer"
+    },
+    {
+      "id": "NT17",
+      "scenario": "Excess supplier allocation",
+      "passed": true,
+      "expected": "Negative document residual supplier",
+      "observed": "ValueError: Negative document residual supplier"
+    },
+    {
+      "id": "NT18",
+      "scenario": "Incorrect asset capitalised cost",
+      "passed": true,
+      "expected": "Asset cost mismatch",
+      "observed": "ValueError: Asset cost mismatch"
+    },
+    {
+      "id": "NT19",
+      "scenario": "Incorrect loan principal movement",
+      "passed": true,
+      "expected": "Account reconciliation failed",
+      "observed": "ValueError: Account reconciliation failed"
+    },
+    {
+      "id": "NT20",
+      "scenario": "Stale financial evidence",
+      "passed": true,
+      "expected": "Stale financial report",
+      "observed": "ValueError: Stale financial report"
+    }
+  ]
+}

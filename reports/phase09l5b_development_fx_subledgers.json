@@ -1,0 +1,61 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "canonical_manifest_sha256": "25e6d7e5eb7ef488f0a9b6ebcb9dc2f3439b25385f6321de3b76a98f13c783cf",
+  "results": {
+    "customer": {
+      "documents": 9746,
+      "events": 4921,
+      "open_counts": {
+        "invoice": 289,
+        "payment": 2,
+        "credit_note": 67
+      },
+      "closing_gbp": {
+        "invoice": "17365.70",
+        "payment": "0.02",
+        "credit_note": "162.09"
+      }
+    },
+    "supplier": {
+      "documents": 16842,
+      "events": 8703,
+      "open_counts": {
+        "invoice": 1358,
+        "payment": 16,
+        "credit_note": 95
+      },
+      "closing_gbp": {
+        "invoice": "13258.95",
+        "payment": "50.15",
+        "credit_note": "114.11"
+      }
+    }
+  },
+  "controls": {
+    "1200": {
+      "expected_signed_gbp": "17365.70",
+      "ledger_signed_gbp": "17365.70",
+      "difference_gbp": "0.00"
+    },
+    "2100": {
+      "expected_signed_gbp": "-13258.95",
+      "ledger_signed_gbp": "-13258.95",
+      "difference_gbp": "0.00"
+    },
+    "2400": {
+      "expected_signed_gbp": "-162.11",
+      "ledger_signed_gbp": "-162.11",
+      "difference_gbp": "0.00"
+    },
+    "1510": {
+      "expected_signed_gbp": "164.26",
+      "ledger_signed_gbp": "164.26",
+      "difference_gbp": "0.00"
+    }
+  },
+  "foreign_open_positions": 267,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "AR/AP document capacity and closing control accounts; no posting or full schema certification"
+}

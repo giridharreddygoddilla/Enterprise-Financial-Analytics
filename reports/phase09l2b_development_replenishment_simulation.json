@@ -1,0 +1,28 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "forecast_units": 12681,
+  "opening_units": 345,
+  "received_units": 7254,
+  "fulfilled_units": 7088,
+  "unfulfilled_units": 5593,
+  "closing_units": 511,
+  "replenishment_lines": 2325,
+  "inventory_positions": 200,
+  "fulfilment_pct": 55.89,
+  "average_daily_closing_stock_units": 547.7349,
+  "annualised_unit_turnover": 2.5867,
+  "closing_stock_days": 131.64,
+  "negative_stock_positions": 0,
+  "quantity_difference": 0,
+  "sha256": {
+    "replenishment_orders.csv": "cbbc01f612cc774af5cfab9a5863c3e52b205823ddaf0f486a737161cfec1175",
+    "demand_fulfilment.csv": "79b961174486d5235bfbf30c674ef440cf7818b3a9fe153b98c434e14515d174",
+    "closing_positions.csv": "809ad629a5bc6b2cbd17f5a499413fa17816019bf3a428a1bc7c50cea7e71e18"
+  },
+  "active_inputs_unchanged": true,
+  "calibration_applied": false,
+  "database_loaded": false,
+  "scope": "Daily lost-sales simulation; fixed lead times, full receipts, no supplier constraints or financial valuation; unit turnover proxy only"
+}

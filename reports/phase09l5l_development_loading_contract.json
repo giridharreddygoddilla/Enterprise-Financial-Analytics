@@ -1,0 +1,4153 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "canonical_manifest_sha256": "25e6d7e5eb7ef488f0a9b6ebcb9dc2f3439b25385f6321de3b76a98f13c783cf",
+  "audit_sha256": "d6178d15d0c289fb20ec68994c3d9d1273da0e9fd3cf70d7658be1fe65a4ef33",
+  "table_count": 53,
+  "total_rows": 379015,
+  "fk_component_layers": [
+    [
+      [
+        "accounts"
+      ],
+      [
+        "currencies"
+      ],
+      [
+        "payment_methods"
+      ],
+      [
+        "tax_rates"
+      ]
+    ],
+    [
+      [
+        "branches",
+        "departments",
+        "employees"
+      ],
+      [
+        "exchange_rates"
+      ],
+      [
+        "expense_categories"
+      ],
+      [
+        "fixed_asset_categories"
+      ],
+      [
+        "product_categories"
+      ],
+      [
+        "suppliers"
+      ]
+    ],
+    [
+      [
+        "bank_accounts"
+      ],
+      [
+        "budget_versions"
+      ],
+      [
+        "customers"
+      ],
+      [
+        "fiscal_periods"
+      ],
+      [
+        "products"
+      ],
+      [
+        "warehouses"
+      ]
+    ],
+    [
+      [
+        "bank_reconciliations"
+      ],
+      [
+        "bank_transactions"
+      ],
+      [
+        "budgets"
+      ],
+      [
+        "customer_payments"
+      ],
+      [
+        "expenses"
+      ],
+      [
+        "inventory_balances"
+      ],
+      [
+        "journal_entries"
+      ],
+      [
+        "loans"
+      ],
+      [
+        "purchase_orders"
+      ],
+      [
+        "sales_orders"
+      ],
+      [
+        "supplier_payments"
+      ]
+    ],
+    [
+      [
+        "bank_transfers"
+      ],
+      [
+        "customer_invoices"
+      ],
+      [
+        "journal_entry_lines"
+      ],
+      [
+        "loan_repayment_schedules"
+      ],
+      [
+        "purchase_order_items"
+      ],
+      [
+        "sales_order_items"
+      ],
+      [
+        "supplier_invoices"
+      ]
+    ],
+    [
+      [
+        "bank_reconciliation_items"
+      ],
+      [
+        "customer_credit_notes"
+      ],
+      [
+        "customer_invoice_items"
+      ],
+      [
+        "customer_payment_allocations"
+      ],
+      [
+        "inventory_movements"
+      ],
+      [
+        "loan_transactions"
+      ],
+      [
+        "supplier_credit_notes"
+      ],
+      [
+        "supplier_invoice_items"
+      ],
+      [
+        "supplier_payment_allocations"
+      ]
+    ],
+    [
+      [
+        "customer_credit_note_allocations"
+      ],
+      [
+        "customer_credit_note_items"
+      ],
+      [
+        "customer_refunds"
+      ],
+      [
+        "fixed_assets"
+      ],
+      [
+        "supplier_credit_note_allocations"
+      ],
+      [
+        "supplier_credit_note_items"
+      ],
+      [
+        "supplier_refunds"
+      ]
+    ],
+    [
+      [
+        "fixed_asset_transactions"
+      ]
+    ]
+  ],
+  "cyclic_components": [
+    [
+      "accounts"
+    ],
+    [
+      "branches",
+      "departments",
+      "employees"
+    ],
+    [
+      "budget_versions"
+    ],
+    [
+      "customer_credit_note_allocations"
+    ],
+    [
+      "customer_payment_allocations"
+    ],
+    [
+      "expense_categories"
+    ],
+    [
+      "fixed_asset_categories"
+    ],
+    [
+      "fixed_asset_transactions"
+    ],
+    [
+      "fixed_assets"
+    ],
+    [
+      "inventory_movements"
+    ],
+    [
+      "journal_entries"
+    ],
+    [
+      "loan_transactions"
+    ],
+    [
+      "product_categories"
+    ],
+    [
+      "supplier_credit_note_allocations"
+    ],
+    [
+      "supplier_payment_allocations"
+    ]
+  ],
+  "internal_foreign_keys": [
+    {
+      "child": "accounts",
+      "parent": "accounts",
+      "child_columns": [
+        "parent_account_id"
+      ],
+      "parent_columns": [
+        "account_id"
+      ],
+      "constraint": "fk_p6_182_accounts",
+      "deferrable": true
+    },
+    {
+      "child": "branches",
+      "parent": "employees",
+      "child_columns": [
+        "manager_id"
+      ],
+      "parent_columns": [
+        "employee_id"
+      ],
+      "constraint": "fk_p6_004_branches",
+      "deferrable": true
+    },
+    {
+      "child": "budget_versions",
+      "parent": "budget_versions",
+      "child_columns": [
+        "parent_budget_version_id"
+      ],
+      "parent_columns": [
+        "budget_version_id"
+      ],
+      "constraint": "fk_p6_199_budget_versions",
+      "deferrable": true
+    },
+    {
+      "child": "customer_credit_note_allocations",
+      "parent": "customer_credit_note_allocations",
+      "child_columns": [
+        "reversal_of_allocation_id"
+      ],
+      "parent_columns": [
+        "customer_credit_note_allocation_id"
+      ],
+      "constraint": "fk_p6_088_customer_credit_note_allocations",
+      "deferrable": true
+    },
+    {
+      "child": "customer_credit_note_allocations",
+      "parent": "customer_credit_note_allocations",
+      "child_columns": [
+        "reversal_of_allocation_id",
+        "customer_credit_note_id",
+        "customer_invoice_id",
+        "customer_id",
+        "currency_code"
+      ],
+      "parent_columns": [
+        "customer_credit_note_allocation_id",
+        "customer_credit_note_id",
+        "customer_invoice_id",
+        "customer_id",
+        "currency_code"
+      ],
+      "constraint": "fk_p6_275_customer_credit_note_allocations",
+      "deferrable": true
+    },
+    {
+      "child": "customer_payment_allocations",
+      "parent": "customer_payment_allocations",
+      "child_columns": [
+        "reversal_of_allocation_id"
+      ],
+      "parent_columns": [
+        "customer_payment_allocation_id"
+      ],
+      "constraint": "fk_p6_072_customer_payment_allocations",
+      "deferrable": true
+    },
+    {
+      "child": "customer_payment_allocations",
+      "parent": "customer_payment_allocations",
+      "child_columns": [
+        "reversal_of_allocation_id",
+        "customer_payment_id",
+        "customer_invoice_id",
+        "customer_id",
+        "currency_code"
+      ],
+      "parent_columns": [
+        "customer_payment_allocation_id",
+        "customer_payment_id",
+        "customer_invoice_id",
+        "customer_id",
+        "currency_code"
+      ],
+      "constraint": "fk_p6_272_customer_payment_allocations",
+      "deferrable": true
+    },
+    {
+      "child": "departments",
+      "parent": "branches",
+      "child_columns": [
+        "branch_id"
+      ],
+      "parent_columns": [
+        "branch_id"
+      ],
+      "constraint": "fk_p6_005_departments",
+      "deferrable": true
+    },
+    {
+      "child": "departments",
+      "parent": "departments",
+      "child_columns": [
+        "parent_department_id"
+      ],
+      "parent_columns": [
+        "department_id"
+      ],
+      "constraint": "fk_p6_006_departments",
+      "deferrable": true
+    },
+    {
+      "child": "departments",
+      "parent": "employees",
+      "child_columns": [
+        "manager_id"
+      ],
+      "parent_columns": [
+        "employee_id"
+      ],
+      "constraint": "fk_p6_007_departments",
+      "deferrable": true
+    },
+    {
+      "child": "employees",
+      "parent": "branches",
+      "child_columns": [
+        "branch_id"
+      ],
+      "parent_columns": [
+        "branch_id"
+      ],
+      "constraint": "fk_p6_008_employees",
+      "deferrable": true
+    },
+    {
+      "child": "employees",
+      "parent": "departments",
+      "child_columns": [
+        "department_id"
+      ],
+      "parent_columns": [
+        "department_id"
+      ],
+      "constraint": "fk_p6_009_employees",
+      "deferrable": true
+    },
+    {
+      "child": "employees",
+      "parent": "employees",
+      "child_columns": [
+        "manager_id"
+      ],
+      "parent_columns": [
+        "employee_id"
+      ],
+      "constraint": "fk_p6_010_employees",
+      "deferrable": true
+    },
+    {
+      "child": "employees",
+      "parent": "departments",
+      "child_columns": [
+        "department_id",
+        "branch_id"
+      ],
+      "parent_columns": [
+        "department_id",
+        "branch_id"
+      ],
+      "constraint": "fk_p6_258_employees",
+      "deferrable": true
+    },
+    {
+      "child": "expense_categories",
+      "parent": "expense_categories",
+      "child_columns": [
+        "parent_category_id"
+      ],
+      "parent_columns": [
+        "expense_category_id"
+      ],
+      "constraint": "fk_p6_145_expense_categories",
+      "deferrable": true
+    },
+    {
+      "child": "fixed_asset_categories",
+      "parent": "fixed_asset_categories",
+      "child_columns": [
+        "parent_category_id"
+      ],
+      "parent_columns": [
+        "asset_category_id"
+      ],
+      "constraint": "fk_p6_209_fixed_asset_categories",
+      "deferrable": true
+    },
+    {
+      "child": "fixed_asset_transactions",
+      "parent": "fixed_asset_transactions",
+      "child_columns": [
+        "reversal_of_transaction_id"
+      ],
+      "parent_columns": [
+        "asset_transaction_id"
+      ],
+      "constraint": "fk_p6_239_fixed_asset_transactions",
+      "deferrable": true
+    },
+    {
+      "child": "fixed_asset_transactions",
+      "parent": "fixed_asset_transactions",
+      "child_columns": [
+        "reversal_of_transaction_id",
+        "asset_id"
+      ],
+      "parent_columns": [
+        "asset_transaction_id",
+        "asset_id"
+      ],
+      "constraint": "fk_p6_308_fixed_asset_transactions",
+      "deferrable": true
+    },
+    {
+      "child": "fixed_assets",
+      "parent": "fixed_assets",
+      "child_columns": [
+        "parent_asset_id"
+      ],
+      "parent_columns": [
+        "asset_id"
+      ],
+      "constraint": "fk_p6_218_fixed_assets",
+      "deferrable": true
+    },
+    {
+      "child": "inventory_movements",
+      "parent": "inventory_movements",
+      "child_columns": [
+        "reversal_of_movement_id"
+      ],
+      "parent_columns": [
+        "inventory_movement_id"
+      ],
+      "constraint": "fk_p6_051_inventory_movements",
+      "deferrable": true
+    },
+    {
+      "child": "journal_entries",
+      "parent": "journal_entries",
+      "child_columns": [
+        "reversal_of_journal_entry_id"
+      ],
+      "parent_columns": [
+        "journal_entry_id"
+      ],
+      "constraint": "fk_p6_185_journal_entries",
+      "deferrable": true
+    },
+    {
+      "child": "loan_transactions",
+      "parent": "loan_transactions",
+      "child_columns": [
+        "reversal_of_transaction_id"
+      ],
+      "parent_columns": [
+        "loan_transaction_id"
+      ],
+      "constraint": "fk_p6_257_loan_transactions",
+      "deferrable": true
+    },
+    {
+      "child": "loan_transactions",
+      "parent": "loan_transactions",
+      "child_columns": [
+        "reversal_of_transaction_id",
+        "loan_id"
+      ],
+      "parent_columns": [
+        "loan_transaction_id",
+        "loan_id"
+      ],
+      "constraint": "fk_p6_307_loan_transactions",
+      "deferrable": true
+    },
+    {
+      "child": "product_categories",
+      "parent": "product_categories",
+      "child_columns": [
+        "parent_category_id"
+      ],
+      "parent_columns": [
+        "category_id"
+      ],
+      "constraint": "fk_p6_017_product_categories",
+      "deferrable": true
+    },
+    {
+      "child": "supplier_credit_note_allocations",
+      "parent": "supplier_credit_note_allocations",
+      "child_columns": [
+        "reversal_of_allocation_id"
+      ],
+      "parent_columns": [
+        "supplier_credit_note_allocation_id"
+      ],
+      "constraint": "fk_p6_135_supplier_credit_note_allocations",
+      "deferrable": true
+    },
+    {
+      "child": "supplier_credit_note_allocations",
+      "parent": "supplier_credit_note_allocations",
+      "child_columns": [
+        "reversal_of_allocation_id",
+        "supplier_credit_note_id",
+        "supplier_invoice_id",
+        "supplier_id",
+        "currency_code"
+      ],
+      "parent_columns": [
+        "supplier_credit_note_allocation_id",
+        "supplier_credit_note_id",
+        "supplier_invoice_id",
+        "supplier_id",
+        "currency_code"
+      ],
+      "constraint": "fk_p6_287_supplier_credit_note_allocations",
+      "deferrable": true
+    },
+    {
+      "child": "supplier_payment_allocations",
+      "parent": "supplier_payment_allocations",
+      "child_columns": [
+        "reversal_of_allocation_id"
+      ],
+      "parent_columns": [
+        "supplier_payment_allocation_id"
+      ],
+      "constraint": "fk_p6_118_supplier_payment_allocations",
+      "deferrable": true
+    },
+    {
+      "child": "supplier_payment_allocations",
+      "parent": "supplier_payment_allocations",
+      "child_columns": [
+        "reversal_of_allocation_id",
+        "supplier_payment_id",
+        "supplier_invoice_id",
+        "supplier_id",
+        "currency_code"
+      ],
+      "parent_columns": [
+        "supplier_payment_allocation_id",
+        "supplier_payment_id",
+        "supplier_invoice_id",
+        "supplier_id",
+        "currency_code"
+      ],
+      "constraint": "fk_p6_284_supplier_payment_allocations",
+      "deferrable": true
+    }
+  ],
+  "tables": {
+    "accounts": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\accounts.csv",
+      "rows": 67,
+      "sha256": "55e53387711174a185ced9d0b42c28b492594a3b6ead22322ea221e31d5a4c4b",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "account_id",
+        "account_code",
+        "account_name",
+        "account_type",
+        "account_category",
+        "parent_account_id",
+        "normal_balance",
+        "financial_statement",
+        "reporting_group",
+        "is_control_account",
+        "is_postable",
+        "is_active",
+        "display_order"
+      ],
+      "omitted_columns": {
+        "cash_flow_default_category": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(30)"
+        },
+        "description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "account_id"
+      ],
+      "null_counts": {
+        "parent_account_id": 5
+      },
+      "source_status_counts": {},
+      "fk_component": 0,
+      "trigger_names": [
+        "trg_hierarchy_cycle",
+        "trg_touch_updated_at"
+      ]
+    },
+    "bank_accounts": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\bank_accounts.csv",
+      "rows": 6,
+      "sha256": "04520bb88df73a0297926b1f701b57eb96005b9de49541509760ae513852033d",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "bank_account_id",
+        "account_code",
+        "account_name",
+        "bank_name",
+        "account_type",
+        "branch_id",
+        "account_id",
+        "currency_code",
+        "opening_balance",
+        "opening_balance_date",
+        "opened_date",
+        "is_active"
+      ],
+      "omitted_columns": {
+        "masked_account_number": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(30)"
+        },
+        "overdraft_limit": {
+          "action": "DATABASE_DEFAULT",
+          "default": "0",
+          "type": "numeric(18,2)"
+        },
+        "closed_date": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "date"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "bank_account_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 1,
+      "trigger_names": [
+        "trg_touch_updated_at"
+      ]
+    },
+    "bank_reconciliation_items": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\bank_reconciliation_items.csv",
+      "rows": 14287,
+      "sha256": "835ed117760491732e0f338b155d005d6dc8857eee17a9b5df78ca9044015532",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "bank_reconciliation_item_id",
+        "bank_reconciliation_id",
+        "bank_transaction_id",
+        "journal_entry_line_id",
+        "matching_group_reference",
+        "item_type",
+        "bank_amount",
+        "ledger_amount",
+        "matching_method",
+        "matching_status",
+        "matched_by_employee_id",
+        "matched_at"
+      ],
+      "omitted_columns": {
+        "difference_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(COALESCE(bank_amount, (0)::numeric) - COALESCE(ledger_amount, (0)::numeric))",
+          "type": "numeric(18,2)"
+        },
+        "exception_reason": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "resolution_notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "bank_reconciliation_item_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {
+        "matching_status": {
+          "MATCHED": 14287
+        }
+      },
+      "fk_component": 2,
+      "trigger_names": [
+        "trg_bank_match_guard"
+      ]
+    },
+    "bank_reconciliations": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\bank_reconciliations.csv",
+      "rows": 360,
+      "sha256": "847e05bf0c4b4fc86e0ef6a8c229303837c8bcd114ddfe6efd5ae506f045bbcc",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "bank_reconciliation_id",
+        "reconciliation_reference",
+        "bank_account_id",
+        "fiscal_period_id",
+        "statement_start_date",
+        "statement_end_date",
+        "statement_opening_balance",
+        "statement_closing_balance",
+        "ledger_closing_balance",
+        "reconciliation_status",
+        "prepared_by_employee_id",
+        "prepared_at",
+        "notes"
+      ],
+      "omitted_columns": {
+        "reconciliation_version": {
+          "action": "DATABASE_DEFAULT",
+          "default": "1",
+          "type": "integer"
+        },
+        "deposits_in_transit": {
+          "action": "DATABASE_DEFAULT",
+          "default": "0",
+          "type": "numeric(18,2)"
+        },
+        "outstanding_payments": {
+          "action": "DATABASE_DEFAULT",
+          "default": "0",
+          "type": "numeric(18,2)"
+        },
+        "bank_adjustments": {
+          "action": "DATABASE_DEFAULT",
+          "default": "0",
+          "type": "numeric(18,2)"
+        },
+        "ledger_adjustments": {
+          "action": "DATABASE_DEFAULT",
+          "default": "0",
+          "type": "numeric(18,2)"
+        },
+        "adjusted_bank_balance": {
+          "action": "DATABASE_GENERATED",
+          "default": "(((statement_closing_balance + deposits_in_transit) - outstanding_payments) + bank_adjustments)",
+          "type": "numeric(18,2)"
+        },
+        "adjusted_ledger_balance": {
+          "action": "DATABASE_GENERATED",
+          "default": "(ledger_closing_balance + ledger_adjustments)",
+          "type": "numeric(18,2)"
+        },
+        "reconciliation_difference": {
+          "action": "DATABASE_GENERATED",
+          "default": "(((((statement_closing_balance + deposits_in_transit) - outstanding_payments) + bank_adjustments) - ledger_closing_balance) - ledger_adjustments)",
+          "type": "numeric(18,2)"
+        },
+        "reviewed_by_employee_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "reviewed_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "closed_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "bank_reconciliation_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {
+        "reconciliation_status": {
+          "DRAFT": 360
+        }
+      },
+      "fk_component": 3,
+      "trigger_names": [
+        "trg_bank_reconciliation_guard"
+      ]
+    },
+    "bank_transactions": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\bank_transactions.csv",
+      "rows": 14287,
+      "sha256": "0385bd0e0841c5c06de5f42e8964bdc3683eccb59bf3a19bc2157d11cb2457ce",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "bank_transaction_id",
+        "bank_account_id",
+        "transaction_reference",
+        "statement_reference",
+        "transaction_date",
+        "value_date",
+        "transaction_type",
+        "description",
+        "amount",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "statement_balance",
+        "external_reference",
+        "import_batch_id",
+        "data_origin",
+        "source_record_id",
+        "generation_batch_id",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((amount * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "source_dataset": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "bank_transaction_id"
+      ],
+      "null_counts": {
+        "exchange_rate_id": 12725
+      },
+      "source_status_counts": {},
+      "fk_component": 4,
+      "trigger_names": [
+        "trg_bank_transaction_guard"
+      ]
+    },
+    "bank_transfers": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\bank_transfers.csv",
+      "rows": 20,
+      "sha256": "4a23430031194522bfc8932dfdbd923827ed57b2d622413fde941a1d4310d7b7",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "bank_transfer_id",
+        "transfer_reference",
+        "from_bank_account_id",
+        "to_bank_account_id",
+        "transfer_date",
+        "from_currency_code",
+        "to_currency_code",
+        "amount_sent",
+        "amount_received",
+        "transfer_exchange_rate",
+        "sent_value_gbp",
+        "received_value_gbp",
+        "transfer_fee",
+        "fee_value_gbp",
+        "transfer_status",
+        "outgoing_bank_transaction_id",
+        "incoming_bank_transaction_id",
+        "requested_by_employee_id",
+        "approved_by_employee_id",
+        "posted_at",
+        "completed_at",
+        "notes"
+      ],
+      "omitted_columns": {
+        "fee_currency_code": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character(3)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "bank_transfer_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {
+        "transfer_status": {
+          "COMPLETED": 20
+        }
+      },
+      "fk_component": 5,
+      "trigger_names": [
+        "trg_bank_transfer_guard"
+      ]
+    },
+    "branches": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\branches.csv",
+      "rows": 2,
+      "sha256": "6097df216a410334d33858ff8cb15a0e396ec4f57b0bfd10bb37fb017355db05",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "branch_id",
+        "branch_code",
+        "branch_name",
+        "branch_type",
+        "manager_id",
+        "address_line",
+        "city",
+        "region",
+        "country_code",
+        "opened_date",
+        "branch_status"
+      ],
+      "omitted_columns": {
+        "postcode": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(20)"
+        },
+        "contact_number": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(30)"
+        },
+        "closed_date": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "date"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "branch_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {
+        "branch_status": {
+          "ACTIVE": 2
+        }
+      },
+      "fk_component": 6,
+      "trigger_names": [
+        "trg_touch_updated_at"
+      ]
+    },
+    "budget_versions": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\budget_versions.csv",
+      "rows": 15,
+      "sha256": "03e05a63b8254d264abecfcbb4536293cda0059d0bd54af47fd232f622413ced",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "budget_version_id",
+        "budget_version_code",
+        "budget_version_name",
+        "fiscal_year",
+        "version_number",
+        "budget_type",
+        "scenario_type",
+        "forecast_as_of_date",
+        "parent_budget_version_id",
+        "budget_status",
+        "currency_code",
+        "is_baseline",
+        "prepared_by_employee_id",
+        "description"
+      ],
+      "omitted_columns": {
+        "approved_by_employee_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "approved_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "budget_version_id"
+      ],
+      "null_counts": {
+        "forecast_as_of_date": 10,
+        "parent_budget_version_id": 5
+      },
+      "source_status_counts": {
+        "budget_status": {
+          "DRAFT": 15
+        }
+      },
+      "fk_component": 7,
+      "trigger_names": [
+        "trg_hierarchy_cycle",
+        "trg_touch_updated_at"
+      ]
+    },
+    "budgets": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\budgets.csv",
+      "rows": 11160,
+      "sha256": "83bbf158e1526b0d5d50f9efac32553ec5a700cfafeec3303d7670aec56a3bf9",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "budget_id",
+        "budget_version_id",
+        "fiscal_period_id",
+        "account_id",
+        "branch_id",
+        "department_id",
+        "budget_amount_gbp",
+        "planning_method",
+        "assumption_notes",
+        "created_by_employee_id"
+      ],
+      "omitted_columns": {
+        "budget_quantity": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "numeric(15,3)"
+        },
+        "budget_unit_amount": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "numeric(18,4)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "budget_id"
+      ],
+      "null_counts": {
+        "department_id": 4680
+      },
+      "source_status_counts": {},
+      "fk_component": 8,
+      "trigger_names": [
+        "trg_touch_updated_at"
+      ]
+    },
+    "currencies": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\currencies.csv",
+      "rows": 6,
+      "sha256": "39e78148e359c1474b935089126d9a73e9a72636d81cddd7e5e52a264b181b88",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "currency_code",
+        "currency_name",
+        "currency_symbol",
+        "decimal_places",
+        "is_active"
+      ],
+      "omitted_columns": {
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 9,
+      "trigger_names": []
+    },
+    "customer_credit_note_allocations": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\customer_credit_note_allocations.csv",
+      "rows": 12,
+      "sha256": "946a5cd4c3d29619f546c65015f958021449924dcc215ad51691d73af8d40d6f",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "customer_credit_note_allocation_id",
+        "allocation_reference",
+        "customer_credit_note_id",
+        "customer_invoice_id",
+        "customer_id",
+        "currency_code",
+        "allocation_date",
+        "allocation_type",
+        "allocated_amount"
+      ],
+      "omitted_columns": {
+        "signed_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "\nCASE\n    WHEN ((allocation_type)::text = 'APPLICATION'::text) THEN allocated_amount\n    ELSE (- allocated_amount)\nEND",
+          "type": "numeric(18,2)"
+        },
+        "reversal_of_allocation_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "performed_by_employee_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "customer_credit_note_allocation_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 10,
+      "trigger_names": [
+        "trg_arap_allocation_guard"
+      ]
+    },
+    "customer_credit_note_items": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\customer_credit_note_items.csv",
+      "rows": 241,
+      "sha256": "38e5c36582b9e22312d998965d76a73c64761d16c0bb9e3b1a8195ce195399a4",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "customer_credit_note_item_id",
+        "customer_credit_note_id",
+        "line_number",
+        "product_id",
+        "sales_order_item_id",
+        "quantity",
+        "unit_price",
+        "discount_amount",
+        "tax_rate_id",
+        "tax_rate_applied",
+        "tax_amount",
+        "customer_invoice_item_id",
+        "credit_reason"
+      ],
+      "omitted_columns": {
+        "line_description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "gross_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((quantity * unit_price), 2)",
+          "type": "numeric(18,2)"
+        },
+        "net_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(round((quantity * unit_price), 2) - discount_amount)",
+          "type": "numeric(18,2)"
+        },
+        "line_total": {
+          "action": "DATABASE_GENERATED",
+          "default": "((round((quantity * unit_price), 2) - discount_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "customer_credit_note_item_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 11,
+      "trigger_names": [
+        "trg_arap_line_guard",
+        "trg_touch_updated_at"
+      ]
+    },
+    "customer_credit_notes": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\customer_credit_notes.csv",
+      "rows": 241,
+      "sha256": "976a9f5c0d2103531babf0057a12289bdbb3c9c563c665c339feb4f9a7e00b2a",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "customer_credit_note_id",
+        "credit_note_number",
+        "customer_id",
+        "branch_id",
+        "customer_invoice_id",
+        "credit_note_date",
+        "accounting_date",
+        "credit_reason",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "subtotal_amount",
+        "discount_amount",
+        "shipping_amount",
+        "tax_amount",
+        "document_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "total_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "total_amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "customer_credit_note_id"
+      ],
+      "null_counts": {
+        "source_dataset": 241,
+        "source_record_id": 241,
+        "exchange_rate_id": 214
+      },
+      "source_status_counts": {
+        "document_status": {
+          "DRAFT": 241
+        }
+      },
+      "fk_component": 12,
+      "trigger_names": [
+        "trg_arap_immutable",
+        "trg_touch_updated_at"
+      ]
+    },
+    "customer_invoice_items": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\customer_invoice_items.csv",
+      "rows": 13873,
+      "sha256": "3d3f960de454bdf68f39aa7be88e09b2a55ea39d9d23b08ebd6965a435758279",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "customer_invoice_item_id",
+        "customer_invoice_id",
+        "line_number",
+        "product_id",
+        "sales_order_item_id",
+        "quantity",
+        "unit_price",
+        "discount_amount",
+        "tax_rate_id",
+        "tax_rate_applied",
+        "tax_amount"
+      ],
+      "omitted_columns": {
+        "line_description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "gross_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((quantity * unit_price), 2)",
+          "type": "numeric(18,2)"
+        },
+        "net_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(round((quantity * unit_price), 2) - discount_amount)",
+          "type": "numeric(18,2)"
+        },
+        "line_total": {
+          "action": "DATABASE_GENERATED",
+          "default": "((round((quantity * unit_price), 2) - discount_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "customer_invoice_item_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 13,
+      "trigger_names": [
+        "trg_arap_line_guard",
+        "trg_touch_updated_at"
+      ]
+    },
+    "customer_invoices": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\customer_invoices.csv",
+      "rows": 4763,
+      "sha256": "9c07bccf76830ca1c29d2a2505b72ec57a56490b96ff01d12c2cd82b893d975a",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "customer_invoice_id",
+        "invoice_number",
+        "customer_id",
+        "branch_id",
+        "sales_order_id",
+        "invoice_date",
+        "due_date",
+        "accounting_date",
+        "payment_terms_days",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "subtotal_amount",
+        "discount_amount",
+        "shipping_amount",
+        "tax_amount",
+        "document_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "total_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "total_amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "customer_invoice_id"
+      ],
+      "null_counts": {
+        "source_dataset": 4763,
+        "source_record_id": 4763,
+        "exchange_rate_id": 4188
+      },
+      "source_status_counts": {
+        "document_status": {
+          "DRAFT": 4763
+        }
+      },
+      "fk_component": 14,
+      "trigger_names": [
+        "trg_arap_immutable",
+        "trg_touch_updated_at"
+      ]
+    },
+    "customer_payment_allocations": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\customer_payment_allocations.csv",
+      "rows": 4686,
+      "sha256": "ffde8558ee4f2b212aa5326998ffbba7d3f4d078b22fccef3d6e91add1991162",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "customer_payment_allocation_id",
+        "allocation_reference",
+        "customer_payment_id",
+        "customer_invoice_id",
+        "customer_id",
+        "currency_code",
+        "allocation_date",
+        "allocation_type",
+        "allocated_amount"
+      ],
+      "omitted_columns": {
+        "signed_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "\nCASE\n    WHEN ((allocation_type)::text = 'APPLICATION'::text) THEN allocated_amount\n    ELSE (- allocated_amount)\nEND",
+          "type": "numeric(18,2)"
+        },
+        "reversal_of_allocation_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "performed_by_employee_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "customer_payment_allocation_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 15,
+      "trigger_names": [
+        "trg_arap_allocation_guard"
+      ]
+    },
+    "customer_payments": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\customer_payments.csv",
+      "rows": 4742,
+      "sha256": "4a3d8fefb580ef3ec9d24ccafecd0bf180f2c9ded051e324282b2e7510ad73a4",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "customer_payment_id",
+        "payment_reference",
+        "customer_id",
+        "branch_id",
+        "payment_date",
+        "accounting_date",
+        "payment_method_id",
+        "bank_account_id",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "amount",
+        "document_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "external_reference": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((amount * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "customer_payment_id"
+      ],
+      "null_counts": {
+        "source_dataset": 4742,
+        "source_record_id": 4742,
+        "exchange_rate_id": 4172
+      },
+      "source_status_counts": {
+        "document_status": {
+          "DRAFT": 4742
+        }
+      },
+      "fk_component": 16,
+      "trigger_names": [
+        "trg_arap_immutable",
+        "trg_touch_updated_at"
+      ]
+    },
+    "customer_refunds": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\customer_refunds.csv",
+      "rows": 223,
+      "sha256": "f2670744d5ddf7351381108a56ad24a16888f26cc42f29c7716f63710a69991a",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "customer_refund_id",
+        "refund_reference",
+        "customer_id",
+        "branch_id",
+        "customer_payment_id",
+        "customer_credit_note_id",
+        "refund_date",
+        "accounting_date",
+        "refund_reason",
+        "payment_method_id",
+        "bank_account_id",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "amount",
+        "document_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "external_reference": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((amount * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "customer_refund_id"
+      ],
+      "null_counts": {
+        "customer_payment_id": 167,
+        "source_dataset": 223,
+        "source_record_id": 223,
+        "exchange_rate_id": 208,
+        "customer_credit_note_id": 56
+      },
+      "source_status_counts": {
+        "document_status": {
+          "DRAFT": 223
+        }
+      },
+      "fk_component": 17,
+      "trigger_names": [
+        "trg_arap_immutable",
+        "trg_arap_refund_guard",
+        "trg_touch_updated_at"
+      ]
+    },
+    "customers": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\customers.csv",
+      "rows": 200,
+      "sha256": "69dce06bf4b2705466eff28fa44d9f1c0d6213a7ba72552709436f667c30554c",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "customer_id",
+        "customer_code",
+        "customer_type",
+        "customer_name",
+        "company_name",
+        "email",
+        "city",
+        "region",
+        "country_code",
+        "registration_date",
+        "home_branch_id",
+        "account_manager_id",
+        "customer_segment",
+        "credit_limit",
+        "credit_limit_currency_code",
+        "payment_terms_days",
+        "preferred_currency_code",
+        "credit_risk_rating",
+        "customer_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id"
+      ],
+      "omitted_columns": {
+        "phone_number": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(30)"
+        },
+        "address_line": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(200)"
+        },
+        "postcode": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(20)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "customer_id"
+      ],
+      "null_counts": {
+        "company_name": 160,
+        "source_dataset": 200,
+        "source_record_id": 200
+      },
+      "source_status_counts": {
+        "customer_status": {
+          "ACTIVE": 200
+        }
+      },
+      "fk_component": 18,
+      "trigger_names": [
+        "trg_touch_updated_at"
+      ]
+    },
+    "departments": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\departments.csv",
+      "rows": 6,
+      "sha256": "46eb58844c670a1696d5a8a6a6208cb9ece069e423d3a586a1dc0e990ff091cf",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "department_id",
+        "branch_id",
+        "department_code",
+        "department_name",
+        "department_type",
+        "parent_department_id",
+        "manager_id",
+        "cost_centre_code",
+        "is_active"
+      ],
+      "omitted_columns": {
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "department_id"
+      ],
+      "null_counts": {
+        "parent_department_id": 2
+      },
+      "source_status_counts": {},
+      "fk_component": 6,
+      "trigger_names": [
+        "trg_hierarchy_cycle",
+        "trg_touch_updated_at"
+      ]
+    },
+    "employees": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\employees.csv",
+      "rows": 20,
+      "sha256": "5ff0ef0bac590fe9f1a4e8fae975092d40a745513dbf54f3e95206fee347265c",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "employee_id",
+        "employee_code",
+        "first_name",
+        "last_name",
+        "email",
+        "branch_id",
+        "department_id",
+        "manager_id",
+        "job_title",
+        "employment_type",
+        "hire_date",
+        "annual_salary",
+        "salary_currency_code",
+        "employment_status"
+      ],
+      "omitted_columns": {
+        "termination_date": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "date"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "employee_id"
+      ],
+      "null_counts": {
+        "manager_id": 2
+      },
+      "source_status_counts": {
+        "employment_status": {
+          "ACTIVE": 20
+        }
+      },
+      "fk_component": 6,
+      "trigger_names": [
+        "trg_hierarchy_cycle",
+        "trg_touch_updated_at"
+      ]
+    },
+    "exchange_rates": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\exchange_rates.csv",
+      "rows": 7010,
+      "sha256": "b02248bb82fe482a6fe457a0bfd799bb967370e597bb1eb144ac01545b58f2f9",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "base_currency_code",
+        "quote_currency_code",
+        "effective_date",
+        "rate_type",
+        "exchange_rate",
+        "rate_source",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "exchange_rate_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 19,
+      "trigger_names": []
+    },
+    "expense_categories": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\expense_categories.csv",
+      "rows": 12,
+      "sha256": "9056bfb4bdd2cd2714e6caa8451a3c16554e702dda6be6b41e18a7d875d963fd",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "expense_category_id",
+        "category_code",
+        "category_name",
+        "parent_category_id",
+        "default_account_id",
+        "expense_type",
+        "cost_behaviour",
+        "requires_approval",
+        "is_active"
+      ],
+      "omitted_columns": {
+        "description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "expense_category_id"
+      ],
+      "null_counts": {
+        "parent_category_id": 6
+      },
+      "source_status_counts": {},
+      "fk_component": 20,
+      "trigger_names": [
+        "trg_hierarchy_cycle",
+        "trg_touch_updated_at"
+      ]
+    },
+    "expenses": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\expenses.csv",
+      "rows": 200,
+      "sha256": "0085e1b3741ee7715cb5623ca4122a52864c3df08d8a56ef8d6f3c793b2fd37d",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "expense_id",
+        "expense_reference",
+        "expense_category_id",
+        "account_id",
+        "branch_id",
+        "department_id",
+        "employee_id",
+        "expense_date",
+        "payment_date",
+        "expense_description",
+        "expense_status",
+        "payment_method_id",
+        "bank_account_id",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "net_amount",
+        "tax_rate_id",
+        "tax_amount",
+        "recoverable_tax_amount",
+        "receipt_reference",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id"
+      ],
+      "omitted_columns": {
+        "supplier_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "exchange_rate_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "gross_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(net_amount + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "gross_amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round(((net_amount + tax_amount) * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "recognised_cost": {
+          "action": "DATABASE_GENERATED",
+          "default": "((net_amount + tax_amount) - recoverable_tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "approved_by_employee_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "approved_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "expense_id"
+      ],
+      "null_counts": {
+        "tax_rate_id": 68,
+        "source_dataset": 200,
+        "source_record_id": 200,
+        "payment_date": 8,
+        "payment_method_id": 8,
+        "bank_account_id": 8
+      },
+      "source_status_counts": {
+        "expense_status": {
+          "DRAFT": 200
+        }
+      },
+      "fk_component": 21,
+      "trigger_names": [
+        "trg_touch_updated_at"
+      ]
+    },
+    "fiscal_periods": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\fiscal_periods.csv",
+      "rows": 60,
+      "sha256": "7424563d3fc19bda964f02fa52457dcd36c7382af9d7d4273f4c71d004573d20",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "fiscal_period_id",
+        "fiscal_year",
+        "period_number",
+        "period_name",
+        "start_date",
+        "end_date",
+        "period_status",
+        "closed_at",
+        "closed_by_employee_id"
+      ],
+      "omitted_columns": {
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "fiscal_period_id"
+      ],
+      "null_counts": {
+        "closed_at": 60,
+        "closed_by_employee_id": 60
+      },
+      "source_status_counts": {
+        "period_status": {
+          "OPEN": 60
+        }
+      },
+      "fk_component": 22,
+      "trigger_names": []
+    },
+    "fixed_asset_categories": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\fixed_asset_categories.csv",
+      "rows": 5,
+      "sha256": "505a03489b31266b26cae6c2c1a2b6397c9afdacee90ff80cbede74f79feb00a",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "asset_category_id",
+        "category_code",
+        "category_name",
+        "asset_account_id",
+        "accumulated_depreciation_account_id",
+        "depreciation_expense_account_id",
+        "impairment_expense_account_id",
+        "accumulated_impairment_account_id",
+        "disposal_gain_account_id",
+        "disposal_loss_account_id",
+        "default_depreciation_method",
+        "default_useful_life_months",
+        "default_residual_value_pct",
+        "capitalisation_threshold_gbp",
+        "is_depreciable"
+      ],
+      "omitted_columns": {
+        "parent_category_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "default_depreciation_rate_pct": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "numeric(8,4)"
+        },
+        "description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "is_active": {
+          "action": "DATABASE_DEFAULT",
+          "default": "true",
+          "type": "boolean"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "asset_category_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 23,
+      "trigger_names": [
+        "trg_hierarchy_cycle",
+        "trg_touch_updated_at"
+      ]
+    },
+    "fixed_asset_transactions": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\fixed_asset_transactions.csv",
+      "rows": 638,
+      "sha256": "284e2e90a9c30553f638294918188cf8f0f668cb620a401893723339438ef80e",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "asset_transaction_id",
+        "transaction_reference",
+        "asset_id",
+        "fiscal_period_id",
+        "transaction_date",
+        "transaction_type",
+        "transaction_status",
+        "branch_id",
+        "department_id",
+        "currency_code",
+        "transaction_amount",
+        "gross_cost_change_gbp",
+        "accumulated_depreciation_change_gbp",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id"
+      ],
+      "omitted_columns": {
+        "approved_by_employee_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "from_branch_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "to_branch_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "exchange_rate_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "exchange_rate_to_gbp": {
+          "action": "DATABASE_DEFAULT",
+          "default": "1",
+          "type": "numeric(18,8)"
+        },
+        "accumulated_impairment_change_gbp": {
+          "action": "DATABASE_DEFAULT",
+          "default": "0",
+          "type": "numeric(18,2)"
+        },
+        "carrying_value_change_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "((gross_cost_change_gbp - accumulated_depreciation_change_gbp) - accumulated_impairment_change_gbp)",
+          "type": "numeric(18,2)"
+        },
+        "disposal_proceeds_gbp": {
+          "action": "DATABASE_DEFAULT",
+          "default": "0",
+          "type": "numeric(18,2)"
+        },
+        "disposal_cost_gbp": {
+          "action": "DATABASE_DEFAULT",
+          "default": "0",
+          "type": "numeric(18,2)"
+        },
+        "supplier_invoice_item_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "journal_entry_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "reversal_of_transaction_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "asset_transaction_id"
+      ],
+      "null_counts": {
+        "source_dataset": 638,
+        "source_record_id": 638
+      },
+      "source_status_counts": {
+        "transaction_status": {
+          "DRAFT": 638
+        }
+      },
+      "fk_component": 24,
+      "trigger_names": [
+        "trg_asset_post_guard"
+      ]
+    },
+    "fixed_assets": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\fixed_assets.csv",
+      "rows": 20,
+      "sha256": "893da16f5c61de12f4429c780191e332b728c89d9085e0293a10abfdfbdf7411",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "asset_id",
+        "asset_code",
+        "asset_name",
+        "asset_category_id",
+        "branch_id",
+        "department_id",
+        "responsible_employee_id",
+        "acquisition_date",
+        "available_for_use_date",
+        "currency_code",
+        "acquisition_cost",
+        "capitalised_cost_gbp",
+        "residual_value_gbp",
+        "useful_life_months",
+        "depreciation_method",
+        "depreciation_start_date",
+        "asset_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id"
+      ],
+      "omitted_columns": {
+        "parent_asset_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "warehouse_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "supplier_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "purchase_order_item_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "supplier_invoice_item_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "serial_number": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "manufacturer": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "model_name": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "exchange_rate_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "exchange_rate_to_gbp": {
+          "action": "DATABASE_DEFAULT",
+          "default": "1",
+          "type": "numeric(18,8)"
+        },
+        "depreciation_rate_pct": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "numeric(8,4)"
+        },
+        "warranty_expiry_date": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "date"
+        },
+        "condition_status": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(20)"
+        },
+        "disposal_date": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "date"
+        },
+        "location_description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "asset_id"
+      ],
+      "null_counts": {
+        "source_dataset": 20,
+        "source_record_id": 20
+      },
+      "source_status_counts": {
+        "asset_status": {
+          "ACTIVE": 20
+        }
+      },
+      "fk_component": 25,
+      "trigger_names": [
+        "trg_hierarchy_cycle",
+        "trg_touch_updated_at"
+      ]
+    },
+    "inventory_balances": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\inventory_balances.csv",
+      "rows": 200,
+      "sha256": "fd94333461073dd3fe751e8cc340a113384e00d90f2d08a9bc71bdc0a00e38ec",
+      "policy": "REPLAY_COMPARISON_ONLY",
+      "source_columns": [
+        "inventory_balance_id",
+        "product_id",
+        "warehouse_id",
+        "quantity_on_hand",
+        "quantity_reserved",
+        "average_unit_cost_gbp",
+        "inventory_value_gbp",
+        "reorder_level",
+        "reorder_quantity",
+        "safety_stock_quantity",
+        "last_movement_at"
+      ],
+      "omitted_columns": {
+        "quantity_available": {
+          "action": "DATABASE_GENERATED",
+          "default": "(quantity_on_hand - quantity_reserved)",
+          "type": "numeric(15,3)"
+        },
+        "last_counted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "inventory_balance_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 26,
+      "trigger_names": [
+        "trg_inv_guard_balance",
+        "trg_touch_updated_at"
+      ]
+    },
+    "inventory_movements": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\inventory_movements.csv",
+      "rows": 22208,
+      "sha256": "e96255882c9fc08f85468b9a6869e176042a2a26c90dad59d57632ce0ca329aa",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "inventory_movement_id",
+        "movement_reference",
+        "product_id",
+        "warehouse_id",
+        "movement_type",
+        "movement_date",
+        "quantity_change",
+        "unit_cost_gbp",
+        "total_cost_gbp",
+        "quantity_before",
+        "average_cost_before_gbp",
+        "average_cost_after_gbp",
+        "performed_by_employee_id",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id",
+        "purchase_order_item_id",
+        "sales_order_item_id"
+      ],
+      "omitted_columns": {
+        "quantity_after": {
+          "action": "DATABASE_GENERATED",
+          "default": "(quantity_before + quantity_change)",
+          "type": "numeric(15,3)"
+        },
+        "related_warehouse_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "transfer_reference": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(50)"
+        },
+        "reversal_of_movement_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "reference_type": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(40)"
+        },
+        "reference_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "movement_reason": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "inventory_movement_id"
+      ],
+      "null_counts": {
+        "source_dataset": 22208,
+        "source_record_id": 22208,
+        "purchase_order_item_id": 14073,
+        "sales_order_item_id": 8335
+      },
+      "source_status_counts": {},
+      "fk_component": 27,
+      "trigger_names": [
+        "trg_inv_immutable_movement",
+        "trg_inv_prepare_movement",
+        "trg_inv_transfer_pair"
+      ]
+    },
+    "journal_entries": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\journal_entries.csv",
+      "rows": 64403,
+      "sha256": "9254fb1db91ca0a26428ddebc3144327748f90d9e3ef57276b49b09cdddbcb9d",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "journal_entry_id",
+        "journal_reference",
+        "fiscal_period_id",
+        "entry_date",
+        "journal_type",
+        "journal_status",
+        "functional_currency_code",
+        "posting_event_key",
+        "description",
+        "prepared_by_employee_id",
+        "is_system_generated",
+        "source_type",
+        "source_id"
+      ],
+      "omitted_columns": {
+        "posting_date": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "date"
+        },
+        "reversal_of_journal_entry_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "approved_by_employee_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "approved_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "journal_entry_id"
+      ],
+      "null_counts": {
+        "source_type": 6,
+        "source_id": 6
+      },
+      "source_status_counts": {
+        "journal_status": {
+          "DRAFT": 64403
+        }
+      },
+      "fk_component": 28,
+      "trigger_names": [
+        "trg_guard_journal",
+        "trg_touch_updated_at"
+      ]
+    },
+    "journal_entry_lines": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\journal_entry_lines.csv",
+      "rows": 144439,
+      "sha256": "fffa13607d63a2afb45557669ee4d4fe97712392ff19744cb4961d06e55ee64c",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "journal_entry_line_id",
+        "journal_entry_id",
+        "line_number",
+        "account_id",
+        "branch_id",
+        "bank_account_id",
+        "warehouse_id",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "debit_amount",
+        "credit_amount",
+        "debit_amount_gbp",
+        "credit_amount_gbp",
+        "department_id",
+        "customer_id",
+        "supplier_id",
+        "product_id",
+        "cash_flow_category",
+        "line_description",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "net_amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "(debit_amount_gbp - credit_amount_gbp)",
+          "type": "numeric(18,2)"
+        },
+        "cash_flow_subcategory": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(50)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "journal_entry_line_id"
+      ],
+      "null_counts": {
+        "warehouse_id": 100421,
+        "department_id": 142115,
+        "customer_id": 109725,
+        "supplier_id": 81828,
+        "product_id": 100423,
+        "cash_flow_category": 130152,
+        "line_description": 12,
+        "exchange_rate_id": 142877,
+        "branch_id": 446,
+        "bank_account_id": 130146
+      },
+      "source_status_counts": {},
+      "fk_component": 29,
+      "trigger_names": [
+        "trg_guard_journal_line"
+      ]
+    },
+    "loan_repayment_schedules": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\loan_repayment_schedules.csv",
+      "rows": 72,
+      "sha256": "4ca4b7587de5efda5cd143ccb03c2635bac231ac1d477da883899793fa2bfd76",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "schedule_id",
+        "loan_id",
+        "version_effective_date",
+        "installment_number",
+        "due_date",
+        "interest_period_start",
+        "interest_period_end",
+        "currency_code",
+        "opening_principal",
+        "applied_interest_rate_pct",
+        "scheduled_principal",
+        "scheduled_interest",
+        "closing_principal",
+        "schedule_status"
+      ],
+      "omitted_columns": {
+        "schedule_version": {
+          "action": "DATABASE_DEFAULT",
+          "default": "1",
+          "type": "integer"
+        },
+        "scheduled_fees": {
+          "action": "DATABASE_DEFAULT",
+          "default": "0",
+          "type": "numeric(18,2)"
+        },
+        "scheduled_total_payment": {
+          "action": "DATABASE_GENERATED",
+          "default": "((scheduled_principal + scheduled_interest) + scheduled_fees)",
+          "type": "numeric(18,2)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "schedule_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {
+        "schedule_status": {
+          "SCHEDULED": 72
+        }
+      },
+      "fk_component": 30,
+      "trigger_names": []
+    },
+    "loan_transactions": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\loan_transactions.csv",
+      "rows": 140,
+      "sha256": "40b86ef2e8d6386e256a25d93debdb935f2a57353b63ca4eaade221b9030e125",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "loan_transaction_id",
+        "transaction_reference",
+        "payment_group_reference",
+        "loan_id",
+        "schedule_id",
+        "fiscal_period_id",
+        "transaction_date",
+        "transaction_type",
+        "transaction_status",
+        "bank_account_id",
+        "currency_code",
+        "principal_change",
+        "interest_payable_change",
+        "interest_expense_amount",
+        "fee_expense_amount",
+        "cash_amount",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id"
+      ],
+      "omitted_columns": {
+        "approved_by_employee_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "bank_transaction_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "exchange_rate_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "exchange_rate_to_gbp": {
+          "action": "DATABASE_DEFAULT",
+          "default": "1",
+          "type": "numeric(18,8)"
+        },
+        "cash_amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((cash_amount * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "journal_entry_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "reversal_of_transaction_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "loan_transaction_id"
+      ],
+      "null_counts": {
+        "payment_group_reference": 2,
+        "schedule_id": 2,
+        "source_dataset": 140,
+        "source_record_id": 140,
+        "bank_account_id": 46
+      },
+      "source_status_counts": {
+        "transaction_status": {
+          "DRAFT": 140
+        }
+      },
+      "fk_component": 31,
+      "trigger_names": [
+        "trg_loan_post_guard"
+      ]
+    },
+    "loans": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\loans.csv",
+      "rows": 2,
+      "sha256": "77ece2f75a39df692e955ed10130ff005dcbada6ce8567af92263c057b910563",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "loan_id",
+        "loan_reference",
+        "loan_name",
+        "lender_name",
+        "loan_type",
+        "loan_purpose",
+        "branch_id",
+        "bank_account_id",
+        "loan_liability_account_id",
+        "interest_expense_account_id",
+        "interest_payable_account_id",
+        "currency_code",
+        "approved_principal",
+        "contract_date",
+        "drawdown_start_date",
+        "first_repayment_date",
+        "maturity_date",
+        "interest_rate_type",
+        "annual_interest_rate_pct",
+        "repayment_method",
+        "repayment_frequency",
+        "term_months",
+        "loan_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id"
+      ],
+      "omitted_columns": {
+        "reference_rate_name": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "interest_margin_pct": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "numeric(8,4)"
+        },
+        "arrangement_fee": {
+          "action": "DATABASE_DEFAULT",
+          "default": "0",
+          "type": "numeric(18,2)"
+        },
+        "is_secured": {
+          "action": "DATABASE_DEFAULT",
+          "default": "false",
+          "type": "boolean"
+        },
+        "security_description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "closed_date": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "date"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "loan_id"
+      ],
+      "null_counts": {
+        "source_dataset": 2,
+        "source_record_id": 2
+      },
+      "source_status_counts": {
+        "loan_status": {
+          "ACTIVE": 2
+        }
+      },
+      "fk_component": 32,
+      "trigger_names": [
+        "trg_touch_updated_at"
+      ]
+    },
+    "payment_methods": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\payment_methods.csv",
+      "rows": 4,
+      "sha256": "b407d498873de7b9dd1638ecffd7c7a36efab08e0f68a7168544bf294027dc85",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "payment_method_id",
+        "method_code",
+        "method_name",
+        "method_category",
+        "is_electronic",
+        "requires_bank_account",
+        "is_active"
+      ],
+      "omitted_columns": {
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "payment_method_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 33,
+      "trigger_names": []
+    },
+    "product_categories": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\product_categories.csv",
+      "rows": 10,
+      "sha256": "70b810f85a2a76d7db566fa433ac9ca565799ca5f7c86b13d01c83b683478487",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "category_id",
+        "category_code",
+        "category_name",
+        "parent_category_id",
+        "default_tax_rate_id",
+        "is_active"
+      ],
+      "omitted_columns": {
+        "description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "category_id"
+      ],
+      "null_counts": {
+        "parent_category_id": 10
+      },
+      "source_status_counts": {},
+      "fk_component": 34,
+      "trigger_names": [
+        "trg_hierarchy_cycle",
+        "trg_touch_updated_at"
+      ]
+    },
+    "products": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\products.csv",
+      "rows": 100,
+      "sha256": "0551c3304e21189c8d0034cf8fa382542c4d397196ba3fb96327882bbca03686",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "product_id",
+        "sku",
+        "product_name",
+        "category_id",
+        "product_description",
+        "unit_of_measure",
+        "standard_unit_cost",
+        "retail_unit_price",
+        "wholesale_unit_price",
+        "price_currency_code",
+        "default_tax_rate_id",
+        "default_reorder_level",
+        "default_reorder_quantity",
+        "default_supplier_id",
+        "launch_date",
+        "product_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id"
+      ],
+      "omitted_columns": {
+        "brand_name": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "discontinued_date": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "date"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "product_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {
+        "product_status": {
+          "ACTIVE": 100
+        }
+      },
+      "fk_component": 35,
+      "trigger_names": [
+        "trg_touch_updated_at"
+      ]
+    },
+    "purchase_order_items": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\purchase_order_items.csv",
+      "rows": 8135,
+      "sha256": "af3ef6296f4c90f05c35ac46a79363d51c9fbc7b116665e4c0b4a47bfeaac6af",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "purchase_order_item_id",
+        "purchase_order_id",
+        "line_number",
+        "product_id",
+        "item_type",
+        "quantity_ordered",
+        "quantity_received",
+        "quantity_cancelled",
+        "unit_cost",
+        "discount_amount",
+        "tax_rate_id",
+        "tax_rate_applied",
+        "tax_amount",
+        "expected_delivery_date",
+        "line_status"
+      ],
+      "omitted_columns": {
+        "line_description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "quantity_outstanding": {
+          "action": "DATABASE_GENERATED",
+          "default": "((quantity_ordered - quantity_received) - quantity_cancelled)",
+          "type": "numeric(15,3)"
+        },
+        "gross_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((quantity_ordered * unit_cost), 2)",
+          "type": "numeric(18,2)"
+        },
+        "net_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(round((quantity_ordered * unit_cost), 2) - discount_amount)",
+          "type": "numeric(18,2)"
+        },
+        "line_total": {
+          "action": "DATABASE_GENERATED",
+          "default": "((round((quantity_ordered * unit_cost), 2) - discount_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "purchase_order_item_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {
+        "line_status": {
+          "RECEIVED": 8135
+        }
+      },
+      "fk_component": 36,
+      "trigger_names": [
+        "trg_inv_guard_order_line_quantities",
+        "trg_touch_updated_at"
+      ]
+    },
+    "purchase_orders": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\purchase_orders.csv",
+      "rows": 8135,
+      "sha256": "36e0112b7153e5c6a8b2facabe7ccece1f7d5b694b13ff47195c559492b7d5ea",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "purchase_order_id",
+        "purchase_order_number",
+        "supplier_id",
+        "branch_id",
+        "warehouse_id",
+        "ordered_by_employee_id",
+        "approved_by_employee_id",
+        "order_date",
+        "approved_at",
+        "expected_delivery_date",
+        "cancelled_at",
+        "purchase_type",
+        "purchase_status",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "payment_terms_days",
+        "subtotal_amount",
+        "discount_amount",
+        "shipping_amount",
+        "tax_amount",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "completed_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "total_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "total_amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "supplier_reference": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "purchase_order_id"
+      ],
+      "null_counts": {
+        "cancelled_at": 8135,
+        "source_dataset": 8135,
+        "source_record_id": 8135,
+        "exchange_rate_id": 7159
+      },
+      "source_status_counts": {
+        "purchase_status": {
+          "RECEIVED": 8135
+        }
+      },
+      "fk_component": 37,
+      "trigger_names": [
+        "trg_touch_updated_at"
+      ]
+    },
+    "sales_order_items": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\sales_order_items.csv",
+      "rows": 15000,
+      "sha256": "9611c56dfe51305977b96195aef0558292653df5706819e4e2bb90a13b5d9029",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "sales_order_item_id",
+        "sales_order_id",
+        "line_number",
+        "product_id",
+        "warehouse_id",
+        "quantity_ordered",
+        "quantity_fulfilled",
+        "quantity_cancelled",
+        "unit_price",
+        "estimated_unit_cost_gbp",
+        "discount_amount",
+        "tax_rate_id",
+        "tax_rate_applied",
+        "tax_amount",
+        "line_status"
+      ],
+      "omitted_columns": {
+        "quantity_outstanding": {
+          "action": "DATABASE_GENERATED",
+          "default": "((quantity_ordered - quantity_fulfilled) - quantity_cancelled)",
+          "type": "numeric(15,3)"
+        },
+        "gross_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((quantity_ordered * unit_price), 2)",
+          "type": "numeric(18,2)"
+        },
+        "net_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(round((quantity_ordered * unit_price), 2) - discount_amount)",
+          "type": "numeric(18,2)"
+        },
+        "line_total": {
+          "action": "DATABASE_GENERATED",
+          "default": "((round((quantity_ordered * unit_price), 2) - discount_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "sales_order_item_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {
+        "line_status": {
+          "FULFILLED": 13192,
+          "PARTIALLY_FULFILLED": 681,
+          "CANCELLED": 708,
+          "PENDING": 419
+        }
+      },
+      "fk_component": 38,
+      "trigger_names": [
+        "trg_inv_guard_order_line_quantities",
+        "trg_touch_updated_at"
+      ]
+    },
+    "sales_orders": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\sales_orders.csv",
+      "rows": 5000,
+      "sha256": "fc03c42631246bcd2073f80cf4494c8ddca938357014474c76c6b0f2bcffe2ef",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "sales_order_id",
+        "order_number",
+        "customer_id",
+        "branch_id",
+        "employee_id",
+        "order_date",
+        "required_delivery_date",
+        "cancelled_at",
+        "cancellation_reason",
+        "order_type",
+        "sales_channel",
+        "order_status",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "subtotal_amount",
+        "discount_amount",
+        "shipping_amount",
+        "tax_amount",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "completed_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "total_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "total_amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "sales_order_id"
+      ],
+      "null_counts": {
+        "cancelled_at": 4764,
+        "cancellation_reason": 4764,
+        "source_dataset": 5000,
+        "source_record_id": 5000,
+        "exchange_rate_id": 4400
+      },
+      "source_status_counts": {
+        "order_status": {
+          "FULFILLED": 3843,
+          "PARTIALLY_FULFILLED": 920,
+          "CANCELLED": 236,
+          "CONFIRMED": 1
+        }
+      },
+      "fk_component": 39,
+      "trigger_names": [
+        "trg_touch_updated_at"
+      ]
+    },
+    "supplier_credit_note_allocations": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\supplier_credit_note_allocations.csv",
+      "rows": 58,
+      "sha256": "0de60f50ac0dbd250c7166865dc9f58e941c755d4f3d2361b2d2e0ee451b905c",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "supplier_credit_note_allocation_id",
+        "allocation_reference",
+        "supplier_credit_note_id",
+        "supplier_invoice_id",
+        "supplier_id",
+        "currency_code",
+        "allocation_date",
+        "allocation_type",
+        "allocated_amount"
+      ],
+      "omitted_columns": {
+        "signed_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "\nCASE\n    WHEN ((allocation_type)::text = 'APPLICATION'::text) THEN allocated_amount\n    ELSE (- allocated_amount)\nEND",
+          "type": "numeric(18,2)"
+        },
+        "reversal_of_allocation_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "performed_by_employee_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "supplier_credit_note_allocation_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 40,
+      "trigger_names": [
+        "trg_arap_allocation_guard"
+      ]
+    },
+    "supplier_credit_note_items": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\supplier_credit_note_items.csv",
+      "rows": 393,
+      "sha256": "e855ac17164058d982252c06521e17b1daa1b04f49db25581a8f00d7ddc4d74a",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "supplier_credit_note_item_id",
+        "supplier_credit_note_id",
+        "line_number",
+        "product_id",
+        "purchase_order_item_id",
+        "quantity",
+        "unit_cost",
+        "discount_amount",
+        "tax_rate_id",
+        "tax_rate_applied",
+        "tax_amount",
+        "supplier_invoice_item_id",
+        "credit_reason",
+        "account_id",
+        "recoverable_tax_amount"
+      ],
+      "omitted_columns": {
+        "line_description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "gross_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((quantity * unit_cost), 2)",
+          "type": "numeric(18,2)"
+        },
+        "net_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(round((quantity * unit_cost), 2) - discount_amount)",
+          "type": "numeric(18,2)"
+        },
+        "line_total": {
+          "action": "DATABASE_GENERATED",
+          "default": "((round((quantity * unit_cost), 2) - discount_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "supplier_credit_note_item_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 41,
+      "trigger_names": [
+        "trg_arap_line_guard",
+        "trg_touch_updated_at"
+      ]
+    },
+    "supplier_credit_notes": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\supplier_credit_notes.csv",
+      "rows": 393,
+      "sha256": "b838ba3b576f9fd39139508dc3e295e39a00b256e6eb38fac59e93a64be99fb0",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "supplier_credit_note_id",
+        "credit_note_number",
+        "supplier_id",
+        "branch_id",
+        "supplier_invoice_id",
+        "credit_note_date",
+        "accounting_date",
+        "credit_reason",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "subtotal_amount",
+        "discount_amount",
+        "shipping_amount",
+        "tax_amount",
+        "document_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "total_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "total_amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "supplier_credit_note_id"
+      ],
+      "null_counts": {
+        "source_dataset": 393,
+        "source_record_id": 393,
+        "exchange_rate_id": 348
+      },
+      "source_status_counts": {
+        "document_status": {
+          "DRAFT": 393
+        }
+      },
+      "fk_component": 42,
+      "trigger_names": [
+        "trg_arap_immutable",
+        "trg_touch_updated_at"
+      ]
+    },
+    "supplier_invoice_items": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\supplier_invoice_items.csv",
+      "rows": 8049,
+      "sha256": "5a7dd0c8185b5230ac53cf31b893fb7cf275e53d340dc0f2fd5c4b8e28777c49",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "supplier_invoice_item_id",
+        "supplier_invoice_id",
+        "line_number",
+        "product_id",
+        "purchase_order_item_id",
+        "quantity",
+        "unit_cost",
+        "discount_amount",
+        "tax_rate_id",
+        "tax_rate_applied",
+        "tax_amount",
+        "account_id",
+        "recoverable_tax_amount"
+      ],
+      "omitted_columns": {
+        "line_description": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "gross_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((quantity * unit_cost), 2)",
+          "type": "numeric(18,2)"
+        },
+        "net_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(round((quantity * unit_cost), 2) - discount_amount)",
+          "type": "numeric(18,2)"
+        },
+        "line_total": {
+          "action": "DATABASE_GENERATED",
+          "default": "((round((quantity * unit_cost), 2) - discount_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "supplier_invoice_item_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 43,
+      "trigger_names": [
+        "trg_arap_line_guard",
+        "trg_touch_updated_at"
+      ]
+    },
+    "supplier_invoices": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\supplier_invoices.csv",
+      "rows": 8049,
+      "sha256": "b9d53f3208779222451b8b18838b897e9e04c68cac38aafcd32b727b5a95d6bb",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "supplier_invoice_id",
+        "invoice_number",
+        "supplier_id",
+        "branch_id",
+        "purchase_order_id",
+        "invoice_date",
+        "due_date",
+        "accounting_date",
+        "payment_terms_days",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "subtotal_amount",
+        "discount_amount",
+        "shipping_amount",
+        "tax_amount",
+        "document_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "total_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount)",
+          "type": "numeric(18,2)"
+        },
+        "total_amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "supplier_invoice_id"
+      ],
+      "null_counts": {
+        "source_dataset": 8049,
+        "source_record_id": 8049,
+        "exchange_rate_id": 7085
+      },
+      "source_status_counts": {
+        "document_status": {
+          "DRAFT": 8049
+        }
+      },
+      "fk_component": 44,
+      "trigger_names": [
+        "trg_arap_immutable",
+        "trg_touch_updated_at"
+      ]
+    },
+    "supplier_payment_allocations": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\supplier_payment_allocations.csv",
+      "rows": 8069,
+      "sha256": "b10943cc5f69dfa93fd9f6af9248273f0b99f1a506d1f8d3cbb2bdcbc8b68081",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "supplier_payment_allocation_id",
+        "allocation_reference",
+        "supplier_payment_id",
+        "supplier_invoice_id",
+        "supplier_id",
+        "currency_code",
+        "allocation_date",
+        "allocation_type",
+        "allocated_amount"
+      ],
+      "omitted_columns": {
+        "signed_amount": {
+          "action": "DATABASE_GENERATED",
+          "default": "\nCASE\n    WHEN ((allocation_type)::text = 'APPLICATION'::text) THEN allocated_amount\n    ELSE (- allocated_amount)\nEND",
+          "type": "numeric(18,2)"
+        },
+        "reversal_of_allocation_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "performed_by_employee_id": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "bigint"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "supplier_payment_allocation_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {},
+      "fk_component": 45,
+      "trigger_names": [
+        "trg_arap_allocation_guard"
+      ]
+    },
+    "supplier_payments": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\supplier_payments.csv",
+      "rows": 8400,
+      "sha256": "8b5b6fa3ab629ce356347b9772761c4b7b06580eda7d216236839ba7f5d5aadb",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "supplier_payment_id",
+        "payment_reference",
+        "supplier_id",
+        "branch_id",
+        "payment_date",
+        "accounting_date",
+        "payment_method_id",
+        "bank_account_id",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "amount",
+        "document_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "external_reference": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((amount * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "supplier_payment_id"
+      ],
+      "null_counts": {
+        "source_dataset": 8400,
+        "source_record_id": 8400,
+        "exchange_rate_id": 7444
+      },
+      "source_status_counts": {
+        "document_status": {
+          "DRAFT": 8400
+        }
+      },
+      "fk_component": 46,
+      "trigger_names": [
+        "trg_arap_immutable",
+        "trg_touch_updated_at"
+      ]
+    },
+    "supplier_refunds": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\supplier_refunds.csv",
+      "rows": 576,
+      "sha256": "1ef2ea709162ade0d8ffb982926ccba324d7243aa36dc479a4674ef01ad73171",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "supplier_refund_id",
+        "refund_reference",
+        "supplier_id",
+        "branch_id",
+        "supplier_payment_id",
+        "supplier_credit_note_id",
+        "refund_date",
+        "accounting_date",
+        "refund_reason",
+        "payment_method_id",
+        "bank_account_id",
+        "currency_code",
+        "exchange_rate_to_gbp",
+        "amount",
+        "document_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id",
+        "exchange_rate_id"
+      ],
+      "omitted_columns": {
+        "external_reference": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "amount_gbp": {
+          "action": "DATABASE_GENERATED",
+          "default": "round((amount * exchange_rate_to_gbp), 2)",
+          "type": "numeric(18,2)"
+        },
+        "posted_at": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "timestamp with time zone"
+        },
+        "notes": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "text"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "supplier_refund_id"
+      ],
+      "null_counts": {
+        "supplier_payment_id": 246,
+        "source_dataset": 576,
+        "source_record_id": 576,
+        "exchange_rate_id": 555,
+        "supplier_credit_note_id": 330
+      },
+      "source_status_counts": {
+        "document_status": {
+          "DRAFT": 576
+        }
+      },
+      "fk_component": 47,
+      "trigger_names": [
+        "trg_arap_immutable",
+        "trg_arap_refund_guard",
+        "trg_touch_updated_at"
+      ]
+    },
+    "suppliers": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\suppliers.csv",
+      "rows": 12,
+      "sha256": "195b3559fd009dfe9e7efe368ffa874d376a0fe0bf360bb74a4cadcf3c895621",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "supplier_id",
+        "supplier_code",
+        "supplier_name",
+        "supplier_type",
+        "email",
+        "country_code",
+        "onboarding_date",
+        "payment_terms_days",
+        "preferred_currency_code",
+        "default_lead_time_days",
+        "supplier_risk_rating",
+        "supplier_status",
+        "data_origin",
+        "generation_batch_id",
+        "source_dataset",
+        "source_record_id"
+      ],
+      "omitted_columns": {
+        "contact_name": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(150)"
+        },
+        "phone_number": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(30)"
+        },
+        "address_line": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(200)"
+        },
+        "city": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "region": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(100)"
+        },
+        "tax_registration_number": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(50)"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "supplier_id"
+      ],
+      "null_counts": {
+        "source_dataset": 12,
+        "source_record_id": 12
+      },
+      "source_status_counts": {
+        "supplier_status": {
+          "ACTIVE": 12
+        }
+      },
+      "fk_component": 48,
+      "trigger_names": [
+        "trg_touch_updated_at"
+      ]
+    },
+    "tax_rates": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\tax_rates.csv",
+      "rows": 4,
+      "sha256": "197804d4ca22df642c6ba0486370a543405423ae7da41be3e208427d454ef029",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "tax_rate_id",
+        "tax_code",
+        "tax_name",
+        "tax_type",
+        "jurisdiction_code",
+        "tax_rate",
+        "tax_treatment",
+        "effective_from",
+        "effective_to",
+        "is_active"
+      ],
+      "omitted_columns": {
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "tax_rate_id"
+      ],
+      "null_counts": {
+        "effective_to": 4
+      },
+      "source_status_counts": {},
+      "fk_component": 49,
+      "trigger_names": []
+    },
+    "warehouses": {
+      "source": "data\\calibration\\development\\fx_canonical_workspace_s1pl2bmh\\data\\generated\\development\\warehouses.csv",
+      "rows": 2,
+      "sha256": "2c893e13b44c7045d8fbc711157894582063bd2b39dd9ecb70c30b61350b8d1b",
+      "policy": "STAGE_THEN_CONTROLLED_LOAD",
+      "source_columns": [
+        "warehouse_id",
+        "warehouse_code",
+        "warehouse_name",
+        "branch_id",
+        "warehouse_type",
+        "manager_id",
+        "address_line",
+        "city",
+        "region",
+        "country_code",
+        "storage_area_sqm",
+        "opened_date",
+        "warehouse_status"
+      ],
+      "omitted_columns": {
+        "postcode": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "character varying(20)"
+        },
+        "closed_date": {
+          "action": "NULL_UNLESS_LIFECYCLE_REQUIRES_VALUE",
+          "default": null,
+          "type": "date"
+        },
+        "created_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        },
+        "updated_at": {
+          "action": "DATABASE_DEFAULT",
+          "default": "CURRENT_TIMESTAMP",
+          "type": "timestamp with time zone"
+        }
+      },
+      "identity_columns": [
+        "warehouse_id"
+      ],
+      "null_counts": {},
+      "source_status_counts": {
+        "warehouse_status": {
+          "ACTIVE": 2
+        }
+      },
+      "fk_component": 50,
+      "trigger_names": [
+        "trg_touch_updated_at"
+      ]
+    }
+  },
+  "required_field_blockers": [],
+  "execution_rules": {
+    "target": "isolated rehearsal database only",
+    "foreign_keys": "defer only verified deferrable constraints within transaction; force immediate before commit; hierarchy triggers still require parent-first row ordering",
+    "identities": "preserve explicit source IDs; synchronise sequences after successful load",
+    "inventory_balances": "comparison only; replay movements chronologically",
+    "commercial": "insert draft headers and lines; validate and post before allocations/refunds",
+    "journal": "draft headers and lines then approval and posting procedure",
+    "bank_reconciliation": "posted journals before match items; validate before closing",
+    "budgets": "draft first; approval and baseline coverage require review",
+    "timestamps": "do not invent historical approvals; establish deterministic lifecycle policy before execution"
+  },
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Machine-readable structural contract and FK component ordering only; lifecycle SQL and actual rehearsal pending."
+}

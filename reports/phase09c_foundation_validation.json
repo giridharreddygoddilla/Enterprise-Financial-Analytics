@@ -1,0 +1,27 @@
+{
+  "validation_pass": true,
+  "passed_count": 18,
+  "passed_checks": [
+    "Schema contract",
+    "development configuration",
+    "learning configuration",
+    "advanced configuration",
+    "Deterministic randomness",
+    "Independent IDs",
+    "Reference",
+    "Decimal rounding",
+    "Reject float",
+    "Fiscal periods",
+    "Provenance",
+    "FX calendar",
+    "GBP identity rate",
+    "Historical FX lookup",
+    "Streaming CSV",
+    "Missing required field rejected",
+    "Generated field rejected",
+    "Atomic failure preserves file"
+  ],
+  "business_rows_generated": 0,
+  "semantic_mapping_complete": false,
+  "fixture_test": false
+}

@@ -1,0 +1,31 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "commercial_workspace": "data\\calibration\\development\\fx_commercial_workspace_atyuwp_p",
+  "inventory_workspace": "data\\calibration\\development\\fx_inventory_workspace_j9cgcuqs",
+  "plan_path": "data\\calibration\\development\\fx_procurement_bridge_4bvcvm9k",
+  "invoice_count": 8049,
+  "reconciliation": {
+    "receipts_gbp": "89350.34",
+    "matched_grni_gbp": "88472.56",
+    "closing_grni_gbp": "877.78",
+    "vat_gbp": "17694.30",
+    "payable_gbp": "106156.93",
+    "purchase_variance_gbp": "-9.93",
+    "received_units": "59586",
+    "invoiced_units": "59035",
+    "uninvoiced_units": "551",
+    "foreign_invoices": 964,
+    "difference_gbp": "0.00"
+  },
+  "sha256": {
+    "supplier_invoice_posting_bridge.csv": "2649c69135e8323cbd9c2c9b328a2d9ae0f79b8c2dc3e1140cdf60efbe4ebf21"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Supplier invoice GBP posting bridge only; variance account mapping and GL regeneration pending. Do not load."
+}

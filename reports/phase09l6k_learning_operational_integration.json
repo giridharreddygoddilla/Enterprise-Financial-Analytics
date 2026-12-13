@@ -1,0 +1,37 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\operational_learning_4q0ztn_i",
+  "optimisation_sha256": "68b15e07cd5db094b763ea431c8a132dc23d8a8558cae8251cd017b7ccc2159b",
+  "selected_scenario": {
+    "lead_days": 14,
+    "coverage_days": 15,
+    "lead_demand_quantile": 0.95,
+    "fulfilment_pct": 91.0892,
+    "inventory_turnover": 4.1626,
+    "inventory_days": 87.745,
+    "opening_inventory_gbp": "25056.5594",
+    "purchase_receipt_units": 286822,
+    "purchase_events": 45491,
+    "closing_units": 12945,
+    "passes": true
+  },
+  "inventory_reconciliation": {
+    "opening_gbp": "25057.16",
+    "receipts_gbp": "430814.35",
+    "cogs_gbp": "436463.95",
+    "closing_gbp": "19407.56",
+    "opening_units": "16702",
+    "received_units": "286822",
+    "issued_units": "290579",
+    "closing_units": "12945",
+    "value_difference_gbp": "0.00",
+    "quantity_difference": "0"
+  },
+  "closing_positions_checked": 1000,
+  "operational_integration_complete": true,
+  "wac_business_metrics_certified": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Isolated operational generation and quantity reconciliation; WAC business metrics and funding calibration pending."
+}

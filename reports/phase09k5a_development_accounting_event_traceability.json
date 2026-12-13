@@ -1,0 +1,39 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "operational_events": 7969,
+  "opening_journals": 6,
+  "journal_entries_checked": 7975,
+  "journal_lines_checked": 17074,
+  "event_counts": {
+    "inventory": 3133,
+    "customer_invoices": 947,
+    "customer_payments": 1852,
+    "supplier_invoices": 177,
+    "supplier_payments": 362,
+    "credit_notes_refunds": 176,
+    "expenses": 524,
+    "bank_transfers": 20,
+    "fixed_assets": 638,
+    "loans": 140
+  },
+  "event_line_counts": {
+    "inventory": 6266,
+    "customer_invoices": 2841,
+    "customer_payments": 3704,
+    "supplier_invoices": 531,
+    "supplier_payments": 724,
+    "credit_notes_refunds": 352,
+    "expenses": 1048,
+    "bank_transfers": 40,
+    "fixed_assets": 1276,
+    "loans": 280
+  },
+  "missing_events": 0,
+  "unexpected_journals": 0,
+  "source_to_event_validated": false,
+  "database_loaded": false,
+  "semantic_mapping_complete": false,
+  "scope": "Event CSV to draft GL mapping, amounts, dimensions, dates and opening journal comparison; not independent operational source-to-event reconstruction or PostgreSQL posting validation"
+}

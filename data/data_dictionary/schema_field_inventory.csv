@@ -1,0 +1,1107 @@
+table_name,name,type,identity,nullable,position,generated,insertable,default_expression,required_input
+accounts,account_id,bigint,d,False,1,,True,,False
+accounts,account_code,character varying(30),,False,2,,True,,True
+accounts,account_name,character varying(100),,False,3,,True,,True
+accounts,account_type,character varying(30),,False,4,,True,,True
+accounts,account_category,character varying(50),,False,5,,True,,True
+accounts,parent_account_id,bigint,,True,6,,True,,False
+accounts,normal_balance,character varying(6),,False,7,,True,,True
+accounts,financial_statement,character varying(30),,False,8,,True,,True
+accounts,reporting_group,character varying(50),,False,9,,True,,True
+accounts,cash_flow_default_category,character varying(30),,True,10,,True,,False
+accounts,is_control_account,boolean,,False,11,,True,false,False
+accounts,is_postable,boolean,,False,12,,True,true,False
+accounts,is_active,boolean,,False,13,,True,true,False
+accounts,display_order,integer,,True,14,,True,,False
+accounts,description,text,,True,15,,True,,False
+accounts,created_at,timestamp with time zone,,False,16,,True,CURRENT_TIMESTAMP,False
+accounts,updated_at,timestamp with time zone,,False,17,,True,CURRENT_TIMESTAMP,False
+bank_accounts,bank_account_id,bigint,d,False,1,,True,,False
+bank_accounts,account_code,character varying(30),,False,2,,True,,True
+bank_accounts,account_name,character varying(100),,False,3,,True,,True
+bank_accounts,bank_name,character varying(100),,False,4,,True,,True
+bank_accounts,account_type,character varying(30),,False,5,,True,,True
+bank_accounts,masked_account_number,character varying(30),,True,6,,True,,False
+bank_accounts,branch_id,bigint,,True,7,,True,,False
+bank_accounts,account_id,bigint,,False,8,,True,,True
+bank_accounts,currency_code,character(3),,False,9,,True,'GBP'::bpchar,False
+bank_accounts,opening_balance,"numeric(18,2)",,False,10,,True,0,False
+bank_accounts,opening_balance_date,date,,False,11,,True,,True
+bank_accounts,overdraft_limit,"numeric(18,2)",,False,12,,True,0,False
+bank_accounts,opened_date,date,,False,13,,True,,True
+bank_accounts,closed_date,date,,True,14,,True,,False
+bank_accounts,is_active,boolean,,False,15,,True,true,False
+bank_accounts,created_at,timestamp with time zone,,False,16,,True,CURRENT_TIMESTAMP,False
+bank_accounts,updated_at,timestamp with time zone,,False,17,,True,CURRENT_TIMESTAMP,False
+bank_reconciliation_items,bank_reconciliation_item_id,bigint,d,False,1,,True,,False
+bank_reconciliation_items,bank_reconciliation_id,bigint,,False,2,,True,,True
+bank_reconciliation_items,bank_transaction_id,bigint,,True,3,,True,,False
+bank_reconciliation_items,journal_entry_line_id,bigint,,True,4,,True,,False
+bank_reconciliation_items,matching_group_reference,character varying(50),,True,5,,True,,False
+bank_reconciliation_items,item_type,character varying(30),,False,6,,True,,True
+bank_reconciliation_items,bank_amount,"numeric(18,2)",,True,7,,True,,False
+bank_reconciliation_items,ledger_amount,"numeric(18,2)",,True,8,,True,,False
+bank_reconciliation_items,difference_amount,"numeric(18,2)",,True,9,s,False,"(COALESCE(bank_amount, (0)::numeric) - COALESCE(ledger_amount, (0)::numeric))",False
+bank_reconciliation_items,matching_method,character varying(30),,True,10,,True,,False
+bank_reconciliation_items,matching_status,character varying(30),,False,11,,True,'UNMATCHED'::character varying,False
+bank_reconciliation_items,matched_by_employee_id,bigint,,True,12,,True,,False
+bank_reconciliation_items,matched_at,timestamp with time zone,,True,13,,True,,False
+bank_reconciliation_items,exception_reason,text,,True,14,,True,,False
+bank_reconciliation_items,resolution_notes,text,,True,15,,True,,False
+bank_reconciliation_items,created_at,timestamp with time zone,,False,16,,True,CURRENT_TIMESTAMP,False
+bank_reconciliations,bank_reconciliation_id,bigint,d,False,1,,True,,False
+bank_reconciliations,reconciliation_reference,character varying(50),,False,2,,True,,True
+bank_reconciliations,bank_account_id,bigint,,False,3,,True,,True
+bank_reconciliations,fiscal_period_id,bigint,,False,4,,True,,True
+bank_reconciliations,reconciliation_version,integer,,False,5,,True,1,False
+bank_reconciliations,statement_start_date,date,,False,6,,True,,True
+bank_reconciliations,statement_end_date,date,,False,7,,True,,True
+bank_reconciliations,statement_opening_balance,"numeric(18,2)",,False,8,,True,,True
+bank_reconciliations,statement_closing_balance,"numeric(18,2)",,False,9,,True,,True
+bank_reconciliations,ledger_closing_balance,"numeric(18,2)",,False,10,,True,,True
+bank_reconciliations,deposits_in_transit,"numeric(18,2)",,False,11,,True,0,False
+bank_reconciliations,outstanding_payments,"numeric(18,2)",,False,12,,True,0,False
+bank_reconciliations,bank_adjustments,"numeric(18,2)",,False,13,,True,0,False
+bank_reconciliations,ledger_adjustments,"numeric(18,2)",,False,14,,True,0,False
+bank_reconciliations,adjusted_bank_balance,"numeric(18,2)",,True,15,s,False,(((statement_closing_balance + deposits_in_transit) - outstanding_payments) + bank_adjustments),False
+bank_reconciliations,adjusted_ledger_balance,"numeric(18,2)",,True,16,s,False,(ledger_closing_balance + ledger_adjustments),False
+bank_reconciliations,reconciliation_difference,"numeric(18,2)",,True,17,s,False,(((((statement_closing_balance + deposits_in_transit) - outstanding_payments) + bank_adjustments) - ledger_closing_balance) - ledger_adjustments),False
+bank_reconciliations,reconciliation_status,character varying(30),,False,18,,True,'DRAFT'::character varying,False
+bank_reconciliations,prepared_by_employee_id,bigint,,False,19,,True,,True
+bank_reconciliations,reviewed_by_employee_id,bigint,,True,20,,True,,False
+bank_reconciliations,prepared_at,timestamp with time zone,,False,21,,True,CURRENT_TIMESTAMP,False
+bank_reconciliations,reviewed_at,timestamp with time zone,,True,22,,True,,False
+bank_reconciliations,closed_at,timestamp with time zone,,True,23,,True,,False
+bank_reconciliations,notes,text,,True,24,,True,,False
+bank_reconciliations,created_at,timestamp with time zone,,False,25,,True,CURRENT_TIMESTAMP,False
+bank_transactions,bank_transaction_id,bigint,d,False,1,,True,,False
+bank_transactions,bank_account_id,bigint,,False,2,,True,,True
+bank_transactions,transaction_reference,character varying(100),,False,3,,True,,True
+bank_transactions,statement_reference,character varying(100),,True,4,,True,,False
+bank_transactions,transaction_date,date,,False,5,,True,,True
+bank_transactions,value_date,date,,True,6,,True,,False
+bank_transactions,transaction_type,character varying(30),,False,7,,True,,True
+bank_transactions,description,text,,True,8,,True,,False
+bank_transactions,amount,"numeric(18,2)",,False,9,,True,,True
+bank_transactions,currency_code,character(3),,False,10,,True,'GBP'::bpchar,False
+bank_transactions,exchange_rate_id,bigint,,True,11,,True,,False
+bank_transactions,exchange_rate_to_gbp,"numeric(18,8)",,False,12,,True,1,False
+bank_transactions,amount_gbp,"numeric(18,2)",,True,13,s,False,"round((amount * exchange_rate_to_gbp), 2)",False
+bank_transactions,statement_balance,"numeric(18,2)",,True,14,,True,,False
+bank_transactions,external_reference,character varying(100),,True,15,,True,,False
+bank_transactions,import_batch_id,character varying(50),,True,16,,True,,False
+bank_transactions,data_origin,character varying(25),,False,17,,True,,True
+bank_transactions,source_dataset,character varying(100),,True,18,,True,,False
+bank_transactions,source_record_id,character varying(150),,True,19,,True,,False
+bank_transactions,generation_batch_id,character varying(50),,True,20,,True,,False
+bank_transactions,created_at,timestamp with time zone,,False,21,,True,CURRENT_TIMESTAMP,False
+bank_transfers,bank_transfer_id,bigint,d,False,1,,True,,False
+bank_transfers,transfer_reference,character varying(50),,False,2,,True,,True
+bank_transfers,from_bank_account_id,bigint,,False,3,,True,,True
+bank_transfers,to_bank_account_id,bigint,,False,4,,True,,True
+bank_transfers,transfer_date,date,,False,5,,True,,True
+bank_transfers,from_currency_code,character(3),,False,6,,True,,True
+bank_transfers,to_currency_code,character(3),,False,7,,True,,True
+bank_transfers,amount_sent,"numeric(18,2)",,False,8,,True,,True
+bank_transfers,amount_received,"numeric(18,2)",,False,9,,True,,True
+bank_transfers,transfer_exchange_rate,"numeric(18,8)",,False,10,,True,,True
+bank_transfers,sent_value_gbp,"numeric(18,2)",,False,11,,True,,True
+bank_transfers,received_value_gbp,"numeric(18,2)",,False,12,,True,,True
+bank_transfers,transfer_fee,"numeric(18,2)",,False,13,,True,0,False
+bank_transfers,fee_currency_code,character(3),,True,14,,True,,False
+bank_transfers,fee_value_gbp,"numeric(18,2)",,False,15,,True,0,False
+bank_transfers,transfer_status,character varying(30),,False,16,,True,'DRAFT'::character varying,False
+bank_transfers,outgoing_bank_transaction_id,bigint,,True,17,,True,,False
+bank_transfers,incoming_bank_transaction_id,bigint,,True,18,,True,,False
+bank_transfers,requested_by_employee_id,bigint,,False,19,,True,,True
+bank_transfers,approved_by_employee_id,bigint,,True,20,,True,,False
+bank_transfers,posted_at,timestamp with time zone,,True,21,,True,,False
+bank_transfers,completed_at,timestamp with time zone,,True,22,,True,,False
+bank_transfers,notes,text,,True,23,,True,,False
+bank_transfers,created_at,timestamp with time zone,,False,24,,True,CURRENT_TIMESTAMP,False
+branches,branch_id,bigint,d,False,1,,True,,False
+branches,branch_code,character varying(20),,False,2,,True,,True
+branches,branch_name,character varying(100),,False,3,,True,,True
+branches,branch_type,character varying(25),,False,4,,True,,True
+branches,manager_id,bigint,,True,5,,True,,False
+branches,address_line,character varying(200),,True,6,,True,,False
+branches,city,character varying(100),,False,7,,True,,True
+branches,region,character varying(100),,True,8,,True,,False
+branches,postcode,character varying(20),,True,9,,True,,False
+branches,country_code,character(2),,False,10,,True,'GB'::bpchar,False
+branches,contact_number,character varying(30),,True,11,,True,,False
+branches,opened_date,date,,False,12,,True,,True
+branches,closed_date,date,,True,13,,True,,False
+branches,branch_status,character varying(15),,False,14,,True,'ACTIVE'::character varying,False
+branches,created_at,timestamp with time zone,,False,15,,True,CURRENT_TIMESTAMP,False
+branches,updated_at,timestamp with time zone,,False,16,,True,CURRENT_TIMESTAMP,False
+budget_versions,budget_version_id,bigint,d,False,1,,True,,False
+budget_versions,budget_version_code,character varying(50),,False,2,,True,,True
+budget_versions,budget_version_name,character varying(100),,False,3,,True,,True
+budget_versions,fiscal_year,integer,,False,4,,True,,True
+budget_versions,version_number,integer,,False,5,,True,,True
+budget_versions,budget_type,character varying(30),,False,6,,True,,True
+budget_versions,scenario_type,character varying(30),,False,7,,True,,True
+budget_versions,forecast_as_of_date,date,,True,8,,True,,False
+budget_versions,parent_budget_version_id,bigint,,True,9,,True,,False
+budget_versions,budget_status,character varying(30),,False,10,,True,'DRAFT'::character varying,False
+budget_versions,currency_code,character(3),,False,11,,True,'GBP'::bpchar,False
+budget_versions,is_baseline,boolean,,False,12,,True,false,False
+budget_versions,prepared_by_employee_id,bigint,,False,13,,True,,True
+budget_versions,approved_by_employee_id,bigint,,True,14,,True,,False
+budget_versions,approved_at,timestamp with time zone,,True,15,,True,,False
+budget_versions,description,text,,True,16,,True,,False
+budget_versions,created_at,timestamp with time zone,,False,17,,True,CURRENT_TIMESTAMP,False
+budget_versions,updated_at,timestamp with time zone,,False,18,,True,CURRENT_TIMESTAMP,False
+budgets,budget_id,bigint,d,False,1,,True,,False
+budgets,budget_version_id,bigint,,False,2,,True,,True
+budgets,fiscal_period_id,bigint,,False,3,,True,,True
+budgets,account_id,bigint,,False,4,,True,,True
+budgets,branch_id,bigint,,False,5,,True,,True
+budgets,department_id,bigint,,True,6,,True,,False
+budgets,budget_amount_gbp,"numeric(18,2)",,False,7,,True,,True
+budgets,budget_quantity,"numeric(15,3)",,True,8,,True,,False
+budgets,budget_unit_amount,"numeric(18,4)",,True,9,,True,,False
+budgets,planning_method,character varying(30),,True,10,,True,,False
+budgets,assumption_notes,text,,True,11,,True,,False
+budgets,created_by_employee_id,bigint,,False,12,,True,,True
+budgets,created_at,timestamp with time zone,,False,13,,True,CURRENT_TIMESTAMP,False
+budgets,updated_at,timestamp with time zone,,False,14,,True,CURRENT_TIMESTAMP,False
+currencies,currency_code,character(3),,False,1,,True,,True
+currencies,currency_name,character varying(100),,False,2,,True,,True
+currencies,currency_symbol,character varying(10),,True,3,,True,,False
+currencies,decimal_places,smallint,,False,4,,True,2,False
+currencies,is_active,boolean,,False,5,,True,true,False
+currencies,created_at,timestamp with time zone,,False,6,,True,CURRENT_TIMESTAMP,False
+customer_credit_note_allocations,customer_credit_note_allocation_id,bigint,d,False,1,,True,,False
+customer_credit_note_allocations,allocation_reference,character varying(50),,False,2,,True,,True
+customer_credit_note_allocations,customer_credit_note_id,bigint,,False,3,,True,,True
+customer_credit_note_allocations,customer_invoice_id,bigint,,False,4,,True,,True
+customer_credit_note_allocations,customer_id,bigint,,False,5,,True,,True
+customer_credit_note_allocations,currency_code,character(3),,False,6,,True,,True
+customer_credit_note_allocations,allocation_date,date,,False,7,,True,,True
+customer_credit_note_allocations,allocation_type,character varying(15),,False,8,,True,'APPLICATION'::character varying,False
+customer_credit_note_allocations,allocated_amount,"numeric(18,2)",,False,9,,True,,True
+customer_credit_note_allocations,signed_amount,"numeric(18,2)",,True,10,s,False,"
+CASE
+    WHEN ((allocation_type)::text = 'APPLICATION'::text) THEN allocated_amount
+    ELSE (- allocated_amount)
+END",False
+customer_credit_note_allocations,reversal_of_allocation_id,bigint,,True,11,,True,,False
+customer_credit_note_allocations,performed_by_employee_id,bigint,,True,12,,True,,False
+customer_credit_note_allocations,notes,text,,True,13,,True,,False
+customer_credit_note_allocations,created_at,timestamp with time zone,,False,14,,True,CURRENT_TIMESTAMP,False
+customer_credit_note_items,customer_credit_note_item_id,bigint,d,False,1,,True,,False
+customer_credit_note_items,customer_credit_note_id,bigint,,False,2,,True,,True
+customer_credit_note_items,line_number,integer,,False,3,,True,,True
+customer_credit_note_items,product_id,bigint,,True,4,,True,,False
+customer_credit_note_items,line_description,text,,True,5,,True,,False
+customer_credit_note_items,sales_order_item_id,bigint,,True,6,,True,,False
+customer_credit_note_items,quantity,"numeric(15,3)",,False,7,,True,,True
+customer_credit_note_items,unit_price,"numeric(18,4)",,False,8,,True,,True
+customer_credit_note_items,gross_amount,"numeric(18,2)",,True,9,s,False,"round((quantity * unit_price), 2)",False
+customer_credit_note_items,discount_amount,"numeric(18,2)",,False,10,,True,0,False
+customer_credit_note_items,net_amount,"numeric(18,2)",,True,11,s,False,"(round((quantity * unit_price), 2) - discount_amount)",False
+customer_credit_note_items,tax_rate_id,bigint,,True,12,,True,,False
+customer_credit_note_items,tax_rate_applied,"numeric(8,4)",,False,13,,True,0,False
+customer_credit_note_items,tax_amount,"numeric(18,2)",,False,14,,True,0,False
+customer_credit_note_items,line_total,"numeric(18,2)",,True,15,s,False,"((round((quantity * unit_price), 2) - discount_amount) + tax_amount)",False
+customer_credit_note_items,customer_invoice_item_id,bigint,,True,16,,True,,False
+customer_credit_note_items,credit_reason,character varying(25),,False,17,,True,,True
+customer_credit_note_items,created_at,timestamp with time zone,,False,18,,True,CURRENT_TIMESTAMP,False
+customer_credit_note_items,updated_at,timestamp with time zone,,False,19,,True,CURRENT_TIMESTAMP,False
+customer_credit_notes,customer_credit_note_id,bigint,d,False,1,,True,,False
+customer_credit_notes,credit_note_number,character varying(50),,False,2,,True,,True
+customer_credit_notes,customer_id,bigint,,False,3,,True,,True
+customer_credit_notes,branch_id,bigint,,False,4,,True,,True
+customer_credit_notes,customer_invoice_id,bigint,,True,5,,True,,False
+customer_credit_notes,credit_note_date,date,,False,6,,True,,True
+customer_credit_notes,accounting_date,date,,True,7,,True,,False
+customer_credit_notes,credit_reason,text,,False,8,,True,,True
+customer_credit_notes,currency_code,character(3),,False,9,,True,'GBP'::bpchar,False
+customer_credit_notes,exchange_rate_id,bigint,,True,10,,True,,False
+customer_credit_notes,exchange_rate_to_gbp,"numeric(18,8)",,False,11,,True,1,False
+customer_credit_notes,subtotal_amount,"numeric(18,2)",,False,12,,True,0,False
+customer_credit_notes,discount_amount,"numeric(18,2)",,False,13,,True,0,False
+customer_credit_notes,shipping_amount,"numeric(18,2)",,False,14,,True,0,False
+customer_credit_notes,tax_amount,"numeric(18,2)",,False,15,,True,0,False
+customer_credit_notes,total_amount,"numeric(18,2)",,True,16,s,False,(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount),False
+customer_credit_notes,total_amount_gbp,"numeric(18,2)",,True,17,s,False,"round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",False
+customer_credit_notes,document_status,character varying(20),,False,18,,True,'DRAFT'::character varying,False
+customer_credit_notes,posted_at,timestamp with time zone,,True,19,,True,,False
+customer_credit_notes,notes,text,,True,20,,True,,False
+customer_credit_notes,data_origin,character varying(25),,False,21,,True,,True
+customer_credit_notes,source_dataset,character varying(100),,True,22,,True,,False
+customer_credit_notes,source_record_id,character varying(150),,True,23,,True,,False
+customer_credit_notes,generation_batch_id,character varying(50),,True,24,,True,,False
+customer_credit_notes,created_at,timestamp with time zone,,False,25,,True,CURRENT_TIMESTAMP,False
+customer_credit_notes,updated_at,timestamp with time zone,,False,26,,True,CURRENT_TIMESTAMP,False
+customer_invoice_items,customer_invoice_item_id,bigint,d,False,1,,True,,False
+customer_invoice_items,customer_invoice_id,bigint,,False,2,,True,,True
+customer_invoice_items,line_number,integer,,False,3,,True,,True
+customer_invoice_items,product_id,bigint,,True,4,,True,,False
+customer_invoice_items,line_description,text,,True,5,,True,,False
+customer_invoice_items,sales_order_item_id,bigint,,True,6,,True,,False
+customer_invoice_items,quantity,"numeric(15,3)",,False,7,,True,,True
+customer_invoice_items,unit_price,"numeric(18,4)",,False,8,,True,,True
+customer_invoice_items,gross_amount,"numeric(18,2)",,True,9,s,False,"round((quantity * unit_price), 2)",False
+customer_invoice_items,discount_amount,"numeric(18,2)",,False,10,,True,0,False
+customer_invoice_items,net_amount,"numeric(18,2)",,True,11,s,False,"(round((quantity * unit_price), 2) - discount_amount)",False
+customer_invoice_items,tax_rate_id,bigint,,True,12,,True,,False
+customer_invoice_items,tax_rate_applied,"numeric(8,4)",,False,13,,True,0,False
+customer_invoice_items,tax_amount,"numeric(18,2)",,False,14,,True,0,False
+customer_invoice_items,line_total,"numeric(18,2)",,True,15,s,False,"((round((quantity * unit_price), 2) - discount_amount) + tax_amount)",False
+customer_invoice_items,created_at,timestamp with time zone,,False,16,,True,CURRENT_TIMESTAMP,False
+customer_invoice_items,updated_at,timestamp with time zone,,False,17,,True,CURRENT_TIMESTAMP,False
+customer_invoices,customer_invoice_id,bigint,d,False,1,,True,,False
+customer_invoices,invoice_number,character varying(50),,False,2,,True,,True
+customer_invoices,customer_id,bigint,,False,3,,True,,True
+customer_invoices,branch_id,bigint,,False,4,,True,,True
+customer_invoices,sales_order_id,bigint,,True,5,,True,,False
+customer_invoices,invoice_date,date,,False,6,,True,,True
+customer_invoices,due_date,date,,False,7,,True,,True
+customer_invoices,accounting_date,date,,True,8,,True,,False
+customer_invoices,payment_terms_days,smallint,,False,9,,True,30,False
+customer_invoices,currency_code,character(3),,False,10,,True,'GBP'::bpchar,False
+customer_invoices,exchange_rate_id,bigint,,True,11,,True,,False
+customer_invoices,exchange_rate_to_gbp,"numeric(18,8)",,False,12,,True,1,False
+customer_invoices,subtotal_amount,"numeric(18,2)",,False,13,,True,0,False
+customer_invoices,discount_amount,"numeric(18,2)",,False,14,,True,0,False
+customer_invoices,shipping_amount,"numeric(18,2)",,False,15,,True,0,False
+customer_invoices,tax_amount,"numeric(18,2)",,False,16,,True,0,False
+customer_invoices,total_amount,"numeric(18,2)",,True,17,s,False,(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount),False
+customer_invoices,total_amount_gbp,"numeric(18,2)",,True,18,s,False,"round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",False
+customer_invoices,document_status,character varying(20),,False,19,,True,'DRAFT'::character varying,False
+customer_invoices,posted_at,timestamp with time zone,,True,20,,True,,False
+customer_invoices,notes,text,,True,21,,True,,False
+customer_invoices,data_origin,character varying(25),,False,22,,True,,True
+customer_invoices,source_dataset,character varying(100),,True,23,,True,,False
+customer_invoices,source_record_id,character varying(150),,True,24,,True,,False
+customer_invoices,generation_batch_id,character varying(50),,True,25,,True,,False
+customer_invoices,created_at,timestamp with time zone,,False,26,,True,CURRENT_TIMESTAMP,False
+customer_invoices,updated_at,timestamp with time zone,,False,27,,True,CURRENT_TIMESTAMP,False
+customer_payment_allocations,customer_payment_allocation_id,bigint,d,False,1,,True,,False
+customer_payment_allocations,allocation_reference,character varying(50),,False,2,,True,,True
+customer_payment_allocations,customer_payment_id,bigint,,False,3,,True,,True
+customer_payment_allocations,customer_invoice_id,bigint,,False,4,,True,,True
+customer_payment_allocations,customer_id,bigint,,False,5,,True,,True
+customer_payment_allocations,currency_code,character(3),,False,6,,True,,True
+customer_payment_allocations,allocation_date,date,,False,7,,True,,True
+customer_payment_allocations,allocation_type,character varying(15),,False,8,,True,'APPLICATION'::character varying,False
+customer_payment_allocations,allocated_amount,"numeric(18,2)",,False,9,,True,,True
+customer_payment_allocations,signed_amount,"numeric(18,2)",,True,10,s,False,"
+CASE
+    WHEN ((allocation_type)::text = 'APPLICATION'::text) THEN allocated_amount
+    ELSE (- allocated_amount)
+END",False
+customer_payment_allocations,reversal_of_allocation_id,bigint,,True,11,,True,,False
+customer_payment_allocations,performed_by_employee_id,bigint,,True,12,,True,,False
+customer_payment_allocations,notes,text,,True,13,,True,,False
+customer_payment_allocations,created_at,timestamp with time zone,,False,14,,True,CURRENT_TIMESTAMP,False
+customer_payments,customer_payment_id,bigint,d,False,1,,True,,False
+customer_payments,payment_reference,character varying(50),,False,2,,True,,True
+customer_payments,customer_id,bigint,,False,3,,True,,True
+customer_payments,branch_id,bigint,,False,4,,True,,True
+customer_payments,payment_date,date,,False,5,,True,,True
+customer_payments,accounting_date,date,,True,6,,True,,False
+customer_payments,payment_method_id,bigint,,False,7,,True,,True
+customer_payments,bank_account_id,bigint,,True,8,,True,,False
+customer_payments,external_reference,character varying(100),,True,9,,True,,False
+customer_payments,currency_code,character(3),,False,10,,True,'GBP'::bpchar,False
+customer_payments,exchange_rate_id,bigint,,True,11,,True,,False
+customer_payments,exchange_rate_to_gbp,"numeric(18,8)",,False,12,,True,1,False
+customer_payments,amount,"numeric(18,2)",,False,13,,True,,True
+customer_payments,amount_gbp,"numeric(18,2)",,True,14,s,False,"round((amount * exchange_rate_to_gbp), 2)",False
+customer_payments,document_status,character varying(20),,False,15,,True,'DRAFT'::character varying,False
+customer_payments,posted_at,timestamp with time zone,,True,16,,True,,False
+customer_payments,notes,text,,True,17,,True,,False
+customer_payments,data_origin,character varying(25),,False,18,,True,,True
+customer_payments,source_dataset,character varying(100),,True,19,,True,,False
+customer_payments,source_record_id,character varying(150),,True,20,,True,,False
+customer_payments,generation_batch_id,character varying(50),,True,21,,True,,False
+customer_payments,created_at,timestamp with time zone,,False,22,,True,CURRENT_TIMESTAMP,False
+customer_payments,updated_at,timestamp with time zone,,False,23,,True,CURRENT_TIMESTAMP,False
+customer_refunds,customer_refund_id,bigint,d,False,1,,True,,False
+customer_refunds,refund_reference,character varying(50),,False,2,,True,,True
+customer_refunds,customer_id,bigint,,False,3,,True,,True
+customer_refunds,branch_id,bigint,,False,4,,True,,True
+customer_refunds,customer_payment_id,bigint,,True,5,,True,,False
+customer_refunds,customer_credit_note_id,bigint,,True,6,,True,,False
+customer_refunds,refund_date,date,,False,7,,True,,True
+customer_refunds,accounting_date,date,,True,8,,True,,False
+customer_refunds,refund_reason,text,,False,9,,True,,True
+customer_refunds,payment_method_id,bigint,,False,10,,True,,True
+customer_refunds,bank_account_id,bigint,,True,11,,True,,False
+customer_refunds,external_reference,character varying(100),,True,12,,True,,False
+customer_refunds,currency_code,character(3),,False,13,,True,'GBP'::bpchar,False
+customer_refunds,exchange_rate_id,bigint,,True,14,,True,,False
+customer_refunds,exchange_rate_to_gbp,"numeric(18,8)",,False,15,,True,1,False
+customer_refunds,amount,"numeric(18,2)",,False,16,,True,,True
+customer_refunds,amount_gbp,"numeric(18,2)",,True,17,s,False,"round((amount * exchange_rate_to_gbp), 2)",False
+customer_refunds,document_status,character varying(20),,False,18,,True,'DRAFT'::character varying,False
+customer_refunds,posted_at,timestamp with time zone,,True,19,,True,,False
+customer_refunds,notes,text,,True,20,,True,,False
+customer_refunds,data_origin,character varying(25),,False,21,,True,,True
+customer_refunds,source_dataset,character varying(100),,True,22,,True,,False
+customer_refunds,source_record_id,character varying(150),,True,23,,True,,False
+customer_refunds,generation_batch_id,character varying(50),,True,24,,True,,False
+customer_refunds,created_at,timestamp with time zone,,False,25,,True,CURRENT_TIMESTAMP,False
+customer_refunds,updated_at,timestamp with time zone,,False,26,,True,CURRENT_TIMESTAMP,False
+customers,customer_id,bigint,d,False,1,,True,,False
+customers,customer_code,character varying(25),,False,2,,True,,True
+customers,customer_type,character varying(15),,False,3,,True,,True
+customers,customer_name,character varying(150),,False,4,,True,,True
+customers,company_name,character varying(150),,True,5,,True,,False
+customers,email,character varying(150),,True,6,,True,,False
+customers,phone_number,character varying(30),,True,7,,True,,False
+customers,address_line,character varying(200),,True,8,,True,,False
+customers,city,character varying(100),,True,9,,True,,False
+customers,region,character varying(100),,True,10,,True,,False
+customers,postcode,character varying(20),,True,11,,True,,False
+customers,country_code,character(2),,False,12,,True,'GB'::bpchar,False
+customers,registration_date,date,,False,13,,True,,True
+customers,home_branch_id,bigint,,True,14,,True,,False
+customers,account_manager_id,bigint,,True,15,,True,,False
+customers,customer_segment,character varying(30),,True,16,,True,,False
+customers,credit_limit,"numeric(18,2)",,False,17,,True,0,False
+customers,credit_limit_currency_code,character(3),,False,18,,True,'GBP'::bpchar,False
+customers,payment_terms_days,smallint,,False,19,,True,0,False
+customers,preferred_currency_code,character(3),,False,20,,True,'GBP'::bpchar,False
+customers,credit_risk_rating,character varying(15),,True,21,,True,,False
+customers,customer_status,character varying(15),,False,22,,True,'ACTIVE'::character varying,False
+customers,data_origin,character varying(25),,False,23,,True,,True
+customers,source_dataset,character varying(100),,True,24,,True,,False
+customers,source_record_id,character varying(150),,True,25,,True,,False
+customers,generation_batch_id,character varying(50),,True,26,,True,,False
+customers,created_at,timestamp with time zone,,False,27,,True,CURRENT_TIMESTAMP,False
+customers,updated_at,timestamp with time zone,,False,28,,True,CURRENT_TIMESTAMP,False
+departments,department_id,bigint,d,False,1,,True,,False
+departments,branch_id,bigint,,False,2,,True,,True
+departments,department_code,character varying(25),,False,3,,True,,True
+departments,department_name,character varying(100),,False,4,,True,,True
+departments,department_type,character varying(30),,False,5,,True,,True
+departments,parent_department_id,bigint,,True,6,,True,,False
+departments,manager_id,bigint,,True,7,,True,,False
+departments,cost_centre_code,character varying(30),,False,8,,True,,True
+departments,is_active,boolean,,False,9,,True,true,False
+departments,created_at,timestamp with time zone,,False,10,,True,CURRENT_TIMESTAMP,False
+departments,updated_at,timestamp with time zone,,False,11,,True,CURRENT_TIMESTAMP,False
+employees,employee_id,bigint,d,False,1,,True,,False
+employees,employee_code,character varying(25),,False,2,,True,,True
+employees,first_name,character varying(75),,False,3,,True,,True
+employees,last_name,character varying(75),,False,4,,True,,True
+employees,email,character varying(150),,True,5,,True,,False
+employees,branch_id,bigint,,False,6,,True,,True
+employees,department_id,bigint,,False,7,,True,,True
+employees,manager_id,bigint,,True,8,,True,,False
+employees,job_title,character varying(100),,False,9,,True,,True
+employees,employment_type,character varying(20),,False,10,,True,,True
+employees,hire_date,date,,False,11,,True,,True
+employees,termination_date,date,,True,12,,True,,False
+employees,annual_salary,"numeric(18,2)",,True,13,,True,,False
+employees,salary_currency_code,character(3),,False,14,,True,'GBP'::bpchar,False
+employees,employment_status,character varying(20),,False,15,,True,'ACTIVE'::character varying,False
+employees,created_at,timestamp with time zone,,False,16,,True,CURRENT_TIMESTAMP,False
+employees,updated_at,timestamp with time zone,,False,17,,True,CURRENT_TIMESTAMP,False
+exchange_rates,exchange_rate_id,bigint,d,False,1,,True,,False
+exchange_rates,base_currency_code,character(3),,False,2,,True,,True
+exchange_rates,quote_currency_code,character(3),,False,3,,True,,True
+exchange_rates,effective_date,date,,False,4,,True,,True
+exchange_rates,rate_type,character varying(25),,False,5,,True,,True
+exchange_rates,exchange_rate,"numeric(18,8)",,False,6,,True,,True
+exchange_rates,rate_source,character varying(100),,True,7,,True,,False
+exchange_rates,created_at,timestamp with time zone,,False,8,,True,CURRENT_TIMESTAMP,False
+expense_categories,expense_category_id,bigint,d,False,1,,True,,False
+expense_categories,category_code,character varying(30),,False,2,,True,,True
+expense_categories,category_name,character varying(100),,False,3,,True,,True
+expense_categories,parent_category_id,bigint,,True,4,,True,,False
+expense_categories,default_account_id,bigint,,False,5,,True,,True
+expense_categories,expense_type,character varying(30),,False,6,,True,,True
+expense_categories,cost_behaviour,character varying(30),,False,7,,True,,True
+expense_categories,description,text,,True,8,,True,,False
+expense_categories,requires_approval,boolean,,False,9,,True,true,False
+expense_categories,is_active,boolean,,False,10,,True,true,False
+expense_categories,created_at,timestamp with time zone,,False,11,,True,CURRENT_TIMESTAMP,False
+expense_categories,updated_at,timestamp with time zone,,False,12,,True,CURRENT_TIMESTAMP,False
+expenses,expense_id,bigint,d,False,1,,True,,False
+expenses,expense_reference,character varying(50),,False,2,,True,,True
+expenses,expense_category_id,bigint,,False,3,,True,,True
+expenses,account_id,bigint,,False,4,,True,,True
+expenses,branch_id,bigint,,False,5,,True,,True
+expenses,department_id,bigint,,True,6,,True,,False
+expenses,employee_id,bigint,,True,7,,True,,False
+expenses,supplier_id,bigint,,True,8,,True,,False
+expenses,expense_date,date,,False,9,,True,,True
+expenses,payment_date,date,,True,10,,True,,False
+expenses,expense_description,text,,False,11,,True,,True
+expenses,expense_status,character varying(30),,False,12,,True,'DRAFT'::character varying,False
+expenses,payment_method_id,bigint,,True,13,,True,,False
+expenses,bank_account_id,bigint,,True,14,,True,,False
+expenses,currency_code,character(3),,False,15,,True,'GBP'::bpchar,False
+expenses,exchange_rate_id,bigint,,True,16,,True,,False
+expenses,exchange_rate_to_gbp,"numeric(18,8)",,False,17,,True,1,False
+expenses,net_amount,"numeric(18,2)",,False,18,,True,,True
+expenses,tax_rate_id,bigint,,True,19,,True,,False
+expenses,tax_amount,"numeric(18,2)",,False,20,,True,0,False
+expenses,recoverable_tax_amount,"numeric(18,2)",,False,21,,True,0,False
+expenses,gross_amount,"numeric(18,2)",,True,22,s,False,(net_amount + tax_amount),False
+expenses,gross_amount_gbp,"numeric(18,2)",,True,23,s,False,"round(((net_amount + tax_amount) * exchange_rate_to_gbp), 2)",False
+expenses,recognised_cost,"numeric(18,2)",,True,24,s,False,((net_amount + tax_amount) - recoverable_tax_amount),False
+expenses,receipt_reference,character varying(100),,True,25,,True,,False
+expenses,approved_by_employee_id,bigint,,True,26,,True,,False
+expenses,approved_at,timestamp with time zone,,True,27,,True,,False
+expenses,posted_at,timestamp with time zone,,True,28,,True,,False
+expenses,notes,text,,True,29,,True,,False
+expenses,data_origin,character varying(25),,False,30,,True,,True
+expenses,source_dataset,character varying(100),,True,31,,True,,False
+expenses,source_record_id,character varying(150),,True,32,,True,,False
+expenses,generation_batch_id,character varying(50),,True,33,,True,,False
+expenses,created_at,timestamp with time zone,,False,34,,True,CURRENT_TIMESTAMP,False
+expenses,updated_at,timestamp with time zone,,False,35,,True,CURRENT_TIMESTAMP,False
+fiscal_periods,fiscal_period_id,bigint,d,False,1,,True,,False
+fiscal_periods,fiscal_year,smallint,,False,2,,True,,True
+fiscal_periods,period_number,smallint,,False,3,,True,,True
+fiscal_periods,period_name,character varying(30),,False,4,,True,,True
+fiscal_periods,start_date,date,,False,5,,True,,True
+fiscal_periods,end_date,date,,False,6,,True,,True
+fiscal_periods,period_status,character varying(15),,False,7,,True,'OPEN'::character varying,False
+fiscal_periods,closed_at,timestamp with time zone,,True,8,,True,,False
+fiscal_periods,closed_by_employee_id,bigint,,True,9,,True,,False
+fiscal_periods,created_at,timestamp with time zone,,False,10,,True,CURRENT_TIMESTAMP,False
+fixed_asset_categories,asset_category_id,bigint,d,False,1,,True,,False
+fixed_asset_categories,category_code,character varying(30),,False,2,,True,,True
+fixed_asset_categories,category_name,character varying(100),,False,3,,True,,True
+fixed_asset_categories,parent_category_id,bigint,,True,4,,True,,False
+fixed_asset_categories,asset_account_id,bigint,,False,5,,True,,True
+fixed_asset_categories,accumulated_depreciation_account_id,bigint,,True,6,,True,,False
+fixed_asset_categories,depreciation_expense_account_id,bigint,,True,7,,True,,False
+fixed_asset_categories,impairment_expense_account_id,bigint,,True,8,,True,,False
+fixed_asset_categories,accumulated_impairment_account_id,bigint,,True,9,,True,,False
+fixed_asset_categories,disposal_gain_account_id,bigint,,False,10,,True,,True
+fixed_asset_categories,disposal_loss_account_id,bigint,,False,11,,True,,True
+fixed_asset_categories,default_depreciation_method,character varying(20),,False,12,,True,,True
+fixed_asset_categories,default_useful_life_months,integer,,True,13,,True,,False
+fixed_asset_categories,default_depreciation_rate_pct,"numeric(8,4)",,True,14,,True,,False
+fixed_asset_categories,default_residual_value_pct,"numeric(8,4)",,False,15,,True,0,False
+fixed_asset_categories,capitalisation_threshold_gbp,"numeric(18,2)",,False,16,,True,0,False
+fixed_asset_categories,is_depreciable,boolean,,False,17,,True,true,False
+fixed_asset_categories,description,text,,True,18,,True,,False
+fixed_asset_categories,is_active,boolean,,False,19,,True,true,False
+fixed_asset_categories,created_at,timestamp with time zone,,False,20,,True,CURRENT_TIMESTAMP,False
+fixed_asset_categories,updated_at,timestamp with time zone,,False,21,,True,CURRENT_TIMESTAMP,False
+fixed_asset_transactions,asset_transaction_id,bigint,d,False,1,,True,,False
+fixed_asset_transactions,transaction_reference,character varying(50),,False,2,,True,,True
+fixed_asset_transactions,asset_id,bigint,,False,3,,True,,True
+fixed_asset_transactions,fiscal_period_id,bigint,,False,4,,True,,True
+fixed_asset_transactions,transaction_date,date,,False,5,,True,,True
+fixed_asset_transactions,transaction_type,character varying(30),,False,6,,True,,True
+fixed_asset_transactions,transaction_status,character varying(20),,False,7,,True,'DRAFT'::character varying,False
+fixed_asset_transactions,approved_by_employee_id,bigint,,True,8,,True,,False
+fixed_asset_transactions,posted_at,timestamp with time zone,,True,9,,True,,False
+fixed_asset_transactions,branch_id,bigint,,False,10,,True,,True
+fixed_asset_transactions,department_id,bigint,,True,11,,True,,False
+fixed_asset_transactions,from_branch_id,bigint,,True,12,,True,,False
+fixed_asset_transactions,to_branch_id,bigint,,True,13,,True,,False
+fixed_asset_transactions,currency_code,character(3),,False,14,,True,'GBP'::bpchar,False
+fixed_asset_transactions,exchange_rate_id,bigint,,True,15,,True,,False
+fixed_asset_transactions,exchange_rate_to_gbp,"numeric(18,8)",,False,16,,True,1,False
+fixed_asset_transactions,transaction_amount,"numeric(18,2)",,False,17,,True,0,False
+fixed_asset_transactions,gross_cost_change_gbp,"numeric(18,2)",,False,18,,True,0,False
+fixed_asset_transactions,accumulated_depreciation_change_gbp,"numeric(18,2)",,False,19,,True,0,False
+fixed_asset_transactions,accumulated_impairment_change_gbp,"numeric(18,2)",,False,20,,True,0,False
+fixed_asset_transactions,carrying_value_change_gbp,"numeric(18,2)",,True,21,s,False,((gross_cost_change_gbp - accumulated_depreciation_change_gbp) - accumulated_impairment_change_gbp),False
+fixed_asset_transactions,disposal_proceeds_gbp,"numeric(18,2)",,False,22,,True,0,False
+fixed_asset_transactions,disposal_cost_gbp,"numeric(18,2)",,False,23,,True,0,False
+fixed_asset_transactions,supplier_invoice_item_id,bigint,,True,24,,True,,False
+fixed_asset_transactions,journal_entry_id,bigint,,True,25,,True,,False
+fixed_asset_transactions,reversal_of_transaction_id,bigint,,True,26,,True,,False
+fixed_asset_transactions,description,text,,True,27,,True,,False
+fixed_asset_transactions,data_origin,character varying(25),,False,28,,True,,True
+fixed_asset_transactions,source_dataset,character varying(100),,True,29,,True,,False
+fixed_asset_transactions,source_record_id,character varying(150),,True,30,,True,,False
+fixed_asset_transactions,generation_batch_id,character varying(50),,True,31,,True,,False
+fixed_asset_transactions,created_at,timestamp with time zone,,False,32,,True,CURRENT_TIMESTAMP,False
+fixed_assets,asset_id,bigint,d,False,1,,True,,False
+fixed_assets,asset_code,character varying(40),,False,2,,True,,True
+fixed_assets,asset_name,character varying(150),,False,3,,True,,True
+fixed_assets,asset_category_id,bigint,,False,4,,True,,True
+fixed_assets,parent_asset_id,bigint,,True,5,,True,,False
+fixed_assets,branch_id,bigint,,False,6,,True,,True
+fixed_assets,department_id,bigint,,True,7,,True,,False
+fixed_assets,warehouse_id,bigint,,True,8,,True,,False
+fixed_assets,supplier_id,bigint,,True,9,,True,,False
+fixed_assets,purchase_order_item_id,bigint,,True,10,,True,,False
+fixed_assets,supplier_invoice_item_id,bigint,,True,11,,True,,False
+fixed_assets,responsible_employee_id,bigint,,True,12,,True,,False
+fixed_assets,serial_number,character varying(100),,True,13,,True,,False
+fixed_assets,manufacturer,character varying(100),,True,14,,True,,False
+fixed_assets,model_name,character varying(100),,True,15,,True,,False
+fixed_assets,acquisition_date,date,,False,16,,True,,True
+fixed_assets,available_for_use_date,date,,True,17,,True,,False
+fixed_assets,currency_code,character(3),,False,18,,True,'GBP'::bpchar,False
+fixed_assets,exchange_rate_id,bigint,,True,19,,True,,False
+fixed_assets,exchange_rate_to_gbp,"numeric(18,8)",,False,20,,True,1,False
+fixed_assets,acquisition_cost,"numeric(18,2)",,False,21,,True,,True
+fixed_assets,capitalised_cost_gbp,"numeric(18,2)",,False,22,,True,,True
+fixed_assets,residual_value_gbp,"numeric(18,2)",,False,23,,True,0,False
+fixed_assets,useful_life_months,integer,,True,24,,True,,False
+fixed_assets,depreciation_method,character varying(20),,False,25,,True,,True
+fixed_assets,depreciation_rate_pct,"numeric(8,4)",,True,26,,True,,False
+fixed_assets,depreciation_start_date,date,,True,27,,True,,False
+fixed_assets,warranty_expiry_date,date,,True,28,,True,,False
+fixed_assets,asset_status,character varying(20),,False,29,,True,'CIP'::character varying,False
+fixed_assets,condition_status,character varying(20),,True,30,,True,,False
+fixed_assets,disposal_date,date,,True,31,,True,,False
+fixed_assets,location_description,text,,True,32,,True,,False
+fixed_assets,notes,text,,True,33,,True,,False
+fixed_assets,data_origin,character varying(25),,False,34,,True,,True
+fixed_assets,source_dataset,character varying(100),,True,35,,True,,False
+fixed_assets,source_record_id,character varying(150),,True,36,,True,,False
+fixed_assets,generation_batch_id,character varying(50),,True,37,,True,,False
+fixed_assets,created_at,timestamp with time zone,,False,38,,True,CURRENT_TIMESTAMP,False
+fixed_assets,updated_at,timestamp with time zone,,False,39,,True,CURRENT_TIMESTAMP,False
+inventory_balances,inventory_balance_id,bigint,d,False,1,,True,,False
+inventory_balances,product_id,bigint,,False,2,,True,,True
+inventory_balances,warehouse_id,bigint,,False,3,,True,,True
+inventory_balances,quantity_on_hand,"numeric(15,3)",,False,4,,True,0,False
+inventory_balances,quantity_reserved,"numeric(15,3)",,False,5,,True,0,False
+inventory_balances,quantity_available,"numeric(15,3)",,True,6,s,False,(quantity_on_hand - quantity_reserved),False
+inventory_balances,average_unit_cost_gbp,"numeric(18,4)",,False,7,,True,0,False
+inventory_balances,inventory_value_gbp,"numeric(18,2)",,False,8,,True,0,False
+inventory_balances,reorder_level,"numeric(15,3)",,False,9,,True,0,False
+inventory_balances,reorder_quantity,"numeric(15,3)",,False,10,,True,0,False
+inventory_balances,safety_stock_quantity,"numeric(15,3)",,False,11,,True,0,False
+inventory_balances,last_movement_at,timestamp with time zone,,True,12,,True,,False
+inventory_balances,last_counted_at,timestamp with time zone,,True,13,,True,,False
+inventory_balances,created_at,timestamp with time zone,,False,14,,True,CURRENT_TIMESTAMP,False
+inventory_balances,updated_at,timestamp with time zone,,False,15,,True,CURRENT_TIMESTAMP,False
+inventory_movements,inventory_movement_id,bigint,d,False,1,,True,,False
+inventory_movements,movement_reference,character varying(50),,False,2,,True,,True
+inventory_movements,product_id,bigint,,False,3,,True,,True
+inventory_movements,warehouse_id,bigint,,False,4,,True,,True
+inventory_movements,movement_type,character varying(30),,False,5,,True,,True
+inventory_movements,movement_date,timestamp with time zone,,False,6,,True,,True
+inventory_movements,quantity_change,"numeric(15,3)",,False,7,,True,,True
+inventory_movements,unit_cost_gbp,"numeric(18,4)",,False,8,,True,,True
+inventory_movements,total_cost_gbp,"numeric(18,2)",,False,9,,True,,True
+inventory_movements,quantity_before,"numeric(15,3)",,False,10,,True,,True
+inventory_movements,quantity_after,"numeric(15,3)",,True,11,s,False,(quantity_before + quantity_change),False
+inventory_movements,average_cost_before_gbp,"numeric(18,4)",,False,12,,True,,True
+inventory_movements,average_cost_after_gbp,"numeric(18,4)",,False,13,,True,,True
+inventory_movements,purchase_order_item_id,bigint,,True,14,,True,,False
+inventory_movements,sales_order_item_id,bigint,,True,15,,True,,False
+inventory_movements,related_warehouse_id,bigint,,True,16,,True,,False
+inventory_movements,transfer_reference,character varying(50),,True,17,,True,,False
+inventory_movements,reversal_of_movement_id,bigint,,True,18,,True,,False
+inventory_movements,reference_type,character varying(40),,True,19,,True,,False
+inventory_movements,reference_id,bigint,,True,20,,True,,False
+inventory_movements,performed_by_employee_id,bigint,,True,21,,True,,False
+inventory_movements,movement_reason,text,,True,22,,True,,False
+inventory_movements,data_origin,character varying(25),,False,23,,True,,True
+inventory_movements,source_dataset,character varying(100),,True,24,,True,,False
+inventory_movements,source_record_id,character varying(150),,True,25,,True,,False
+inventory_movements,generation_batch_id,character varying(50),,True,26,,True,,False
+inventory_movements,created_at,timestamp with time zone,,False,27,,True,CURRENT_TIMESTAMP,False
+journal_entries,journal_entry_id,bigint,d,False,1,,True,,False
+journal_entries,journal_reference,character varying(50),,False,2,,True,,True
+journal_entries,fiscal_period_id,bigint,,False,3,,True,,True
+journal_entries,entry_date,date,,False,4,,True,,True
+journal_entries,posting_date,date,,True,5,,True,,False
+journal_entries,journal_type,character varying(30),,False,6,,True,,True
+journal_entries,journal_status,character varying(30),,False,7,,True,'DRAFT'::character varying,False
+journal_entries,functional_currency_code,character(3),,False,8,,True,'GBP'::bpchar,False
+journal_entries,source_type,character varying(30),,True,9,,True,,False
+journal_entries,source_id,bigint,,True,10,,True,,False
+journal_entries,posting_event_key,character varying(150),,False,11,,True,,True
+journal_entries,description,text,,False,12,,True,,True
+journal_entries,reversal_of_journal_entry_id,bigint,,True,13,,True,,False
+journal_entries,prepared_by_employee_id,bigint,,False,14,,True,,True
+journal_entries,approved_by_employee_id,bigint,,True,15,,True,,False
+journal_entries,approved_at,timestamp with time zone,,True,16,,True,,False
+journal_entries,posted_at,timestamp with time zone,,True,17,,True,,False
+journal_entries,is_system_generated,boolean,,False,18,,True,false,False
+journal_entries,notes,text,,True,19,,True,,False
+journal_entries,created_at,timestamp with time zone,,False,20,,True,CURRENT_TIMESTAMP,False
+journal_entries,updated_at,timestamp with time zone,,False,21,,True,CURRENT_TIMESTAMP,False
+journal_entry_lines,journal_entry_line_id,bigint,d,False,1,,True,,False
+journal_entry_lines,journal_entry_id,bigint,,False,2,,True,,True
+journal_entry_lines,line_number,integer,,False,3,,True,,True
+journal_entry_lines,account_id,bigint,,False,4,,True,,True
+journal_entry_lines,branch_id,bigint,,True,5,,True,,False
+journal_entry_lines,department_id,bigint,,True,6,,True,,False
+journal_entry_lines,customer_id,bigint,,True,7,,True,,False
+journal_entry_lines,supplier_id,bigint,,True,8,,True,,False
+journal_entry_lines,product_id,bigint,,True,9,,True,,False
+journal_entry_lines,warehouse_id,bigint,,True,10,,True,,False
+journal_entry_lines,bank_account_id,bigint,,True,11,,True,,False
+journal_entry_lines,currency_code,character(3),,False,12,,True,'GBP'::bpchar,False
+journal_entry_lines,exchange_rate_id,bigint,,True,13,,True,,False
+journal_entry_lines,exchange_rate_to_gbp,"numeric(18,8)",,False,14,,True,1,False
+journal_entry_lines,debit_amount,"numeric(18,2)",,False,15,,True,0,False
+journal_entry_lines,credit_amount,"numeric(18,2)",,False,16,,True,0,False
+journal_entry_lines,debit_amount_gbp,"numeric(18,2)",,False,17,,True,0,False
+journal_entry_lines,credit_amount_gbp,"numeric(18,2)",,False,18,,True,0,False
+journal_entry_lines,net_amount_gbp,"numeric(18,2)",,True,19,s,False,(debit_amount_gbp - credit_amount_gbp),False
+journal_entry_lines,cash_flow_category,character varying(30),,True,20,,True,,False
+journal_entry_lines,cash_flow_subcategory,character varying(50),,True,21,,True,,False
+journal_entry_lines,line_description,text,,True,22,,True,,False
+journal_entry_lines,created_at,timestamp with time zone,,False,23,,True,CURRENT_TIMESTAMP,False
+loan_repayment_schedules,schedule_id,bigint,d,False,1,,True,,False
+loan_repayment_schedules,loan_id,bigint,,False,2,,True,,True
+loan_repayment_schedules,schedule_version,integer,,False,3,,True,1,False
+loan_repayment_schedules,version_effective_date,date,,False,4,,True,,True
+loan_repayment_schedules,installment_number,integer,,False,5,,True,,True
+loan_repayment_schedules,due_date,date,,False,6,,True,,True
+loan_repayment_schedules,interest_period_start,date,,False,7,,True,,True
+loan_repayment_schedules,interest_period_end,date,,False,8,,True,,True
+loan_repayment_schedules,currency_code,character(3),,False,9,,True,'GBP'::bpchar,False
+loan_repayment_schedules,opening_principal,"numeric(18,2)",,False,10,,True,,True
+loan_repayment_schedules,applied_interest_rate_pct,"numeric(8,4)",,False,11,,True,,True
+loan_repayment_schedules,scheduled_principal,"numeric(18,2)",,False,12,,True,,True
+loan_repayment_schedules,scheduled_interest,"numeric(18,2)",,False,13,,True,,True
+loan_repayment_schedules,scheduled_fees,"numeric(18,2)",,False,14,,True,0,False
+loan_repayment_schedules,scheduled_total_payment,"numeric(18,2)",,True,15,s,False,((scheduled_principal + scheduled_interest) + scheduled_fees),False
+loan_repayment_schedules,closing_principal,"numeric(18,2)",,False,16,,True,,True
+loan_repayment_schedules,schedule_status,character varying(20),,False,17,,True,'SCHEDULED'::character varying,False
+loan_repayment_schedules,created_at,timestamp with time zone,,False,18,,True,CURRENT_TIMESTAMP,False
+loan_transactions,loan_transaction_id,bigint,d,False,1,,True,,False
+loan_transactions,transaction_reference,character varying(50),,False,2,,True,,True
+loan_transactions,payment_group_reference,character varying(50),,True,3,,True,,False
+loan_transactions,loan_id,bigint,,False,4,,True,,True
+loan_transactions,schedule_id,bigint,,True,5,,True,,False
+loan_transactions,fiscal_period_id,bigint,,False,6,,True,,True
+loan_transactions,transaction_date,date,,False,7,,True,,True
+loan_transactions,transaction_type,character varying(30),,False,8,,True,,True
+loan_transactions,transaction_status,character varying(20),,False,9,,True,'DRAFT'::character varying,False
+loan_transactions,approved_by_employee_id,bigint,,True,10,,True,,False
+loan_transactions,posted_at,timestamp with time zone,,True,11,,True,,False
+loan_transactions,bank_account_id,bigint,,True,12,,True,,False
+loan_transactions,bank_transaction_id,bigint,,True,13,,True,,False
+loan_transactions,currency_code,character(3),,False,14,,True,'GBP'::bpchar,False
+loan_transactions,exchange_rate_id,bigint,,True,15,,True,,False
+loan_transactions,exchange_rate_to_gbp,"numeric(18,8)",,False,16,,True,1,False
+loan_transactions,principal_change,"numeric(18,2)",,False,17,,True,0,False
+loan_transactions,interest_payable_change,"numeric(18,2)",,False,18,,True,0,False
+loan_transactions,interest_expense_amount,"numeric(18,2)",,False,19,,True,0,False
+loan_transactions,fee_expense_amount,"numeric(18,2)",,False,20,,True,0,False
+loan_transactions,cash_amount,"numeric(18,2)",,False,21,,True,0,False
+loan_transactions,cash_amount_gbp,"numeric(18,2)",,True,22,s,False,"round((cash_amount * exchange_rate_to_gbp), 2)",False
+loan_transactions,journal_entry_id,bigint,,True,23,,True,,False
+loan_transactions,reversal_of_transaction_id,bigint,,True,24,,True,,False
+loan_transactions,description,text,,True,25,,True,,False
+loan_transactions,data_origin,character varying(25),,False,26,,True,,True
+loan_transactions,source_dataset,character varying(100),,True,27,,True,,False
+loan_transactions,source_record_id,character varying(150),,True,28,,True,,False
+loan_transactions,generation_batch_id,character varying(50),,True,29,,True,,False
+loan_transactions,created_at,timestamp with time zone,,False,30,,True,CURRENT_TIMESTAMP,False
+loans,loan_id,bigint,d,False,1,,True,,False
+loans,loan_reference,character varying(50),,False,2,,True,,True
+loans,loan_name,character varying(100),,False,3,,True,,True
+loans,lender_name,character varying(150),,False,4,,True,,True
+loans,loan_type,character varying(20),,False,5,,True,'TERM'::character varying,False
+loans,loan_purpose,text,,True,6,,True,,False
+loans,branch_id,bigint,,False,7,,True,,True
+loans,bank_account_id,bigint,,False,8,,True,,True
+loans,loan_liability_account_id,bigint,,False,9,,True,,True
+loans,interest_expense_account_id,bigint,,False,10,,True,,True
+loans,interest_payable_account_id,bigint,,False,11,,True,,True
+loans,currency_code,character(3),,False,12,,True,'GBP'::bpchar,False
+loans,approved_principal,"numeric(18,2)",,False,13,,True,,True
+loans,contract_date,date,,False,14,,True,,True
+loans,drawdown_start_date,date,,False,15,,True,,True
+loans,first_repayment_date,date,,False,16,,True,,True
+loans,maturity_date,date,,False,17,,True,,True
+loans,interest_rate_type,character varying(20),,False,18,,True,'FIXED'::character varying,False
+loans,annual_interest_rate_pct,"numeric(8,4)",,False,19,,True,,True
+loans,reference_rate_name,character varying(100),,True,20,,True,,False
+loans,interest_margin_pct,"numeric(8,4)",,True,21,,True,,False
+loans,repayment_method,character varying(30),,False,22,,True,,True
+loans,repayment_frequency,character varying(20),,False,23,,True,'MONTHLY'::character varying,False
+loans,term_months,integer,,False,24,,True,,True
+loans,arrangement_fee,"numeric(18,2)",,False,25,,True,0,False
+loans,is_secured,boolean,,False,26,,True,false,False
+loans,security_description,text,,True,27,,True,,False
+loans,loan_status,character varying(20),,False,28,,True,'APPROVED'::character varying,False
+loans,closed_date,date,,True,29,,True,,False
+loans,notes,text,,True,30,,True,,False
+loans,data_origin,character varying(25),,False,31,,True,,True
+loans,source_dataset,character varying(100),,True,32,,True,,False
+loans,source_record_id,character varying(150),,True,33,,True,,False
+loans,generation_batch_id,character varying(50),,True,34,,True,,False
+loans,created_at,timestamp with time zone,,False,35,,True,CURRENT_TIMESTAMP,False
+loans,updated_at,timestamp with time zone,,False,36,,True,CURRENT_TIMESTAMP,False
+payment_methods,payment_method_id,bigint,d,False,1,,True,,False
+payment_methods,method_code,character varying(30),,False,2,,True,,True
+payment_methods,method_name,character varying(100),,False,3,,True,,True
+payment_methods,method_category,character varying(30),,False,4,,True,,True
+payment_methods,is_electronic,boolean,,False,5,,True,false,False
+payment_methods,requires_bank_account,boolean,,False,6,,True,false,False
+payment_methods,is_active,boolean,,False,7,,True,true,False
+payment_methods,created_at,timestamp with time zone,,False,8,,True,CURRENT_TIMESTAMP,False
+product_categories,category_id,bigint,d,False,1,,True,,False
+product_categories,category_code,character varying(25),,False,2,,True,,True
+product_categories,category_name,character varying(100),,False,3,,True,,True
+product_categories,parent_category_id,bigint,,True,4,,True,,False
+product_categories,description,text,,True,5,,True,,False
+product_categories,default_tax_rate_id,bigint,,True,6,,True,,False
+product_categories,is_active,boolean,,False,7,,True,true,False
+product_categories,created_at,timestamp with time zone,,False,8,,True,CURRENT_TIMESTAMP,False
+product_categories,updated_at,timestamp with time zone,,False,9,,True,CURRENT_TIMESTAMP,False
+products,product_id,bigint,d,False,1,,True,,False
+products,sku,character varying(40),,False,2,,True,,True
+products,product_name,character varying(200),,False,3,,True,,True
+products,category_id,bigint,,False,4,,True,,True
+products,brand_name,character varying(100),,True,5,,True,,False
+products,product_description,text,,True,6,,True,,False
+products,unit_of_measure,character varying(20),,False,7,,True,'UNIT'::character varying,False
+products,standard_unit_cost,"numeric(18,4)",,False,8,,True,,True
+products,retail_unit_price,"numeric(18,4)",,False,9,,True,,True
+products,wholesale_unit_price,"numeric(18,4)",,True,10,,True,,False
+products,price_currency_code,character(3),,False,11,,True,'GBP'::bpchar,False
+products,default_tax_rate_id,bigint,,False,12,,True,,True
+products,default_reorder_level,"numeric(15,3)",,False,13,,True,0,False
+products,default_reorder_quantity,"numeric(15,3)",,False,14,,True,0,False
+products,default_supplier_id,bigint,,True,15,,True,,False
+products,launch_date,date,,False,16,,True,,True
+products,discontinued_date,date,,True,17,,True,,False
+products,product_status,character varying(20),,False,18,,True,'ACTIVE'::character varying,False
+products,data_origin,character varying(25),,False,19,,True,,True
+products,source_dataset,character varying(100),,True,20,,True,,False
+products,source_record_id,character varying(150),,True,21,,True,,False
+products,generation_batch_id,character varying(50),,True,22,,True,,False
+products,created_at,timestamp with time zone,,False,23,,True,CURRENT_TIMESTAMP,False
+products,updated_at,timestamp with time zone,,False,24,,True,CURRENT_TIMESTAMP,False
+purchase_order_items,purchase_order_item_id,bigint,d,False,1,,True,,False
+purchase_order_items,purchase_order_id,bigint,,False,2,,True,,True
+purchase_order_items,line_number,integer,,False,3,,True,,True
+purchase_order_items,product_id,bigint,,True,4,,True,,False
+purchase_order_items,line_description,text,,True,5,,True,,False
+purchase_order_items,item_type,character varying(25),,False,6,,True,,True
+purchase_order_items,quantity_ordered,"numeric(15,3)",,False,7,,True,,True
+purchase_order_items,quantity_received,"numeric(15,3)",,False,8,,True,0,False
+purchase_order_items,quantity_cancelled,"numeric(15,3)",,False,9,,True,0,False
+purchase_order_items,quantity_outstanding,"numeric(15,3)",,True,10,s,False,((quantity_ordered - quantity_received) - quantity_cancelled),False
+purchase_order_items,unit_cost,"numeric(18,4)",,False,11,,True,,True
+purchase_order_items,gross_amount,"numeric(18,2)",,True,12,s,False,"round((quantity_ordered * unit_cost), 2)",False
+purchase_order_items,discount_amount,"numeric(18,2)",,False,13,,True,0,False
+purchase_order_items,net_amount,"numeric(18,2)",,True,14,s,False,"(round((quantity_ordered * unit_cost), 2) - discount_amount)",False
+purchase_order_items,tax_rate_id,bigint,,True,15,,True,,False
+purchase_order_items,tax_rate_applied,"numeric(8,4)",,False,16,,True,0,False
+purchase_order_items,tax_amount,"numeric(18,2)",,False,17,,True,0,False
+purchase_order_items,line_total,"numeric(18,2)",,True,18,s,False,"((round((quantity_ordered * unit_cost), 2) - discount_amount) + tax_amount)",False
+purchase_order_items,expected_delivery_date,date,,True,19,,True,,False
+purchase_order_items,line_status,character varying(25),,False,20,,True,'PENDING'::character varying,False
+purchase_order_items,created_at,timestamp with time zone,,False,21,,True,CURRENT_TIMESTAMP,False
+purchase_order_items,updated_at,timestamp with time zone,,False,22,,True,CURRENT_TIMESTAMP,False
+purchase_orders,purchase_order_id,bigint,d,False,1,,True,,False
+purchase_orders,purchase_order_number,character varying(40),,False,2,,True,,True
+purchase_orders,supplier_id,bigint,,False,3,,True,,True
+purchase_orders,branch_id,bigint,,False,4,,True,,True
+purchase_orders,warehouse_id,bigint,,True,5,,True,,False
+purchase_orders,ordered_by_employee_id,bigint,,False,6,,True,,True
+purchase_orders,approved_by_employee_id,bigint,,True,7,,True,,False
+purchase_orders,order_date,timestamp with time zone,,False,8,,True,,True
+purchase_orders,approved_at,timestamp with time zone,,True,9,,True,,False
+purchase_orders,expected_delivery_date,date,,True,10,,True,,False
+purchase_orders,completed_at,timestamp with time zone,,True,11,,True,,False
+purchase_orders,cancelled_at,timestamp with time zone,,True,12,,True,,False
+purchase_orders,purchase_type,character varying(25),,False,13,,True,,True
+purchase_orders,purchase_status,character varying(25),,False,14,,True,'DRAFT'::character varying,False
+purchase_orders,currency_code,character(3),,False,15,,True,'GBP'::bpchar,False
+purchase_orders,exchange_rate_id,bigint,,True,16,,True,,False
+purchase_orders,exchange_rate_to_gbp,"numeric(18,8)",,False,17,,True,1,False
+purchase_orders,payment_terms_days,smallint,,False,18,,True,30,False
+purchase_orders,subtotal_amount,"numeric(18,2)",,False,19,,True,0,False
+purchase_orders,discount_amount,"numeric(18,2)",,False,20,,True,0,False
+purchase_orders,shipping_amount,"numeric(18,2)",,False,21,,True,0,False
+purchase_orders,tax_amount,"numeric(18,2)",,False,22,,True,0,False
+purchase_orders,total_amount,"numeric(18,2)",,True,23,s,False,(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount),False
+purchase_orders,total_amount_gbp,"numeric(18,2)",,True,24,s,False,"round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",False
+purchase_orders,supplier_reference,character varying(100),,True,25,,True,,False
+purchase_orders,notes,text,,True,26,,True,,False
+purchase_orders,data_origin,character varying(25),,False,27,,True,,True
+purchase_orders,source_dataset,character varying(100),,True,28,,True,,False
+purchase_orders,source_record_id,character varying(150),,True,29,,True,,False
+purchase_orders,generation_batch_id,character varying(50),,True,30,,True,,False
+purchase_orders,created_at,timestamp with time zone,,False,31,,True,CURRENT_TIMESTAMP,False
+purchase_orders,updated_at,timestamp with time zone,,False,32,,True,CURRENT_TIMESTAMP,False
+sales_order_items,sales_order_item_id,bigint,d,False,1,,True,,False
+sales_order_items,sales_order_id,bigint,,False,2,,True,,True
+sales_order_items,line_number,integer,,False,3,,True,,True
+sales_order_items,product_id,bigint,,False,4,,True,,True
+sales_order_items,warehouse_id,bigint,,True,5,,True,,False
+sales_order_items,quantity_ordered,"numeric(15,3)",,False,6,,True,,True
+sales_order_items,quantity_fulfilled,"numeric(15,3)",,False,7,,True,0,False
+sales_order_items,quantity_cancelled,"numeric(15,3)",,False,8,,True,0,False
+sales_order_items,quantity_outstanding,"numeric(15,3)",,True,9,s,False,((quantity_ordered - quantity_fulfilled) - quantity_cancelled),False
+sales_order_items,unit_price,"numeric(18,4)",,False,10,,True,,True
+sales_order_items,estimated_unit_cost_gbp,"numeric(18,4)",,True,11,,True,,False
+sales_order_items,gross_amount,"numeric(18,2)",,True,12,s,False,"round((quantity_ordered * unit_price), 2)",False
+sales_order_items,discount_amount,"numeric(18,2)",,False,13,,True,0,False
+sales_order_items,net_amount,"numeric(18,2)",,True,14,s,False,"(round((quantity_ordered * unit_price), 2) - discount_amount)",False
+sales_order_items,tax_rate_id,bigint,,True,15,,True,,False
+sales_order_items,tax_rate_applied,"numeric(8,4)",,False,16,,True,0,False
+sales_order_items,tax_amount,"numeric(18,2)",,False,17,,True,0,False
+sales_order_items,line_total,"numeric(18,2)",,True,18,s,False,"((round((quantity_ordered * unit_price), 2) - discount_amount) + tax_amount)",False
+sales_order_items,line_status,character varying(25),,False,19,,True,'PENDING'::character varying,False
+sales_order_items,created_at,timestamp with time zone,,False,20,,True,CURRENT_TIMESTAMP,False
+sales_order_items,updated_at,timestamp with time zone,,False,21,,True,CURRENT_TIMESTAMP,False
+sales_orders,sales_order_id,bigint,d,False,1,,True,,False
+sales_orders,order_number,character varying(40),,False,2,,True,,True
+sales_orders,customer_id,bigint,,False,3,,True,,True
+sales_orders,branch_id,bigint,,False,4,,True,,True
+sales_orders,employee_id,bigint,,True,5,,True,,False
+sales_orders,order_date,timestamp with time zone,,False,6,,True,,True
+sales_orders,required_delivery_date,date,,True,7,,True,,False
+sales_orders,completed_at,timestamp with time zone,,True,8,,True,,False
+sales_orders,cancelled_at,timestamp with time zone,,True,9,,True,,False
+sales_orders,order_type,character varying(20),,False,10,,True,,True
+sales_orders,sales_channel,character varying(25),,False,11,,True,,True
+sales_orders,order_status,character varying(25),,False,12,,True,'DRAFT'::character varying,False
+sales_orders,currency_code,character(3),,False,13,,True,'GBP'::bpchar,False
+sales_orders,exchange_rate_id,bigint,,True,14,,True,,False
+sales_orders,exchange_rate_to_gbp,"numeric(18,8)",,False,15,,True,1,False
+sales_orders,subtotal_amount,"numeric(18,2)",,False,16,,True,0,False
+sales_orders,discount_amount,"numeric(18,2)",,False,17,,True,0,False
+sales_orders,shipping_amount,"numeric(18,2)",,False,18,,True,0,False
+sales_orders,tax_amount,"numeric(18,2)",,False,19,,True,0,False
+sales_orders,total_amount,"numeric(18,2)",,True,20,s,False,(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount),False
+sales_orders,total_amount_gbp,"numeric(18,2)",,True,21,s,False,"round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",False
+sales_orders,cancellation_reason,text,,True,22,,True,,False
+sales_orders,notes,text,,True,23,,True,,False
+sales_orders,data_origin,character varying(25),,False,24,,True,,True
+sales_orders,source_dataset,character varying(100),,True,25,,True,,False
+sales_orders,source_record_id,character varying(150),,True,26,,True,,False
+sales_orders,generation_batch_id,character varying(50),,True,27,,True,,False
+sales_orders,created_at,timestamp with time zone,,False,28,,True,CURRENT_TIMESTAMP,False
+sales_orders,updated_at,timestamp with time zone,,False,29,,True,CURRENT_TIMESTAMP,False
+supplier_credit_note_allocations,supplier_credit_note_allocation_id,bigint,d,False,1,,True,,False
+supplier_credit_note_allocations,allocation_reference,character varying(50),,False,2,,True,,True
+supplier_credit_note_allocations,supplier_credit_note_id,bigint,,False,3,,True,,True
+supplier_credit_note_allocations,supplier_invoice_id,bigint,,False,4,,True,,True
+supplier_credit_note_allocations,supplier_id,bigint,,False,5,,True,,True
+supplier_credit_note_allocations,currency_code,character(3),,False,6,,True,,True
+supplier_credit_note_allocations,allocation_date,date,,False,7,,True,,True
+supplier_credit_note_allocations,allocation_type,character varying(15),,False,8,,True,'APPLICATION'::character varying,False
+supplier_credit_note_allocations,allocated_amount,"numeric(18,2)",,False,9,,True,,True
+supplier_credit_note_allocations,signed_amount,"numeric(18,2)",,True,10,s,False,"
+CASE
+    WHEN ((allocation_type)::text = 'APPLICATION'::text) THEN allocated_amount
+    ELSE (- allocated_amount)
+END",False
+supplier_credit_note_allocations,reversal_of_allocation_id,bigint,,True,11,,True,,False
+supplier_credit_note_allocations,performed_by_employee_id,bigint,,True,12,,True,,False
+supplier_credit_note_allocations,notes,text,,True,13,,True,,False
+supplier_credit_note_allocations,created_at,timestamp with time zone,,False,14,,True,CURRENT_TIMESTAMP,False
+supplier_credit_note_items,supplier_credit_note_item_id,bigint,d,False,1,,True,,False
+supplier_credit_note_items,supplier_credit_note_id,bigint,,False,2,,True,,True
+supplier_credit_note_items,line_number,integer,,False,3,,True,,True
+supplier_credit_note_items,product_id,bigint,,True,4,,True,,False
+supplier_credit_note_items,line_description,text,,True,5,,True,,False
+supplier_credit_note_items,purchase_order_item_id,bigint,,True,6,,True,,False
+supplier_credit_note_items,quantity,"numeric(15,3)",,False,7,,True,,True
+supplier_credit_note_items,unit_cost,"numeric(18,4)",,False,8,,True,,True
+supplier_credit_note_items,gross_amount,"numeric(18,2)",,True,9,s,False,"round((quantity * unit_cost), 2)",False
+supplier_credit_note_items,discount_amount,"numeric(18,2)",,False,10,,True,0,False
+supplier_credit_note_items,net_amount,"numeric(18,2)",,True,11,s,False,"(round((quantity * unit_cost), 2) - discount_amount)",False
+supplier_credit_note_items,tax_rate_id,bigint,,True,12,,True,,False
+supplier_credit_note_items,tax_rate_applied,"numeric(8,4)",,False,13,,True,0,False
+supplier_credit_note_items,tax_amount,"numeric(18,2)",,False,14,,True,0,False
+supplier_credit_note_items,line_total,"numeric(18,2)",,True,15,s,False,"((round((quantity * unit_cost), 2) - discount_amount) + tax_amount)",False
+supplier_credit_note_items,supplier_invoice_item_id,bigint,,True,16,,True,,False
+supplier_credit_note_items,credit_reason,character varying(25),,False,17,,True,,True
+supplier_credit_note_items,account_id,bigint,,False,18,,True,,True
+supplier_credit_note_items,recoverable_tax_amount,"numeric(18,2)",,False,19,,True,0,False
+supplier_credit_note_items,created_at,timestamp with time zone,,False,20,,True,CURRENT_TIMESTAMP,False
+supplier_credit_note_items,updated_at,timestamp with time zone,,False,21,,True,CURRENT_TIMESTAMP,False
+supplier_credit_notes,supplier_credit_note_id,bigint,d,False,1,,True,,False
+supplier_credit_notes,credit_note_number,character varying(50),,False,2,,True,,True
+supplier_credit_notes,supplier_id,bigint,,False,3,,True,,True
+supplier_credit_notes,branch_id,bigint,,False,4,,True,,True
+supplier_credit_notes,supplier_invoice_id,bigint,,True,5,,True,,False
+supplier_credit_notes,credit_note_date,date,,False,6,,True,,True
+supplier_credit_notes,accounting_date,date,,True,7,,True,,False
+supplier_credit_notes,credit_reason,text,,False,8,,True,,True
+supplier_credit_notes,currency_code,character(3),,False,9,,True,'GBP'::bpchar,False
+supplier_credit_notes,exchange_rate_id,bigint,,True,10,,True,,False
+supplier_credit_notes,exchange_rate_to_gbp,"numeric(18,8)",,False,11,,True,1,False
+supplier_credit_notes,subtotal_amount,"numeric(18,2)",,False,12,,True,0,False
+supplier_credit_notes,discount_amount,"numeric(18,2)",,False,13,,True,0,False
+supplier_credit_notes,shipping_amount,"numeric(18,2)",,False,14,,True,0,False
+supplier_credit_notes,tax_amount,"numeric(18,2)",,False,15,,True,0,False
+supplier_credit_notes,total_amount,"numeric(18,2)",,True,16,s,False,(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount),False
+supplier_credit_notes,total_amount_gbp,"numeric(18,2)",,True,17,s,False,"round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",False
+supplier_credit_notes,document_status,character varying(20),,False,18,,True,'DRAFT'::character varying,False
+supplier_credit_notes,posted_at,timestamp with time zone,,True,19,,True,,False
+supplier_credit_notes,notes,text,,True,20,,True,,False
+supplier_credit_notes,data_origin,character varying(25),,False,21,,True,,True
+supplier_credit_notes,source_dataset,character varying(100),,True,22,,True,,False
+supplier_credit_notes,source_record_id,character varying(150),,True,23,,True,,False
+supplier_credit_notes,generation_batch_id,character varying(50),,True,24,,True,,False
+supplier_credit_notes,created_at,timestamp with time zone,,False,25,,True,CURRENT_TIMESTAMP,False
+supplier_credit_notes,updated_at,timestamp with time zone,,False,26,,True,CURRENT_TIMESTAMP,False
+supplier_invoice_items,supplier_invoice_item_id,bigint,d,False,1,,True,,False
+supplier_invoice_items,supplier_invoice_id,bigint,,False,2,,True,,True
+supplier_invoice_items,line_number,integer,,False,3,,True,,True
+supplier_invoice_items,product_id,bigint,,True,4,,True,,False
+supplier_invoice_items,line_description,text,,True,5,,True,,False
+supplier_invoice_items,purchase_order_item_id,bigint,,True,6,,True,,False
+supplier_invoice_items,quantity,"numeric(15,3)",,False,7,,True,,True
+supplier_invoice_items,unit_cost,"numeric(18,4)",,False,8,,True,,True
+supplier_invoice_items,gross_amount,"numeric(18,2)",,True,9,s,False,"round((quantity * unit_cost), 2)",False
+supplier_invoice_items,discount_amount,"numeric(18,2)",,False,10,,True,0,False
+supplier_invoice_items,net_amount,"numeric(18,2)",,True,11,s,False,"(round((quantity * unit_cost), 2) - discount_amount)",False
+supplier_invoice_items,tax_rate_id,bigint,,True,12,,True,,False
+supplier_invoice_items,tax_rate_applied,"numeric(8,4)",,False,13,,True,0,False
+supplier_invoice_items,tax_amount,"numeric(18,2)",,False,14,,True,0,False
+supplier_invoice_items,line_total,"numeric(18,2)",,True,15,s,False,"((round((quantity * unit_cost), 2) - discount_amount) + tax_amount)",False
+supplier_invoice_items,account_id,bigint,,False,16,,True,,True
+supplier_invoice_items,recoverable_tax_amount,"numeric(18,2)",,False,17,,True,0,False
+supplier_invoice_items,created_at,timestamp with time zone,,False,18,,True,CURRENT_TIMESTAMP,False
+supplier_invoice_items,updated_at,timestamp with time zone,,False,19,,True,CURRENT_TIMESTAMP,False
+supplier_invoices,supplier_invoice_id,bigint,d,False,1,,True,,False
+supplier_invoices,invoice_number,character varying(50),,False,2,,True,,True
+supplier_invoices,supplier_id,bigint,,False,3,,True,,True
+supplier_invoices,branch_id,bigint,,False,4,,True,,True
+supplier_invoices,purchase_order_id,bigint,,True,5,,True,,False
+supplier_invoices,invoice_date,date,,False,6,,True,,True
+supplier_invoices,due_date,date,,False,7,,True,,True
+supplier_invoices,accounting_date,date,,True,8,,True,,False
+supplier_invoices,payment_terms_days,smallint,,False,9,,True,30,False
+supplier_invoices,currency_code,character(3),,False,10,,True,'GBP'::bpchar,False
+supplier_invoices,exchange_rate_id,bigint,,True,11,,True,,False
+supplier_invoices,exchange_rate_to_gbp,"numeric(18,8)",,False,12,,True,1,False
+supplier_invoices,subtotal_amount,"numeric(18,2)",,False,13,,True,0,False
+supplier_invoices,discount_amount,"numeric(18,2)",,False,14,,True,0,False
+supplier_invoices,shipping_amount,"numeric(18,2)",,False,15,,True,0,False
+supplier_invoices,tax_amount,"numeric(18,2)",,False,16,,True,0,False
+supplier_invoices,total_amount,"numeric(18,2)",,True,17,s,False,(((subtotal_amount - discount_amount) + shipping_amount) + tax_amount),False
+supplier_invoices,total_amount_gbp,"numeric(18,2)",,True,18,s,False,"round(((((subtotal_amount - discount_amount) + shipping_amount) + tax_amount) * exchange_rate_to_gbp), 2)",False
+supplier_invoices,document_status,character varying(20),,False,19,,True,'DRAFT'::character varying,False
+supplier_invoices,posted_at,timestamp with time zone,,True,20,,True,,False
+supplier_invoices,notes,text,,True,21,,True,,False
+supplier_invoices,data_origin,character varying(25),,False,22,,True,,True
+supplier_invoices,source_dataset,character varying(100),,True,23,,True,,False
+supplier_invoices,source_record_id,character varying(150),,True,24,,True,,False
+supplier_invoices,generation_batch_id,character varying(50),,True,25,,True,,False
+supplier_invoices,created_at,timestamp with time zone,,False,26,,True,CURRENT_TIMESTAMP,False
+supplier_invoices,updated_at,timestamp with time zone,,False,27,,True,CURRENT_TIMESTAMP,False
+supplier_payment_allocations,supplier_payment_allocation_id,bigint,d,False,1,,True,,False
+supplier_payment_allocations,allocation_reference,character varying(50),,False,2,,True,,True
+supplier_payment_allocations,supplier_payment_id,bigint,,False,3,,True,,True
+supplier_payment_allocations,supplier_invoice_id,bigint,,False,4,,True,,True
+supplier_payment_allocations,supplier_id,bigint,,False,5,,True,,True
+supplier_payment_allocations,currency_code,character(3),,False,6,,True,,True
+supplier_payment_allocations,allocation_date,date,,False,7,,True,,True
+supplier_payment_allocations,allocation_type,character varying(15),,False,8,,True,'APPLICATION'::character varying,False
+supplier_payment_allocations,allocated_amount,"numeric(18,2)",,False,9,,True,,True
+supplier_payment_allocations,signed_amount,"numeric(18,2)",,True,10,s,False,"
+CASE
+    WHEN ((allocation_type)::text = 'APPLICATION'::text) THEN allocated_amount
+    ELSE (- allocated_amount)
+END",False
+supplier_payment_allocations,reversal_of_allocation_id,bigint,,True,11,,True,,False
+supplier_payment_allocations,performed_by_employee_id,bigint,,True,12,,True,,False
+supplier_payment_allocations,notes,text,,True,13,,True,,False
+supplier_payment_allocations,created_at,timestamp with time zone,,False,14,,True,CURRENT_TIMESTAMP,False
+supplier_payments,supplier_payment_id,bigint,d,False,1,,True,,False
+supplier_payments,payment_reference,character varying(50),,False,2,,True,,True
+supplier_payments,supplier_id,bigint,,False,3,,True,,True
+supplier_payments,branch_id,bigint,,False,4,,True,,True
+supplier_payments,payment_date,date,,False,5,,True,,True
+supplier_payments,accounting_date,date,,True,6,,True,,False
+supplier_payments,payment_method_id,bigint,,False,7,,True,,True
+supplier_payments,bank_account_id,bigint,,True,8,,True,,False
+supplier_payments,external_reference,character varying(100),,True,9,,True,,False
+supplier_payments,currency_code,character(3),,False,10,,True,'GBP'::bpchar,False
+supplier_payments,exchange_rate_id,bigint,,True,11,,True,,False
+supplier_payments,exchange_rate_to_gbp,"numeric(18,8)",,False,12,,True,1,False
+supplier_payments,amount,"numeric(18,2)",,False,13,,True,,True
+supplier_payments,amount_gbp,"numeric(18,2)",,True,14,s,False,"round((amount * exchange_rate_to_gbp), 2)",False
+supplier_payments,document_status,character varying(20),,False,15,,True,'DRAFT'::character varying,False
+supplier_payments,posted_at,timestamp with time zone,,True,16,,True,,False
+supplier_payments,notes,text,,True,17,,True,,False
+supplier_payments,data_origin,character varying(25),,False,18,,True,,True
+supplier_payments,source_dataset,character varying(100),,True,19,,True,,False
+supplier_payments,source_record_id,character varying(150),,True,20,,True,,False
+supplier_payments,generation_batch_id,character varying(50),,True,21,,True,,False
+supplier_payments,created_at,timestamp with time zone,,False,22,,True,CURRENT_TIMESTAMP,False
+supplier_payments,updated_at,timestamp with time zone,,False,23,,True,CURRENT_TIMESTAMP,False
+supplier_refunds,supplier_refund_id,bigint,d,False,1,,True,,False
+supplier_refunds,refund_reference,character varying(50),,False,2,,True,,True
+supplier_refunds,supplier_id,bigint,,False,3,,True,,True
+supplier_refunds,branch_id,bigint,,False,4,,True,,True
+supplier_refunds,supplier_payment_id,bigint,,True,5,,True,,False
+supplier_refunds,supplier_credit_note_id,bigint,,True,6,,True,,False
+supplier_refunds,refund_date,date,,False,7,,True,,True
+supplier_refunds,accounting_date,date,,True,8,,True,,False
+supplier_refunds,refund_reason,text,,False,9,,True,,True
+supplier_refunds,payment_method_id,bigint,,False,10,,True,,True
+supplier_refunds,bank_account_id,bigint,,True,11,,True,,False
+supplier_refunds,external_reference,character varying(100),,True,12,,True,,False
+supplier_refunds,currency_code,character(3),,False,13,,True,'GBP'::bpchar,False
+supplier_refunds,exchange_rate_id,bigint,,True,14,,True,,False
+supplier_refunds,exchange_rate_to_gbp,"numeric(18,8)",,False,15,,True,1,False
+supplier_refunds,amount,"numeric(18,2)",,False,16,,True,,True
+supplier_refunds,amount_gbp,"numeric(18,2)",,True,17,s,False,"round((amount * exchange_rate_to_gbp), 2)",False
+supplier_refunds,document_status,character varying(20),,False,18,,True,'DRAFT'::character varying,False
+supplier_refunds,posted_at,timestamp with time zone,,True,19,,True,,False
+supplier_refunds,notes,text,,True,20,,True,,False
+supplier_refunds,data_origin,character varying(25),,False,21,,True,,True
+supplier_refunds,source_dataset,character varying(100),,True,22,,True,,False
+supplier_refunds,source_record_id,character varying(150),,True,23,,True,,False
+supplier_refunds,generation_batch_id,character varying(50),,True,24,,True,,False
+supplier_refunds,created_at,timestamp with time zone,,False,25,,True,CURRENT_TIMESTAMP,False
+supplier_refunds,updated_at,timestamp with time zone,,False,26,,True,CURRENT_TIMESTAMP,False
+suppliers,supplier_id,bigint,d,False,1,,True,,False
+suppliers,supplier_code,character varying(25),,False,2,,True,,True
+suppliers,supplier_name,character varying(150),,False,3,,True,,True
+suppliers,supplier_type,character varying(30),,False,4,,True,,True
+suppliers,contact_name,character varying(150),,True,5,,True,,False
+suppliers,email,character varying(150),,True,6,,True,,False
+suppliers,phone_number,character varying(30),,True,7,,True,,False
+suppliers,address_line,character varying(200),,True,8,,True,,False
+suppliers,city,character varying(100),,True,9,,True,,False
+suppliers,region,character varying(100),,True,10,,True,,False
+suppliers,country_code,character(2),,False,11,,True,'GB'::bpchar,False
+suppliers,tax_registration_number,character varying(50),,True,12,,True,,False
+suppliers,onboarding_date,date,,False,13,,True,,True
+suppliers,payment_terms_days,smallint,,False,14,,True,30,False
+suppliers,preferred_currency_code,character(3),,False,15,,True,'GBP'::bpchar,False
+suppliers,default_lead_time_days,smallint,,True,16,,True,,False
+suppliers,supplier_risk_rating,character varying(15),,True,17,,True,,False
+suppliers,supplier_status,character varying(15),,False,18,,True,'ACTIVE'::character varying,False
+suppliers,data_origin,character varying(25),,False,19,,True,,True
+suppliers,source_dataset,character varying(100),,True,20,,True,,False
+suppliers,source_record_id,character varying(150),,True,21,,True,,False
+suppliers,generation_batch_id,character varying(50),,True,22,,True,,False
+suppliers,created_at,timestamp with time zone,,False,23,,True,CURRENT_TIMESTAMP,False
+suppliers,updated_at,timestamp with time zone,,False,24,,True,CURRENT_TIMESTAMP,False
+tax_rates,tax_rate_id,bigint,d,False,1,,True,,False
+tax_rates,tax_code,character varying(30),,False,2,,True,,True
+tax_rates,tax_name,character varying(100),,False,3,,True,,True
+tax_rates,tax_type,character varying(30),,False,4,,True,,True
+tax_rates,jurisdiction_code,character varying(15),,False,5,,True,,True
+tax_rates,tax_rate,"numeric(8,4)",,False,6,,True,,True
+tax_rates,tax_treatment,character varying(25),,False,7,,True,,True
+tax_rates,effective_from,date,,False,8,,True,,True
+tax_rates,effective_to,date,,True,9,,True,,False
+tax_rates,is_active,boolean,,False,10,,True,true,False
+tax_rates,created_at,timestamp with time zone,,False,11,,True,CURRENT_TIMESTAMP,False
+warehouses,warehouse_id,bigint,d,False,1,,True,,False
+warehouses,warehouse_code,character varying(25),,False,2,,True,,True
+warehouses,warehouse_name,character varying(150),,False,3,,True,,True
+warehouses,branch_id,bigint,,False,4,,True,,True
+warehouses,warehouse_type,character varying(30),,False,5,,True,,True
+warehouses,manager_id,bigint,,True,6,,True,,False
+warehouses,address_line,character varying(200),,True,7,,True,,False
+warehouses,city,character varying(100),,False,8,,True,,True
+warehouses,region,character varying(100),,True,9,,True,,False
+warehouses,postcode,character varying(20),,True,10,,True,,False
+warehouses,country_code,character(2),,False,11,,True,'GB'::bpchar,False
+warehouses,storage_area_sqm,"numeric(12,2)",,True,12,,True,,False
+warehouses,opened_date,date,,False,13,,True,,True
+warehouses,closed_date,date,,True,14,,True,,False
+warehouses,warehouse_status,character varying(15),,False,15,,True,'ACTIVE'::character varying,False
+warehouses,created_at,timestamp with time zone,,False,16,,True,CURRENT_TIMESTAMP,False
+warehouses,updated_at,timestamp with time zone,,False,17,,True,CURRENT_TIMESTAMP,False

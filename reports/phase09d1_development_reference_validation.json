@@ -1,0 +1,23 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "tables": 5,
+  "rows": {
+    "currencies": 6,
+    "exchange_rates": 7010,
+    "tax_rates": 4,
+    "fiscal_periods": 60,
+    "payment_methods": 4
+  },
+  "total_rows": 7084,
+  "sha256": {
+    "currencies": "39e78148e359c1474b935089126d9a73e9a72636d81cddd7e5e52a264b181b88",
+    "exchange_rates": "b02248bb82fe482a6fe457a0bfd799bb967370e597bb1eb144ac01545b58f2f9",
+    "tax_rates": "197804d4ca22df642c6ba0486370a543405423ae7da41be3e208427d454ef029",
+    "fiscal_periods": "7424563d3fc19bda964f02fa52457dcd36c7382af9d7d4273f4c71d004573d20",
+    "payment_methods": "b407d498873de7b9dd1638ecffd7c7a36efab08e0f68a7168544bf294027dc85"
+  },
+  "fx_calendar_rows_validated": 9130,
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

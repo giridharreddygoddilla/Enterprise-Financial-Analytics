@@ -1,0 +1,11 @@
+{
+  "validation_pass": true,
+  "tables": 53,
+  "columns": 1090,
+  "foreign_keys": 308,
+  "generated_columns": 54,
+  "identity_columns": 52,
+  "required_input_columns": 341,
+  "field_inventory": "data\\data_dictionary\\schema_field_inventory.csv",
+  "semantic_mapping_complete": false
+}

@@ -1,0 +1,36 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "pricing_plan_path": "data\\calibration\\development\\fx_pricing_plan_v20tj14p",
+  "bank_funding_plan_path": "data\\calibration\\development\\fx_bank_funding_plan_n5fydvry",
+  "plan_path": "data\\calibration\\development\\fx_invoice_line_plan_03laiek5",
+  "results": {
+    "customer": {
+      "invoices": 575,
+      "items": 1669,
+      "net_change_gbp": "0.11",
+      "tax_gbp": "3894.33",
+      "total_gbp": "23365.66"
+    },
+    "supplier": {
+      "invoices": 964,
+      "items": 964,
+      "net_change_gbp": "-9.93",
+      "tax_gbp": "2195.42",
+      "total_gbp": "13171.64"
+    }
+  },
+  "sha256": {
+    "customer_invoice_plan.csv": "7ad624e626615e9afd3daaf230a20b415c560a0ebc81a3f94aa5c1e0393ace3a",
+    "customer_invoice_item_plan.csv": "0bb942665ec48cb1b68e9006b20c867d6d6f100b98b4320abdca39679d7fb421",
+    "supplier_invoice_plan.csv": "3cd8ec01390f7351571550835cd9542093ab546929c88be5d7407d8548fc8761",
+    "supplier_invoice_item_plan.csv": "bcb550f78bf0c4b7c7ff064f9ea0e1933f95f62db2455294b0847e8d5399f323"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "bank_funding_final": false,
+  "database_loaded": false,
+  "scope": "Exact candidate invoice line pricing from order currency; GBP header total rounded once, VAT rounded separately, net residual; no inventory, credit note, payment or journal changes"
+}

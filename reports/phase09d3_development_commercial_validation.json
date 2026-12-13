@@ -1,0 +1,27 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "tables": 4,
+  "rows": {
+    "product_categories": 10,
+    "suppliers": 12,
+    "customers": 200,
+    "products": 100
+  },
+  "total_rows": 322,
+  "sha256": {
+    "product_categories": "70b810f85a2a76d7db566fa433ac9ca565799ca5f7c86b13d01c83b683478487",
+    "suppliers": "195b3559fd009dfe9e7efe368ffa874d376a0fe0bf360bb74a4cadcf3c895621",
+    "customers": "69dce06bf4b2705466eff28fa44d9f1c0d6213a7ba72552709436f667c30554c",
+    "products": "0551c3304e21189c8d0034cf8fa382542c4d397196ba3fb96327882bbca03686"
+  },
+  "reference_manifest_sha256": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+  "organisation_manifest_sha256": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+  "retail_source_sha256": "4c498527090f9bdb943755244a833f998923478a1d4f7f50c5225644b8711c38",
+  "eligible_catalogue_codes": 4901,
+  "synthetic_product_variants": 0,
+  "customer_activity_patterns": 5852,
+  "deterministic": true,
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

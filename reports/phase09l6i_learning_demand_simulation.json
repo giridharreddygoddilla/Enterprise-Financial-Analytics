@@ -1,0 +1,150 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "opening_report_sha256": "682dc08d8c1eafd0223c7842b6e0f726468512a4eab0669d59820af07f2ce48e",
+  "workspace": "data\\calibration\\learning\\opening_test_jm2ipihv",
+  "sales_orders": 25000,
+  "sales_order_items": 75000,
+  "noncancelled_demand_units": 319005,
+  "inventory_positions": 1000,
+  "scenarios": [
+    {
+      "lead_days": 7,
+      "coverage_days": 30,
+      "fulfilment_pct": 62.1743,
+      "inventory_turnover": 8.051,
+      "inventory_days": 45.3669,
+      "opening_inventory_gbp": "10417.9578",
+      "purchase_receipt_units": 195962,
+      "purchase_events": 31097,
+      "passes": false
+    },
+    {
+      "lead_days": 7,
+      "coverage_days": 45,
+      "fulfilment_pct": 69.3999,
+      "inventory_turnover": 6.7849,
+      "inventory_days": 53.8326,
+      "opening_inventory_gbp": "14319.7403",
+      "purchase_receipt_units": 217815,
+      "purchase_events": 24101,
+      "passes": false
+    },
+    {
+      "lead_days": 7,
+      "coverage_days": 60,
+      "fulfilment_pct": 74.9941,
+      "inventory_turnover": 5.9177,
+      "inventory_days": 61.7213,
+      "opening_inventory_gbp": "18268.8411",
+      "purchase_receipt_units": 234702,
+      "purchase_events": 20034,
+      "passes": false
+    },
+    {
+      "lead_days": 7,
+      "coverage_days": 75,
+      "fulfilment_pct": 79.0887,
+      "inventory_turnover": 5.2611,
+      "inventory_days": 69.4245,
+      "opening_inventory_gbp": "22168.1573",
+      "purchase_receipt_units": 246694,
+      "purchase_events": 17187,
+      "passes": false
+    },
+    {
+      "lead_days": 14,
+      "coverage_days": 30,
+      "fulfilment_pct": 62.1097,
+      "inventory_turnover": 7.4067,
+      "inventory_days": 49.3134,
+      "opening_inventory_gbp": "12224.3235",
+      "purchase_receipt_units": 194699,
+      "purchase_events": 28330,
+      "passes": false
+    },
+    {
+      "lead_days": 14,
+      "coverage_days": 45,
+      "fulfilment_pct": 69.0365,
+      "inventory_turnover": 6.3645,
+      "inventory_days": 57.389,
+      "opening_inventory_gbp": "16153.0997",
+      "purchase_receipt_units": 215738,
+      "purchase_events": 22350,
+      "passes": false
+    },
+    {
+      "lead_days": 14,
+      "coverage_days": 60,
+      "fulfilment_pct": 74.4073,
+      "inventory_turnover": 5.6192,
+      "inventory_days": 65.0002,
+      "opening_inventory_gbp": "20064.3168",
+      "purchase_receipt_units": 231808,
+      "purchase_events": 18767,
+      "passes": false
+    },
+    {
+      "lead_days": 14,
+      "coverage_days": 75,
+      "fulfilment_pct": 78.1724,
+      "inventory_turnover": 5.0118,
+      "inventory_days": 72.878,
+      "opening_inventory_gbp": "24022.1626",
+      "purchase_receipt_units": 242601,
+      "purchase_events": 16171,
+      "passes": false
+    },
+    {
+      "lead_days": 21,
+      "coverage_days": 30,
+      "fulfilment_pct": 62.4266,
+      "inventory_turnover": 6.9024,
+      "inventory_days": 52.9167,
+      "opening_inventory_gbp": "14085.8288",
+      "purchase_receipt_units": 194934,
+      "purchase_events": 26866,
+      "passes": false
+    },
+    {
+      "lead_days": 21,
+      "coverage_days": 45,
+      "fulfilment_pct": 68.7538,
+      "inventory_turnover": 6.0343,
+      "inventory_days": 60.5292,
+      "opening_inventory_gbp": "17985.3385",
+      "purchase_receipt_units": 214032,
+      "purchase_events": 21192,
+      "passes": false
+    },
+    {
+      "lead_days": 21,
+      "coverage_days": 60,
+      "fulfilment_pct": 73.8164,
+      "inventory_turnover": 5.363,
+      "inventory_days": 68.1053,
+      "opening_inventory_gbp": "21924.8065",
+      "purchase_receipt_units": 229052,
+      "purchase_events": 17825,
+      "passes": false
+    },
+    {
+      "lead_days": 21,
+      "coverage_days": 75,
+      "fulfilment_pct": 77.3919,
+      "inventory_turnover": 4.7954,
+      "inventory_days": 76.1671,
+      "opening_inventory_gbp": "25854.7429",
+      "purchase_receipt_units": 239109,
+      "purchase_events": 15428,
+      "passes": false
+    }
+  ],
+  "passing_scenarios": 0,
+  "selected_scenario": null,
+  "calibration_pass": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Demand replay with full-horizon average demand, standard-cost valuation and deterministic replenishment. Planning experiment only; not chronological WAC, no canonical CSV writes or SQL. No passing scenario is a calibration blocker, not an execution failure."
+}

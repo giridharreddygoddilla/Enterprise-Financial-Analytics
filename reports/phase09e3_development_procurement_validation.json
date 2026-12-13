@@ -1,0 +1,33 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "rows": {
+    "purchase_orders": 200,
+    "purchase_order_items": 600
+  },
+  "total_rows": 800,
+  "sha256": {
+    "purchase_orders": "21e358a3706611716026e97211517c3570319b58e0ba41079a7a961f824cc670",
+    "purchase_order_items": "f6e13cd56d72880c64f466d47adfe6397efc7d7b092c1675ac27131a1599d48a"
+  },
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d",
+    "accounting_foundation": "e1443257eb94e2a729c8fac8cb81921e9a375e23616ced929edffad0c3bbfdac",
+    "opening_balances": "63d9988a29260025f50d61259e355904ad30cb4ed23fbce69dfd18f1324c550b"
+  },
+  "receipt_events": 543,
+  "receipt_events_sha256": "cc22d69b577393014ffad5992e8e161249fdccd424d07e6a5efc3679cf91de50",
+  "receipt_value_gbp": "97313.15",
+  "order_status_counts": {
+    "RECEIVED": 158,
+    "PARTIALLY_RECEIVED": 23,
+    "CANCELLED": 12,
+    "ORDERED": 7
+  },
+  "purchase_items_are_snapshots": true,
+  "inventory_movements_generated": false,
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

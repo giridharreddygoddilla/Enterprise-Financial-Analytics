@@ -1,0 +1,252 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\financial_workspace_20261213T144407452813Z",
+  "manifest_sha256": "b2c797226919a6b5430799e40721f2c5658aaa4206b5da5df9e9552b54908822",
+  "bank_transactions_checked": 14287,
+  "bank_accounts_checked": 4,
+  "original_opening_cash_gbp": "500000",
+  "original_closing_cash_gbp": "512042.48",
+  "scenarios": [
+    {
+      "reserve_per_account_gbp": 0,
+      "opening_cash_gbp": "8600",
+      "projected_closing_cash_gbp": "20642.48",
+      "accounts": [
+        {
+          "bank_account_id": "1",
+          "original_opening": "125000",
+          "original_minimum": "120432.75",
+          "net_cash_flow": "5285.72",
+          "minimum_required": "4567.25",
+          "proposed_opening": "4600",
+          "projected_minimum": "32.75",
+          "projected_closing": "9885.72"
+        },
+        {
+          "bank_account_id": "2",
+          "original_opening": "125000",
+          "original_minimum": "123523.73",
+          "net_cash_flow": "3537.45",
+          "minimum_required": "1476.27",
+          "proposed_opening": "1500",
+          "projected_minimum": "23.73",
+          "projected_closing": "5037.45"
+        },
+        {
+          "bank_account_id": "3",
+          "original_opening": "125000",
+          "original_minimum": "122703.05",
+          "net_cash_flow": "-716.33",
+          "minimum_required": "2296.95",
+          "proposed_opening": "2300",
+          "projected_minimum": "3.05",
+          "projected_closing": "1583.67"
+        },
+        {
+          "bank_account_id": "4",
+          "original_opening": "125000",
+          "original_minimum": "124862.86",
+          "net_cash_flow": "3935.64",
+          "minimum_required": "137.14",
+          "proposed_opening": "200",
+          "projected_minimum": "62.86",
+          "projected_closing": "4135.64"
+        }
+      ]
+    },
+    {
+      "reserve_per_account_gbp": 2500,
+      "opening_cash_gbp": "18600",
+      "projected_closing_cash_gbp": "30642.48",
+      "accounts": [
+        {
+          "bank_account_id": "1",
+          "original_opening": "125000",
+          "original_minimum": "120432.75",
+          "net_cash_flow": "5285.72",
+          "minimum_required": "4567.25",
+          "proposed_opening": "7100",
+          "projected_minimum": "2532.75",
+          "projected_closing": "12385.72"
+        },
+        {
+          "bank_account_id": "2",
+          "original_opening": "125000",
+          "original_minimum": "123523.73",
+          "net_cash_flow": "3537.45",
+          "minimum_required": "1476.27",
+          "proposed_opening": "4000",
+          "projected_minimum": "2523.73",
+          "projected_closing": "7537.45"
+        },
+        {
+          "bank_account_id": "3",
+          "original_opening": "125000",
+          "original_minimum": "122703.05",
+          "net_cash_flow": "-716.33",
+          "minimum_required": "2296.95",
+          "proposed_opening": "4800",
+          "projected_minimum": "2503.05",
+          "projected_closing": "4083.67"
+        },
+        {
+          "bank_account_id": "4",
+          "original_opening": "125000",
+          "original_minimum": "124862.86",
+          "net_cash_flow": "3935.64",
+          "minimum_required": "137.14",
+          "proposed_opening": "2700",
+          "projected_minimum": "2562.86",
+          "projected_closing": "6635.64"
+        }
+      ]
+    },
+    {
+      "reserve_per_account_gbp": 5000,
+      "opening_cash_gbp": "28600",
+      "projected_closing_cash_gbp": "40642.48",
+      "accounts": [
+        {
+          "bank_account_id": "1",
+          "original_opening": "125000",
+          "original_minimum": "120432.75",
+          "net_cash_flow": "5285.72",
+          "minimum_required": "4567.25",
+          "proposed_opening": "9600",
+          "projected_minimum": "5032.75",
+          "projected_closing": "14885.72"
+        },
+        {
+          "bank_account_id": "2",
+          "original_opening": "125000",
+          "original_minimum": "123523.73",
+          "net_cash_flow": "3537.45",
+          "minimum_required": "1476.27",
+          "proposed_opening": "6500",
+          "projected_minimum": "5023.73",
+          "projected_closing": "10037.45"
+        },
+        {
+          "bank_account_id": "3",
+          "original_opening": "125000",
+          "original_minimum": "122703.05",
+          "net_cash_flow": "-716.33",
+          "minimum_required": "2296.95",
+          "proposed_opening": "7300",
+          "projected_minimum": "5003.05",
+          "projected_closing": "6583.67"
+        },
+        {
+          "bank_account_id": "4",
+          "original_opening": "125000",
+          "original_minimum": "124862.86",
+          "net_cash_flow": "3935.64",
+          "minimum_required": "137.14",
+          "proposed_opening": "5200",
+          "projected_minimum": "5062.86",
+          "projected_closing": "9135.64"
+        }
+      ]
+    },
+    {
+      "reserve_per_account_gbp": 10000,
+      "opening_cash_gbp": "48600",
+      "projected_closing_cash_gbp": "60642.48",
+      "accounts": [
+        {
+          "bank_account_id": "1",
+          "original_opening": "125000",
+          "original_minimum": "120432.75",
+          "net_cash_flow": "5285.72",
+          "minimum_required": "4567.25",
+          "proposed_opening": "14600",
+          "projected_minimum": "10032.75",
+          "projected_closing": "19885.72"
+        },
+        {
+          "bank_account_id": "2",
+          "original_opening": "125000",
+          "original_minimum": "123523.73",
+          "net_cash_flow": "3537.45",
+          "minimum_required": "1476.27",
+          "proposed_opening": "11500",
+          "projected_minimum": "10023.73",
+          "projected_closing": "15037.45"
+        },
+        {
+          "bank_account_id": "3",
+          "original_opening": "125000",
+          "original_minimum": "122703.05",
+          "net_cash_flow": "-716.33",
+          "minimum_required": "2296.95",
+          "proposed_opening": "12300",
+          "projected_minimum": "10003.05",
+          "projected_closing": "11583.67"
+        },
+        {
+          "bank_account_id": "4",
+          "original_opening": "125000",
+          "original_minimum": "124862.86",
+          "net_cash_flow": "3935.64",
+          "minimum_required": "137.14",
+          "proposed_opening": "10200",
+          "projected_minimum": "10062.86",
+          "projected_closing": "14135.64"
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "reserve_per_account_gbp": 10000,
+    "opening_cash_gbp": "48600",
+    "projected_closing_cash_gbp": "60642.48",
+    "accounts": [
+      {
+        "bank_account_id": "1",
+        "original_opening": "125000",
+        "original_minimum": "120432.75",
+        "net_cash_flow": "5285.72",
+        "minimum_required": "4567.25",
+        "proposed_opening": "14600",
+        "projected_minimum": "10032.75",
+        "projected_closing": "19885.72"
+      },
+      {
+        "bank_account_id": "2",
+        "original_opening": "125000",
+        "original_minimum": "123523.73",
+        "net_cash_flow": "3537.45",
+        "minimum_required": "1476.27",
+        "proposed_opening": "11500",
+        "projected_minimum": "10023.73",
+        "projected_closing": "15037.45"
+      },
+      {
+        "bank_account_id": "3",
+        "original_opening": "125000",
+        "original_minimum": "122703.05",
+        "net_cash_flow": "-716.33",
+        "minimum_required": "2296.95",
+        "proposed_opening": "12300",
+        "projected_minimum": "10003.05",
+        "projected_closing": "11583.67"
+      },
+      {
+        "bank_account_id": "4",
+        "original_opening": "125000",
+        "original_minimum": "124862.86",
+        "net_cash_flow": "3935.64",
+        "minimum_required": "137.14",
+        "proposed_opening": "10200",
+        "projected_minimum": "10062.86",
+        "projected_closing": "14135.64"
+      }
+    ]
+  },
+  "opening_cash_reduction_gbp": "451400",
+  "projected_opening_equity_gbp": "53927.56",
+  "calibration_applied": false,
+  "database_loaded": false,
+  "scope": "Fixed historical cash-flow replay; 10000 GBP reserve per account selected conservatively; transfers and financing unchanged; full regeneration required before adoption"
+}

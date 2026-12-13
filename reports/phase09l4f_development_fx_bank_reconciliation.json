@@ -1,0 +1,54 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "plan_path": "data\\calibration\\development\\fx_reconciliation_workspace_9v6uld2z",
+  "gl_workspace": "data\\calibration\\development\\fx_gl_workspace_5qn_3px1",
+  "bank_workspace": "data\\calibration\\development\\fx_bank_workspace_zzhy0wq4",
+  "reconciliation_count": 360,
+  "matched_items": 14287,
+  "converted_cash_lines": 1562,
+  "bank_accounts": {
+    "1": {
+      "currency": "GBP",
+      "closing_foreign": "20095.61",
+      "closing_gbp": "20095.61"
+    },
+    "2": {
+      "currency": "GBP",
+      "closing_foreign": "14431.68",
+      "closing_gbp": "14431.68"
+    },
+    "3": {
+      "currency": "GBP",
+      "closing_foreign": "12123.20",
+      "closing_gbp": "12123.20"
+    },
+    "4": {
+      "currency": "GBP",
+      "closing_foreign": "16004.23",
+      "closing_gbp": "16004.23"
+    },
+    "5": {
+      "currency": "EUR",
+      "closing_foreign": "5863.08",
+      "closing_gbp": "5116.12"
+    },
+    "6": {
+      "currency": "USD",
+      "closing_foreign": "5995.41",
+      "closing_gbp": "4452.42"
+    }
+  },
+  "sha256": {
+    "journal_entry_lines.csv": "fffa13607d63a2afb45557669ee4d4fe97712392ff19744cb4961d06e55ee64c",
+    "bank_reconciliations.csv": "847e05bf0c4b4fc86e0ef6a8c229303837c8bcd114ddfe6efd5ae506f045bbcc",
+    "bank_reconciliation_items.csv": "835ed117760491732e0f338b155d005d6dc8857eee17a9b5df78ca9044015532"
+  },
+  "baseline_unchanged": true,
+  "load_ready": false,
+  "database_loaded": false,
+  "fx_integration_complete": false,
+  "scope": "Draft account-currency matches; spot rate metadata retained with historical GBP disposal carrying amounts; functional-only revaluations excluded. Database posting and semantic validation pending."
+}

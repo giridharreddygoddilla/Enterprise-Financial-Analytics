@@ -1,0 +1,71 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "subledger_workspace": "data\\calibration\\development\\fx_subledger_workspace_nksjjado",
+  "plan_path": "data\\calibration\\development\\fx_bank_workspace_zzhy0wq4",
+  "bank_transactions": 14287,
+  "foreign_cashflows": {
+    "customer_payment": 570,
+    "supplier_payment": 956,
+    "customer_refund": 15,
+    "supplier_refund": 21
+  },
+  "bank_accounts": {
+    "1": {
+      "currency": "GBP",
+      "opening": "18700",
+      "minimum": "10055.03",
+      "closing": "20095.61",
+      "net_transaction_value_gbp": "1395.61"
+    },
+    "2": {
+      "currency": "GBP",
+      "opening": "14000",
+      "minimum": "11207.06",
+      "closing": "14431.68",
+      "net_transaction_value_gbp": "431.68"
+    },
+    "3": {
+      "currency": "GBP",
+      "opening": "14800",
+      "minimum": "11305.49",
+      "closing": "12123.20",
+      "net_transaction_value_gbp": "-2676.80"
+    },
+    "4": {
+      "currency": "GBP",
+      "opening": "12700",
+      "minimum": "12562.86",
+      "closing": "16004.23",
+      "net_transaction_value_gbp": "3304.23"
+    },
+    "5": {
+      "currency": "EUR",
+      "opening": "0",
+      "minimum": "0",
+      "closing": "5863.08",
+      "net_transaction_value_gbp": "5030.45"
+    },
+    "6": {
+      "currency": "USD",
+      "opening": "0",
+      "minimum": "0",
+      "closing": "5995.41",
+      "net_transaction_value_gbp": "4572.42"
+    }
+  },
+  "opening_journals_adjusted": 1,
+  "sha256": {
+    "bank_transactions.csv": "0385bd0e0841c5c06de5f42e8964bdc3683eccb59bf3a19bc2157d11cb2457ce",
+    "opening_journal_entries.csv": "4f6d5e2050028e2ae55d88697c2fb8b8bbef74500c7be159bc8c5d7f961db335",
+    "opening_journal_entry_lines.csv": "1a373d9d2717fa48bef88b44fb0e83d7f477e649ca358d8b8584fc19cac943ff"
+  },
+  "baseline_unchanged": true,
+  "bank_cash_replay_pass": true,
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Physical bank transactions and opening journal subset only; fixed transfers, no bank revaluation or GL reconciliation. Do not load."
+}

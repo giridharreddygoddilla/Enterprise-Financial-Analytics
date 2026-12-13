@@ -1,0 +1,43 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "rows": {
+    "expense_categories": 12,
+    "expenses": 200
+  },
+  "total_rows": 212,
+  "sha256": {
+    "expense_categories": "9056bfb4bdd2cd2714e6caa8451a3c16554e702dda6be6b41e18a7d875d963fd",
+    "expenses": "7a0b1336410d6318f4bbc9916068e645d20e021a3a27cf57213638f3304b77f6"
+  },
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d",
+    "accounting_foundation": "e1443257eb94e2a729c8fac8cb81921e9a375e23616ced929edffad0c3bbfdac",
+    "opening_balances": "63d9988a29260025f50d61259e355904ad30cb4ed23fbce69dfd18f1324c550b",
+    "procurement": "57df6d27bceba8948b8fb05784983714a43d9d294d0416616d171c610b94ddd3",
+    "sales": "0c70701252323ab9cf3f766d8ab4fe4d598d446bc01137c68ff0eb461c392084",
+    "inventory": "38be96f6d4ba3ba91f6c850de457df717ae9ffa20668e8d3828b5c162226ab30",
+    "customer_invoices": "5c9b60943c2d2478f7616e8d19006e606f7f67aba8b30b7a792f1940c2976cc2",
+    "customer_payments": "0c054f9523d258156c86acc74d58acc29ee287585e63970f730bd31f0bd36b95",
+    "supplier_invoices": "1c4027ee7c120c8ae54bc468318c70cf4852cbbdefc8317f2bbcf20cab8c1b82",
+    "supplier_payments": "e6d56df6da5ac738aba310caf4e2434d59b1abc2b1b86f757b9089c1edcf2190",
+    "credit_notes_refunds": "1437e2dae68e1457dcc685cb36ddc0545ba97b27cf114f196d356828a0cd7d18"
+  },
+  "expense_reconciliation": {
+    "adjusted_revenue_gbp": "29703.86",
+    "recognised_cost_gbp": "8911.16",
+    "recoverable_vat_gbp": "1197.78",
+    "gross_expenses_gbp": "10108.94",
+    "paid_gbp": "9730.68",
+    "accrued_gbp": "378.26",
+    "difference_gbp": "0.00"
+  },
+  "expense_accounting_events": 524,
+  "expense_accounting_events_sha256": "4e309aa6ae23cf3417f215af993d2f64e9a6042fa7a372185adca21545ec2675",
+  "expense_status": "DRAFT",
+  "complete_payroll": false,
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

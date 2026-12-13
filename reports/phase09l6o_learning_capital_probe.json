@@ -1,0 +1,160 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\capital_probe_learning_duwrc0nk",
+  "parent_workspace": "data\\calibration\\learning\\commercial_learning_y9s7s5t2",
+  "subledger_report_sha256": "a74e03daf1e7b879a37910e2c292f06dffa761e583352da9c643d17147254b4d",
+  "stages_passed": [
+    21,
+    22
+  ],
+  "table_count": 42,
+  "total_rows": 725116,
+  "new_rows": {
+    "expense_categories": 12,
+    "expenses": 1000,
+    "bank_transactions": 75239
+  },
+  "manifest_sha256": {
+    "reference": "5f5710fb0110bb9669ed480bff3d2dfd4f371dc39de2fc1b8099de0c6e91934f",
+    "organisation": "c96f295579c512e87b6a650082a78c048c449630154b19a4f60b5f5998fe7647",
+    "commercial": "991aeb2dfc568fd7b44922285313f4c6b665887a1b08a4bcf974d828107d0846",
+    "accounting_foundation": "89a6b73d2711669ccf376c38e3abe465c17496f8acb0dbda92b4fc6609754769",
+    "opening_balances": "3cae4307946b58db6e5bbffae558111c3581a4b2612d3bd8554e5210a9c01e17",
+    "procurement": "be4a9edc005eaff0bbdd151286d40f35c1b1b53ca8843e52e91a9231038ba0a1",
+    "sales": "d4721c8423382b1ffaa05d6ac8055c80cf190301879ae733107f6a90f53ce86f",
+    "inventory": "f6dfc5f1da8e061b81065df89bd770527789c7b7185c8b3a6810754783e9e359",
+    "customer_invoices": "10056d645350967d6e605dcbbfd1a6093a130d8a536f11b1aecbdcd732257888",
+    "customer_payments": "6563c03dd4896fdbda7a8ca28f94d1918b73d4e6e6737fbc79130946f64da249",
+    "supplier_invoices": "5513e3373923985a11a8076d09da260226d116c1c4716b4517dfc1b09c33cf1d",
+    "supplier_payments": "a642df99b1433fef64133beb2f7e2b9d1e35f8faaa410d2958234e46009adfd2",
+    "credit_notes_refunds": "f88cb2ad48222b0af55c35a3528bcfdf908ca2e9d9d06f48b8e819eb8f02ad0b",
+    "expenses": "04ae6f51b9c6ad50063c27f9ddd57eec3bb9465018586b7e96ebd7dfb06b8ba0",
+    "bank_transactions": "2bf1b4a17e1bab66b07cffe715c8aa512c475f575a5e2c11ac015b934768ebb9"
+  },
+  "configuration_sha256": "4095f0dd39b81e8151e6708b64c4f679798a04fbd30500b10ad1e2a915600671",
+  "financial_metrics": {
+    "net_revenue_gbp": "728997.41",
+    "cogs_gbp": "436463.95",
+    "gross_profit_gbp": "292533.46",
+    "gross_margin_pct": "40.12818920714684020619497126",
+    "operating_expenses_gbp": "218699.22",
+    "preliminary_ebitda_gbp": "73834.24",
+    "preliminary_ebitda_margin_pct": "10.12818961867093601882618486"
+  },
+  "ebitda_target_pass": true,
+  "bank_reconciliation": {
+    "opening_gbp": "1500000",
+    "inflow_gbp": "884381.15",
+    "outflow_gbp": "775430.31",
+    "closing_gbp": "1608950.84",
+    "difference_gbp": "0.00",
+    "source_totals_gbp": {
+      "customer_payments": "793184.48",
+      "supplier_payments": "-534772.86",
+      "customer_refunds": "-3018.57",
+      "supplier_refunds": "91196.67",
+      "expenses": "-237638.88"
+    },
+    "source_counts": {
+      "customer_payments": 23327,
+      "supplier_payments": 47019,
+      "customer_refunds": 890,
+      "supplier_refunds": 3042,
+      "expenses": 961
+    },
+    "accounts": {
+      "1": {
+        "closing_gbp": "146379.76",
+        "minimum_gbp": "124878.09"
+      },
+      "2": {
+        "closing_gbp": "151079.75",
+        "minimum_gbp": "124838.87"
+      },
+      "3": {
+        "closing_gbp": "144618.74",
+        "minimum_gbp": "125000"
+      },
+      "4": {
+        "closing_gbp": "142287.43",
+        "minimum_gbp": "124805.81"
+      },
+      "5": {
+        "closing_gbp": "128957.24",
+        "minimum_gbp": "123344.90"
+      },
+      "6": {
+        "closing_gbp": "126201.13",
+        "minimum_gbp": "121643.29"
+      },
+      "7": {
+        "closing_gbp": "128754.38",
+        "minimum_gbp": "125000"
+      },
+      "8": {
+        "closing_gbp": "131470.40",
+        "minimum_gbp": "125000"
+      },
+      "9": {
+        "closing_gbp": "130281.49",
+        "minimum_gbp": "125000"
+      },
+      "10": {
+        "closing_gbp": "127433.84",
+        "minimum_gbp": "122151.46"
+      },
+      "11": {
+        "closing_gbp": "125169.64",
+        "minimum_gbp": "122547.24"
+      },
+      "12": {
+        "closing_gbp": "126317.04",
+        "minimum_gbp": "124040.09"
+      }
+    },
+    "negative_balance_accounts": []
+  },
+  "annual_operating_cash_movements_gbp": {
+    "2021": "18707.61",
+    "2022": "21722.65",
+    "2023": "13059.97",
+    "2024": "22843.42",
+    "2025": "32617.19"
+  },
+  "proposed_operating_opening_cash_by_bank_gbp": {
+    "1": "5121.91",
+    "2": "5161.13",
+    "3": "5000",
+    "4": "5194.19",
+    "5": "6655.10",
+    "6": "8356.71",
+    "7": "5000",
+    "8": "5000",
+    "9": "5000",
+    "10": "7848.54",
+    "11": "7452.76",
+    "12": "5959.91"
+  },
+  "proposed_operating_opening_cash_gbp": "71750.25",
+  "payment_diagnostics": {
+    "customer": {
+      "credit_invoices_with_payment": 4079,
+      "with_any_late_allocation": 1110,
+      "late_invoice_pct": "27.21255209610198578082863447",
+      "overdue_open_invoices": 1307,
+      "payment_refunds_gbp": "1490.00"
+    },
+    "supplier": {
+      "credit_invoices_with_payment": 41000,
+      "with_any_late_allocation": 10601,
+      "late_invoice_pct": "25.85609756097560975609756098",
+      "overdue_open_invoices": 5937,
+      "payment_refunds_gbp": "89850.00"
+    }
+  },
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Operating cash probe only; 1000 sampled expense records, legacy 30% overhead policy, GBP, proposed per-bank funding covers observed operating drawdown plus GBP5000 buffer. Excludes assets, loans, transfers, FX, payroll and tax settlements. Invoice lateness conditional on observed payments; not final target certification."
+}

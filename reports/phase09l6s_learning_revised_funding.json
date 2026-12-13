@@ -1,0 +1,160 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\payment_learning__k7ijlh9",
+  "payment_integration_sha256": "39b44a1b56880fc1d98b0a39595e3b49bbdd7f78f11250f9ab643af09e264e58",
+  "results": {
+    "customer": {
+      "paid_credit_invoices": 4142,
+      "late_credit_invoices": 599,
+      "late_credit_invoice_pct": "14.46161274746499275712216321",
+      "documents": 48160,
+      "events": 24068,
+      "open_counts": {
+        "invoice": 1433,
+        "credit_note": 330
+      },
+      "closing_invoice_gbp": "79883.09",
+      "closing_advance_gbp": "735.35",
+      "ageing_gbp": {
+        "181+": "57852.44",
+        "91-180": "2635.98",
+        "61-90": "726.22",
+        "31-60": "2050.47",
+        "1-30": "2091.22",
+        "CURRENT": "14526.76"
+      },
+      "late_allocation_count": 599,
+      "payment_allocation_count": 23237,
+      "late_allocation_pct": "2.5778",
+      "totals": {
+        "invoice": "877443.68",
+        "payment": "797364.53",
+        "credit_note": "2653.08",
+        "payment_allocation": "797294.53",
+        "refund": "1721.67",
+        "credit_note_refund": "1651.67",
+        "credit_note_allocation": "266.06",
+        "payment_refund": "70.00"
+      },
+      "difference_gbp": "0.00"
+    },
+    "supplier": {
+      "paid_credit_invoices": 41174,
+      "late_credit_invoices": 5925,
+      "late_credit_invoice_pct": "14.39014912323310827221061835",
+      "documents": 92631,
+      "events": 47096,
+      "open_counts": {
+        "invoice": 7274,
+        "credit_note": 571
+      },
+      "closing_invoice_gbp": "62646.21",
+      "closing_advance_gbp": "663.46",
+      "ageing_gbp": {
+        "181+": "39131.15",
+        "91-180": "2300.84",
+        "61-90": "839.77",
+        "31-60": "1292.12",
+        "1-30": "1694.09",
+        "CURRENT": "17388.24"
+      },
+      "late_allocation_count": 5925,
+      "payment_allocation_count": 45413,
+      "late_allocation_pct": "13.0469",
+      "totals": {
+        "invoice": "510891.15",
+        "payment": "448010.41",
+        "credit_note": "2478.90",
+        "payment_allocation": "447911.22",
+        "credit_note_allocation": "333.72",
+        "refund": "1580.91",
+        "payment_refund": "99.19",
+        "credit_note_refund": "1481.72"
+      },
+      "difference_gbp": "0.00"
+    }
+  },
+  "independent_subledger_replay_complete": true,
+  "conditional_late_payment_target_pass": true,
+  "projected_rows": {
+    "fixed_asset_categories": 5,
+    "fixed_assets": 60,
+    "fixed_asset_transactions": 1729,
+    "loans": 4,
+    "loan_repayment_schedules": 180,
+    "loan_transactions": 385
+  },
+  "asset_reconciliation": {
+    "capex_gbp": "77074",
+    "depreciation_gbp": "37507.24",
+    "closing_net_book_value_gbp": "39566.76",
+    "cash_outflow_gbp": "77074",
+    "cash_outflow_by_bank_gbp": {
+      "5": "11067",
+      "6": "11208",
+      "12": "1850",
+      "1": "8373",
+      "2": "7144",
+      "10": "10899",
+      "7": "5730",
+      "3": "6324",
+      "4": "1797",
+      "9": "7633",
+      "8": "1871",
+      "11": "3178"
+    },
+    "difference_gbp": "0.00"
+  },
+  "loan_reconciliation": {
+    "drawdown_gbp": "57000",
+    "principal_repaid_gbp": "39211.10",
+    "outstanding_principal_gbp": "17788.90",
+    "interest_expense_gbp": "5341.49",
+    "interest_paid_gbp": "5341.49",
+    "interest_payable_gbp": "0.00",
+    "future_scheduled_interest_gbp": "723.50",
+    "net_cash_gbp": "12447.41",
+    "net_cash_by_bank_gbp": {
+      "2": "9009.74",
+      "8": "-493.33",
+      "3": "5346.00",
+      "5": "-1415.00"
+    },
+    "difference_gbp": "0.00"
+  },
+  "proposed_opening_cash_by_bank_gbp": {
+    "1": "8400",
+    "2": "5200",
+    "3": "5800",
+    "4": "6100",
+    "5": "8500",
+    "6": "8300",
+    "7": "6900",
+    "8": "5200",
+    "9": "8700",
+    "10": "7700",
+    "11": "6200",
+    "12": "5500"
+  },
+  "proposed_opening_cash_gbp": "82500",
+  "projected_closing_cash_gbp": "129445.97",
+  "conservative_minimum_by_bank_gbp": {
+    "1": "5059.98",
+    "2": "5070.18",
+    "3": "5087.22",
+    "4": "5058.57",
+    "5": "5028.23",
+    "6": "5089.01",
+    "7": "5078.69",
+    "8": "5007.52",
+    "9": "5060.93",
+    "10": "5028.36",
+    "11": "5074.23",
+    "12": "5015.63"
+  },
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Independent revised GBP subledger replay and in-memory asset/loan funding projection; conditional lateness among paid credit invoices. Excludes transfers and FX. No CSV or SQL writes."
+}

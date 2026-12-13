@@ -1,0 +1,39 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "rows": {
+    "customer_invoices": 947,
+    "customer_invoice_items": 2590
+  },
+  "total_rows": 3537,
+  "sha256": {
+    "customer_invoices": "d8b7ff85c4385e6efc981e47ddf93c021fa2057571549ab5068e858fc23c3adf",
+    "customer_invoice_items": "a48fde375ef8985d4b413d4434cf35bd4eb58e93e11c9ebe93ed927fa8599fdb"
+  },
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d",
+    "accounting_foundation": "e1443257eb94e2a729c8fac8cb81921e9a375e23616ced929edffad0c3bbfdac",
+    "opening_balances": "63d9988a29260025f50d61259e355904ad30cb4ed23fbce69dfd18f1324c550b",
+    "procurement": "57df6d27bceba8948b8fb05784983714a43d9d294d0416616d171c610b94ddd3",
+    "sales": "0c70701252323ab9cf3f766d8ab4fe4d598d446bc01137c68ff0eb461c392084",
+    "inventory": "38be96f6d4ba3ba91f6c850de457df717ae9ffa20668e8d3828b5c162226ab30"
+  },
+  "invoice_reconciliation": {
+    "gross_gbp": "30787.08",
+    "discount_gbp": "979.19",
+    "revenue_gbp": "29807.89",
+    "vat_gbp": "5961.00",
+    "receivable_gbp": "35768.89",
+    "cogs_gbp": "17668.30",
+    "gross_profit_gbp": "12139.59",
+    "invoiced_units": "11560",
+    "difference_gbp": "0.00"
+  },
+  "customer_invoice_accounting_events": 947,
+  "customer_invoice_accounting_events_sha256": "a34e845a775b30bec661b11b84b73429c6c6e65c72dc373c6665c37763621e5a",
+  "document_status": "DRAFT",
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

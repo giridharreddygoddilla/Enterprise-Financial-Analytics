@@ -1,0 +1,22 @@
+{
+  "validation_pass": true,
+  "checks": {
+    "excl_fiscal_periods_dates": 60,
+    "excl_tax_rates_effective_period": 4,
+    "uq_budgets_grain": 11160,
+    "uq_budget_versions_baseline": 0
+  },
+  "error_counts": {},
+  "error_examples": [],
+  "table_rows": {
+    "budget_versions": 15,
+    "budgets": 11160,
+    "fiscal_periods": 60,
+    "tax_rates": 4
+  },
+  "profile": "development",
+  "canonical_manifest_sha256": "25e6d7e5eb7ef488f0a9b6ebcb9dc2f3439b25385f6321de3b76a98f13c783cf",
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Offline audit of two inclusive date exclusions, NULLS NOT DISTINCT budget grain and partial approved baseline uniqueness; no live index or trigger certification."
+}

@@ -1,0 +1,65 @@
+{
+  "source": "C:\\G\\Data Science\\Projects\\Enterprise-Financial-Analytics\\data\\raw\\online_retail_II.xlsx",
+  "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "sheets": [
+    {
+      "name": "Year 2009-2010",
+      "header": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ],
+      "counts": {
+        "rows": 525461,
+        "quantity_nonpositive": 12326,
+        "price_nonpositive": 3690,
+        "cancellation_rows": 10206
+      },
+      "missing": {
+        "customer": 107927,
+        "description": 2928
+      },
+      "distinct_products": 4632,
+      "distinct_customers": 4383,
+      "distinct_invoices": 28816,
+      "min_date": "2009-12-01 07:45:00",
+      "max_date": "2010-12-09 20:01:00"
+    },
+    {
+      "name": "Year 2010-2011",
+      "header": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ],
+      "counts": {
+        "rows": 541910,
+        "quantity_nonpositive": 10624,
+        "price_nonpositive": 2517,
+        "cancellation_rows": 9288
+      },
+      "missing": {
+        "description": 1454,
+        "customer": 135080
+      },
+      "distinct_products": 4070,
+      "distinct_customers": 4372,
+      "distinct_invoices": 25900,
+      "min_date": "2010-12-01 08:26:00",
+      "max_date": "2011-12-09 12:50:00"
+    }
+  ],
+  "total_rows": 1067371,
+  "published_row_count": 1067371,
+  "row_count_matches": true
+}

@@ -1,0 +1,431 @@
+{
+  "validation_pass": true,
+  "accounts_checked": 65,
+  "failed_accounts": 0,
+  "trial_balance_debit_gbp": "1161445.18",
+  "trial_balance_credit_gbp": "1161445.18",
+  "trial_balance_difference_gbp": "0.00",
+  "cash_gbp": "409498.56",
+  "database_loaded": false,
+  "semantic_mapping_complete": false,
+  "scope": "Closing account balances; not full transaction-level validation",
+  "profile": "development",
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d",
+    "accounting_foundation": "e1443257eb94e2a729c8fac8cb81921e9a375e23616ced929edffad0c3bbfdac",
+    "opening_balances": "63d9988a29260025f50d61259e355904ad30cb4ed23fbce69dfd18f1324c550b",
+    "procurement": "57df6d27bceba8948b8fb05784983714a43d9d294d0416616d171c610b94ddd3",
+    "sales": "0c70701252323ab9cf3f766d8ab4fe4d598d446bc01137c68ff0eb461c392084",
+    "inventory": "38be96f6d4ba3ba91f6c850de457df717ae9ffa20668e8d3828b5c162226ab30",
+    "customer_invoices": "5c9b60943c2d2478f7616e8d19006e606f7f67aba8b30b7a792f1940c2976cc2",
+    "customer_payments": "0c054f9523d258156c86acc74d58acc29ee287585e63970f730bd31f0bd36b95",
+    "supplier_invoices": "1c4027ee7c120c8ae54bc468318c70cf4852cbbdefc8317f2bbcf20cab8c1b82",
+    "supplier_payments": "e6d56df6da5ac738aba310caf4e2434d59b1abc2b1b86f757b9089c1edcf2190",
+    "credit_notes_refunds": "1437e2dae68e1457dcc685cb36ddc0545ba97b27cf114f196d356828a0cd7d18",
+    "expenses": "49e4f05af9c70c3ec23624bd51ddd0f13610c2e85d7c3fb821643e9aa49619e1",
+    "bank_transactions": "1e63815c3fd1238009e4b961b412384deaad61dfdc0f46457df1e17964a9c277",
+    "bank_transfers": "0ee912bd8b8ca8d14858e2f6babe84fc6e89619434ccab70b3366147cae69867",
+    "bank_reconciliations": "2e2c9197ab0835e6b6540a29b3476b502b23f47910b8303548a18896263c6c35",
+    "fixed_assets": "3a591571b609bc576fdaf1ac702426d00bdcc5ace7ccdc1f0c7583562b31c884",
+    "loans": "15ec7a95894ac067fbbe051ef25df4ac17b6a4e1882f12beb647e973d51845d3",
+    "general_ledger": "4715b6f868bb3f576ff141e854ce6e15cdb5ba6ceda2c0c1ede491552015f4f3",
+    "budgets": "4c492e0e57ced30ddc4d7e22867ca549a34b2abab0f8edc051abccfa1c76c31e",
+    "integrated_bank_transactions": "a602b2821eda18ccf4cdd0a93776defe07accfac675bbe185a9f3911fca8fca8",
+    "integrated_bank_reconciliations": "377e9018fec8d549343b369a38ab8d2bfdcce57b58b065a9993e0d4e8e4625bf"
+  },
+  "additional_database_records": 0,
+  "account_checks": [
+    {
+      "account_code": "1000",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "1100",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "1100-0001",
+      "expected_signed_gbp": "104317.97",
+      "actual_signed_gbp": "104317.97",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "1100-0002",
+      "expected_signed_gbp": "105450.82",
+      "actual_signed_gbp": "105450.82",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "1100-0003",
+      "expected_signed_gbp": "98347.44",
+      "actual_signed_gbp": "98347.44",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "1100-0004",
+      "expected_signed_gbp": "101382.33",
+      "actual_signed_gbp": "101382.33",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "1200",
+      "expected_signed_gbp": "3831.94",
+      "actual_signed_gbp": "3831.94",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "1250",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "1300",
+      "expected_signed_gbp": "107337.21",
+      "actual_signed_gbp": "107337.21",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "1400",
+      "expected_signed_gbp": "20260.37",
+      "actual_signed_gbp": "20260.37",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "1500",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "1510",
+      "expected_signed_gbp": "82.18",
+      "actual_signed_gbp": "82.18",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "1600",
+      "expected_signed_gbp": "23533",
+      "actual_signed_gbp": "23533",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "1610",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "1700",
+      "expected_signed_gbp": "-12260.13",
+      "actual_signed_gbp": "-12260.13",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "1710",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "1800",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "2000",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "2100",
+      "expected_signed_gbp": "-16881.76",
+      "actual_signed_gbp": "-16881.76",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "2200",
+      "expected_signed_gbp": "-5940.16",
+      "actual_signed_gbp": "-5940.16",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "2300",
+      "expected_signed_gbp": "-378.26",
+      "actual_signed_gbp": "-378.26",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "2400",
+      "expected_signed_gbp": "-10.04",
+      "actual_signed_gbp": "-10.04",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "2500",
+      "expected_signed_gbp": "-1597.32",
+      "actual_signed_gbp": "-1597.32",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "2600",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "2700",
+      "expected_signed_gbp": "-9388.90",
+      "actual_signed_gbp": "-9388.90",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "2800",
+      "expected_signed_gbp": "0.00",
+      "actual_signed_gbp": "0.00",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "2900",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "3000",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "3100",
+      "expected_signed_gbp": "-527692.36",
+      "actual_signed_gbp": "-527692.36",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "3200",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "3300",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "4000",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "4100",
+      "expected_signed_gbp": "-14764.68",
+      "actual_signed_gbp": "-14764.68",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "4200",
+      "expected_signed_gbp": "-15043.21",
+      "actual_signed_gbp": "-15043.21",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "4300",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "4400",
+      "expected_signed_gbp": "104.03",
+      "actual_signed_gbp": "104.03",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "4500",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "5000",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "5100",
+      "expected_signed_gbp": "17668.30",
+      "actual_signed_gbp": "17668.30",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "5200",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "5300",
+      "expected_signed_gbp": "-402.55",
+      "actual_signed_gbp": "-402.55",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "6100",
+      "expected_signed_gbp": "1566.49",
+      "actual_signed_gbp": "1566.49",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "6200",
+      "expected_signed_gbp": "1355.90",
+      "actual_signed_gbp": "1355.90",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "6300",
+      "expected_signed_gbp": "1432.90",
+      "actual_signed_gbp": "1432.90",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "6400",
+      "expected_signed_gbp": "1580.94",
+      "actual_signed_gbp": "1580.94",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "6500",
+      "expected_signed_gbp": "1496.29",
+      "actual_signed_gbp": "1496.29",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "6600",
+      "expected_signed_gbp": "1478.64",
+      "actual_signed_gbp": "1478.64",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "6700",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "6800",
+      "expected_signed_gbp": "12260.13",
+      "actual_signed_gbp": "12260.13",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "6900",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "7100",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "7200",
+      "expected_signed_gbp": "872.49",
+      "actual_signed_gbp": "872.49",
+      "difference_gbp": "0.00"
+    },
+    {
+      "account_code": "7300",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "7400",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "7500",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "7600",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "7700",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "8100",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "9000-0001",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "9000-0002",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "9000-0003",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "9000-0004",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "9000-0005",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "9000-0006",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    },
+    {
+      "account_code": "9000-0007",
+      "expected_signed_gbp": "0",
+      "actual_signed_gbp": "0",
+      "difference_gbp": "0"
+    }
+  ]
+}

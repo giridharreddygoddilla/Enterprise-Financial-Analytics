@@ -1,0 +1,25 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "plan_path": "data\\calibration\\development\\fx_gl_workspace_5qn_3px1",
+  "journal_count": 64403,
+  "line_count": 144439,
+  "replaced_journals": 4781,
+  "revaluation_journals": 221,
+  "realised_fx_gbp": "70.14",
+  "unrealised_fx_gbp": "-82.96",
+  "closing_cash_gbp": "72223.26",
+  "trial_balance_difference_gbp": "0.00",
+  "sha256": {
+    "journal_entries.csv": "9254fb1db91ca0a26428ddebc3144327748f90d9e3ef57276b49b09cdddbcb9d",
+    "journal_entry_lines.csv": "7298aa6e1074f8a290aa5282197aaed73d42d014dc1e72b83b39d9b6e9f2e89f",
+    "trial_balance.csv": "4f458ccba74c32f12fcc32905cc26ec8b5c261bb1e6ac637276792713c0ae84a"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Draft functional GBP journal reconstruction; terminal valuation only; schema and bank reconciliation compatibility pending. Do not load."
+}

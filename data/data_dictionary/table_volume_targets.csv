@@ -1,0 +1,54 @@
+target_table,development,learning,advanced,target_policy
+currencies,6,6,6,fixed reference count
+tax_rates,4,4,4,planning estimate; derived counts may vary
+fiscal_periods,60,60,60,fixed reference count
+payment_methods,4,4,4,planning estimate; derived counts may vary
+exchange_rates,7010,7010,7010,fixed reference count
+branches,2,8,30,planning estimate; derived counts may vary
+departments,6,32,150,planning estimate; derived counts may vary
+employees,20,160,1500,planning estimate; derived counts may vary
+suppliers,12,150,1500,planning estimate; derived counts may vary
+product_categories,10,40,120,planning estimate; derived counts may vary
+warehouses,2,12,45,planning estimate; derived counts may vary
+accounts,65,90,180,planning estimate; derived counts may vary
+expense_categories,12,25,50,planning estimate; derived counts may vary
+bank_accounts,4,16,60,planning estimate; derived counts may vary
+fixed_asset_categories,5,10,20,planning estimate; derived counts may vary
+customers,200,10000,250000,planning estimate; derived counts may vary
+products,100,1500,5000,planning estimate; derived counts may vary
+budget_versions,5,5,5,planning estimate; derived counts may vary
+budgets,300,6000,60000,planning estimate; derived counts may vary
+fixed_assets,20,300,3000,planning estimate; derived counts may vary
+loans,2,15,100,planning estimate; derived counts may vary
+loan_repayment_schedules,24,180,1200,planning estimate; derived counts may vary
+sales_orders,1000,50000,1000000,planning estimate; derived counts may vary
+sales_order_items,3000,150000,3000000,planning estimate; derived counts may vary
+purchase_orders,200,10000,200000,planning estimate; derived counts may vary
+purchase_order_items,600,30000,600000,planning estimate; derived counts may vary
+inventory_balances,150,10000,150000,planning estimate; derived counts may vary
+inventory_movements,4000,200000,4000000,planning estimate; derived counts may vary
+customer_invoices,900,45000,900000,planning estimate; derived counts may vary
+customer_invoice_items,2700,135000,2700000,planning estimate; derived counts may vary
+customer_payments,850,42000,840000,planning estimate; derived counts may vary
+customer_payment_allocations,900,45000,900000,planning estimate; derived counts may vary
+customer_credit_notes,45,2250,45000,planning estimate; derived counts may vary
+customer_credit_note_items,90,4500,90000,planning estimate; derived counts may vary
+customer_credit_note_allocations,40,2000,40000,planning estimate; derived counts may vary
+customer_refunds,10,500,10000,planning estimate; derived counts may vary
+supplier_invoices,190,9500,190000,planning estimate; derived counts may vary
+supplier_invoice_items,570,28500,570000,planning estimate; derived counts may vary
+supplier_payments,180,9000,180000,planning estimate; derived counts may vary
+supplier_payment_allocations,190,9500,190000,planning estimate; derived counts may vary
+supplier_credit_notes,10,475,9500,planning estimate; derived counts may vary
+supplier_credit_note_items,20,950,19000,planning estimate; derived counts may vary
+supplier_credit_note_allocations,8,400,8000,planning estimate; derived counts may vary
+supplier_refunds,2,100,2000,planning estimate; derived counts may vary
+expenses,200,10000,200000,planning estimate; derived counts may vary
+bank_transactions,1500,75000,1500000,planning estimate; derived counts may vary
+bank_transfers,20,500,10000,planning estimate; derived counts may vary
+bank_reconciliations,240,960,3600,planning estimate; derived counts may vary
+bank_reconciliation_items,1500,75000,1500000,planning estimate; derived counts may vary
+journal_entries,3000,150000,3000000,planning estimate; derived counts may vary
+journal_entry_lines,9000,450000,9000000,planning estimate; derived counts may vary
+fixed_asset_transactions,150,2000,20000,planning estimate; derived counts may vary
+loan_transactions,60,500,3500,planning estimate; derived counts may vary

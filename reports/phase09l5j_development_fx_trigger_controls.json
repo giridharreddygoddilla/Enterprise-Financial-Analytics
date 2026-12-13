@@ -1,0 +1,14 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "canonical_manifest_sha256": "25e6d7e5eb7ef488f0a9b6ebcb9dc2f3439b25385f6321de3b76a98f13c783cf",
+  "expected_tests": 60,
+  "passed_tests": 60,
+  "missing_tests": [],
+  "unexpected_tests": [],
+  "psql_returncode": 0,
+  "input_hashes_unchanged": true,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Existing Phase 7A\u20137F synthetic rollback fixtures on empty core; identity sequences may advance; deferred foreign keys are not certified; no full canonical dataset posting rehearsal."
+}

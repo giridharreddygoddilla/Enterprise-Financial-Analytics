@@ -1,0 +1,48 @@
+{
+  "status": "PROPOSED_NOT_APPLIED",
+  "baseline_manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "targets": {
+    "annual_inventory_turnover": [
+      4,
+      8
+    ],
+    "closing_inventory_days": [
+      45,
+      90
+    ],
+    "order_fulfilment_pct": [
+      90,
+      97
+    ],
+    "annual_sales_growth_pct": [
+      8,
+      15
+    ],
+    "gross_margin_pct": [
+      30,
+      45
+    ],
+    "ebitda_margin_pct": [
+      5,
+      15
+    ],
+    "foreign_currency_orders_pct": [
+      10,
+      15
+    ],
+    "late_credit_payments_pct": [
+      10,
+      20
+    ],
+    "negative_stock_positions": 0,
+    "financial_difference_gbp": "0.00"
+  },
+  "implementation_order": [
+    "demand plan and replenishment",
+    "opening capital and sales behaviour",
+    "multi-currency accounting",
+    "regenerate and reconcile",
+    "learning profile"
+  ],
+  "notes": "Targets are modelling goals, not observed benchmarks. Existing generators do not consume this file."
+}

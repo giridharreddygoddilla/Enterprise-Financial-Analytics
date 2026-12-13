@@ -1,0 +1,79 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\commercial_learning_y9s7s5t2",
+  "commercial_report_sha256": "729e6069b60f5fea3196d25b7cf23dfa8c4161a5c6d4baa235043331d3e46139",
+  "results": {
+    "customer": {
+      "documents": 48246,
+      "events": 24140,
+      "open_counts": {
+        "invoice": 1477,
+        "payment": 1,
+        "credit_note": 343
+      },
+      "closing_invoice_gbp": "85412.59",
+      "closing_advance_gbp": "795.56",
+      "ageing_gbp": {
+        "181+": "60339.30",
+        "91-180": "2883.51",
+        "61-90": "939.06",
+        "31-60": "2541.88",
+        "1-30": "3690.75",
+        "CURRENT": "15018.09"
+      },
+      "late_allocation_count": 1110,
+      "payment_allocation_count": 23177,
+      "late_allocation_pct": "4.7892",
+      "totals": {
+        "invoice": "877443.68",
+        "payment": "793184.48",
+        "credit_note": "2660.74",
+        "payment_allocation": "791684.48",
+        "refund": "3018.57",
+        "credit_note_refund": "1528.57",
+        "credit_note_allocation": "346.61",
+        "payment_refund": "1490.00"
+      },
+      "difference_gbp": "0.00"
+    },
+    "supplier": {
+      "documents": 94139,
+      "events": 48591,
+      "open_counts": {
+        "invoice": 7443,
+        "payment": 6,
+        "credit_note": 578
+      },
+      "closing_invoice_gbp": "65865.34",
+      "closing_advance_gbp": "995.41",
+      "ageing_gbp": {
+        "181+": "40068.39",
+        "91-180": "2148.64",
+        "61-90": "1329.66",
+        "31-60": "1640.52",
+        "1-30": "2863.71",
+        "CURRENT": "17814.42"
+      },
+      "late_allocation_count": 10601,
+      "payment_allocation_count": 45216,
+      "late_allocation_pct": "23.4452",
+      "totals": {
+        "invoice": "510891.15",
+        "payment": "534772.86",
+        "credit_note": "2445.03",
+        "refund": "91196.67",
+        "payment_refund": "89850.00",
+        "credit_note_allocation": "402.95",
+        "payment_allocation": "444622.86",
+        "credit_note_refund": "1346.67"
+      },
+      "difference_gbp": "0.00"
+    }
+  },
+  "independent_subledger_replay_complete": true,
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "GBP document capacity and closing balances; allocation-date lateness is diagnostic, not invoice-level late credit payment certification. No GL comparison or SQL."
+}

@@ -1,0 +1,14 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "baseline_preserved": true,
+  "archive_path": "data/generated_archive/development/calibration_baseline_72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "archived_files": 167,
+  "proposal_path": "config/business_calibration_proposal.json",
+  "calibration_applied": false,
+  "active_inputs_unchanged": true,
+  "database_loaded": false,
+  "semantic_mapping_complete": false,
+  "realism_certified": false
+}

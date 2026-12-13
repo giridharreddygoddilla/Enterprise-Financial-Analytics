@@ -1,0 +1,43 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "baseline_replay_pass": true,
+  "scenarios_tested": 55,
+  "scenarios_meeting_targets": 0,
+  "selected": {
+    "scenario": "L3_S14_C45_Q0.5",
+    "lead_days": 3,
+    "safety_days": 14,
+    "coverage_days": 45,
+    "order_size_quantile": 0.5,
+    "forecast_units": 12681,
+    "opening_units": 1118,
+    "received_units": 9204,
+    "fulfilled_units": 9253,
+    "unfulfilled_units": 3428,
+    "closing_units": 1069,
+    "replenishment_lines": 2195,
+    "inventory_positions": 200,
+    "fulfilment_pct": 72.97,
+    "average_daily_closing_stock_units": 1072.7705,
+    "annualised_unit_turnover": 1.7241,
+    "closing_stock_days": 210.96,
+    "negative_stock_positions": 0,
+    "quantity_difference": 0,
+    "target_penalty": 5.68983214,
+    "targets_met": false
+  },
+  "commercial_gate_pass": false,
+  "sha256": {
+    "scenario_comparison.csv": "9f5f491373f5f28a5521b60a3eed4bf039ab0cdd59bb07da54fc7cf90ed04cac",
+    "selected_inventory_policy.csv": "083c09f01a48d32fb2a9079e2076fe19ce78f84f23a0e67c26983fcf0b65cb38",
+    "replenishment_orders.csv": "9147a256a6a2ca2d81d9202f4097e1acf2d3dbddf98d06cdaeadcbe761afcb3a",
+    "demand_fulfilment.csv": "293c35baa4321e337ee7bb5035da25263f9995f1859c8dd66819bb5df01033a1",
+    "closing_positions.csv": "6de714b55940ed40abecf2f62badbf46fa266e5fded7eb70625fdf94c02bb057"
+  },
+  "active_inputs_unchanged": true,
+  "calibration_applied": false,
+  "database_loaded": false,
+  "scope": "In-sample scenario comparison; unit-based metrics; no financial regeneration or out-of-sample validation"
+}

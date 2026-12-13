@@ -1,0 +1,28 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\operational_workspace_20261213T144217523470Z",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "plan_manifest_sha256": "5d3872d80f15a7bffc700618ac0cea7fc1be2d6a2b0988b0027e60524e2b39e4",
+  "orders": 5000,
+  "sales_lines": 15000,
+  "purchase_lines": 8135,
+  "inventory_reconciliation": {
+    "opening_gbp": "5327.56",
+    "receipts_gbp": "89350.34",
+    "cogs_gbp": "90280.51",
+    "closing_gbp": "4397.39",
+    "opening_units": "3558",
+    "received_units": "59586",
+    "issued_units": "60283",
+    "closing_units": "2861",
+    "value_difference_gbp": "0.00",
+    "quantity_difference": "0"
+  },
+  "closing_positions_checked": 200,
+  "active_inputs_unchanged": true,
+  "operational_integration_complete": true,
+  "financial_regeneration_complete": false,
+  "calibration_applied": false,
+  "database_loaded": false
+}

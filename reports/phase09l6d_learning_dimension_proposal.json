@@ -1,0 +1,145 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "portability_sha256": "e63fb01899fc4377b0e7883b6d2424cf2c8cc1e8a022eae161727a37d34c4a6f",
+  "calibration_sha256": "fe052aa479069ae541ba4f0020165595b1946ee1fb59a20e6b8daa220211e4cb",
+  "learning_config_sha256": "3e8b2743b9b7ba5c606b6d97ea46ea8a287e99a822a09faadbb6629d30cab468",
+  "selected_sales_orders": 25000,
+  "proposed_targets": {
+    "branches": 4,
+    "departments": 12,
+    "employees": 48,
+    "warehouses": 4,
+    "customers": 1000,
+    "suppliers": 30,
+    "products": 250,
+    "product_categories": 10,
+    "bank_accounts": 12,
+    "fixed_assets": 60,
+    "loans": 4,
+    "accounts": 67,
+    "expense_categories": 12,
+    "fixed_asset_categories": 5,
+    "sales_orders": 25000,
+    "budget_versions": 15
+  },
+  "dimension_comparison": {
+    "branches": {
+      "development": 2,
+      "original_learning": 8,
+      "proposed": 4
+    },
+    "departments": {
+      "development": 6,
+      "original_learning": 32,
+      "proposed": 12
+    },
+    "employees": {
+      "development": 20,
+      "original_learning": 160,
+      "proposed": 48
+    },
+    "warehouses": {
+      "development": 2,
+      "original_learning": 12,
+      "proposed": 4
+    },
+    "customers": {
+      "development": 200,
+      "original_learning": 10000,
+      "proposed": 1000
+    },
+    "suppliers": {
+      "development": 12,
+      "original_learning": 150,
+      "proposed": 30
+    },
+    "products": {
+      "development": 100,
+      "original_learning": 1500,
+      "proposed": 250
+    },
+    "product_categories": {
+      "development": 10,
+      "original_learning": 40,
+      "proposed": 10
+    },
+    "bank_accounts": {
+      "development": 6,
+      "original_learning": 16,
+      "proposed": 12
+    },
+    "fixed_assets": {
+      "development": 20,
+      "original_learning": 300,
+      "proposed": 60
+    },
+    "loans": {
+      "development": 2,
+      "original_learning": 15,
+      "proposed": 4
+    },
+    "accounts": {
+      "development": 67,
+      "original_learning": 90,
+      "proposed": 67
+    },
+    "expense_categories": {
+      "development": 12,
+      "original_learning": 25,
+      "proposed": 12
+    },
+    "fixed_asset_categories": {
+      "development": 5,
+      "original_learning": 10,
+      "proposed": 5
+    },
+    "sales_orders": {
+      "development": 5000,
+      "original_learning": 50000,
+      "proposed": 25000
+    },
+    "budget_versions": {
+      "development": 15,
+      "original_learning": 5,
+      "proposed": 15
+    }
+  },
+  "density": {
+    "development": {
+      "orders_per_customer": 25.0,
+      "orders_per_product": 50.0,
+      "orders_per_branch": 2500.0,
+      "orders_per_warehouse_product_pair": 25.0,
+      "employees_per_department": 3.33
+    },
+    "original_dimensions_at_selected_volume": {
+      "orders_per_customer": 2.5,
+      "orders_per_product": 16.67,
+      "orders_per_branch": 3125.0,
+      "orders_per_warehouse_product_pair": 1.39,
+      "employees_per_department": 5.0
+    },
+    "proposed": {
+      "orders_per_customer": 25.0,
+      "orders_per_product": 100.0,
+      "orders_per_branch": 6250.0,
+      "orders_per_warehouse_product_pair": 25.0,
+      "employees_per_department": 4.0
+    }
+  },
+  "derived_planning_counts": {
+    "inventory_balances_if_full_assortment": 1000,
+    "bank_reconciliations_if_all_accounts_active_all_months": 720
+  },
+  "review_required": [
+    "Verify bank account generator supports proposed branch and currency topology",
+    "Simulate demand and replenishment; density ratios do not prove fulfilment",
+    "Review opening capital, staffing costs and fixed asset funding",
+    "Derive budget grain and loan schedules from actual business rules",
+    "Adapt profile-specific generators and validate isolated workspace execution"
+  ],
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Dimension proposal only; no config edits, generator execution or SQL. Density ratios are arithmetic proxies, not realised activity."
+}

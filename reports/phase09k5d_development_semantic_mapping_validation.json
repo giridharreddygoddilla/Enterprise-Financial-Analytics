@@ -1,0 +1,25 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "tables_checked": 53,
+  "fields_checked": 1090,
+  "rows_checked": 63031,
+  "cells_checked": 899381,
+  "field_coverage": {
+    "CSV_PRESENT": 784,
+    "OMITTED_NULLABLE": 147,
+    "DATABASE_DEFAULT": 105,
+    "DATABASE_GENERATED": 54
+  },
+  "original_review_status": {
+    "PLANNED": 493,
+    "REVIEW_REQUIRED": 543,
+    "STRUCTURAL_RULE": 54
+  },
+  "field_coverage_sha256": "5331201d6b6238a8de77619052e83023b905113c167e2f1bf12d767d4afbd1bc",
+  "semantic_mapping_complete": false,
+  "database_loaded": false,
+  "load_order_is_executable": false,
+  "scope": "Mapping inventory metadata, CSV presence and lexical type checks; no independent field meaning certification, database casts, constraints or posting validation"
+}

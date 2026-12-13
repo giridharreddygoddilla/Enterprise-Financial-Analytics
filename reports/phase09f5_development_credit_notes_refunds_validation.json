@@ -1,0 +1,71 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "rows": {
+    "customer_credit_notes": 46,
+    "customer_credit_note_items": 46,
+    "customer_credit_note_allocations": 3,
+    "customer_refunds": 49,
+    "supplier_credit_notes": 10,
+    "supplier_credit_note_items": 10,
+    "supplier_credit_note_allocations": 2,
+    "supplier_refunds": 10
+  },
+  "total_rows": 176,
+  "sha256": {
+    "customer_credit_notes": "84e8e8b0e25f0ea30451827bf3db5a3c0247b0dbbd20f71e2a45a12f0c1cbd69",
+    "customer_credit_note_items": "a3897f6ad86adf08a90b5e84741268673798374894fbb4ce300e277eab442b26",
+    "customer_credit_note_allocations": "c0d8e74df18e0298a4893294e0d61eecd611a27624f1b30116c61da24ecb97ac",
+    "customer_refunds": "58fee1d4b0d9272cbbef38f7d63d071806a05aac080284a880def0d25bc736fc",
+    "supplier_credit_notes": "8fdbc5c73515d04fd4c5d7a0a29c850af5eac9c1f5ed87cf50f24bbcb910b91c",
+    "supplier_credit_note_items": "5c3e2a041eaeabc1b35dddff070060de619811ff74ea61b49d93c9b8d42ee9fc",
+    "supplier_credit_note_allocations": "584819592ebf84247c1c0a8187b2d9250ccb954b24e9bee9d0578d6745ef715b",
+    "supplier_refunds": "96c91099e457f181b7506ab76b5c0d3842005a9f5097fe98fc912e29d6c020fb"
+  },
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d",
+    "accounting_foundation": "e1443257eb94e2a729c8fac8cb81921e9a375e23616ced929edffad0c3bbfdac",
+    "opening_balances": "63d9988a29260025f50d61259e355904ad30cb4ed23fbce69dfd18f1324c550b",
+    "procurement": "57df6d27bceba8948b8fb05784983714a43d9d294d0416616d171c610b94ddd3",
+    "sales": "0c70701252323ab9cf3f766d8ab4fe4d598d446bc01137c68ff0eb461c392084",
+    "inventory": "38be96f6d4ba3ba91f6c850de457df717ae9ffa20668e8d3828b5c162226ab30",
+    "customer_invoices": "5c9b60943c2d2478f7616e8d19006e606f7f67aba8b30b7a792f1940c2976cc2",
+    "customer_payments": "0c054f9523d258156c86acc74d58acc29ee287585e63970f730bd31f0bd36b95",
+    "supplier_invoices": "1c4027ee7c120c8ae54bc468318c70cf4852cbbdefc8317f2bbcf20cab8c1b82",
+    "supplier_payments": "e6d56df6da5ac738aba310caf4e2434d59b1abc2b1b86f757b9089c1edcf2190"
+  },
+  "adjustment_reconciliation": {
+    "customer": {
+      "opening_outstanding_gbp": "3835.49",
+      "credit_net_gbp": "104.03",
+      "credit_vat_gbp": "20.84",
+      "credit_allocated_gbp": "3.55",
+      "credit_refunds_gbp": "111.28",
+      "payment_refunds_gbp": "120.00",
+      "closing_outstanding_gbp": "3831.94",
+      "closing_advance_control_gbp": "10.04",
+      "difference_gbp": "0.00"
+    },
+    "supplier": {
+      "opening_outstanding_gbp": "17083.72",
+      "credit_net_gbp": "402.55",
+      "credit_vat_gbp": "80.51",
+      "credit_allocated_gbp": "201.96",
+      "credit_refunds_gbp": "248.92",
+      "payment_refunds_gbp": "150.00",
+      "closing_outstanding_gbp": "16881.76",
+      "closing_advance_control_gbp": "82.18",
+      "difference_gbp": "0.00"
+    }
+  },
+  "credit_refund_accounting_events": 176,
+  "credit_refund_accounting_events_sha256": "7e1365d5f90e59757202ccee99889c30b4dc1200e6de7d8b6cf0478240b536fd",
+  "document_status": "DRAFT",
+  "allocations_require_posted_parents": true,
+  "physical_returns": false,
+  "controlled_open_invoice_sampling": true,
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

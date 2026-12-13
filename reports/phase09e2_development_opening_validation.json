@@ -1,0 +1,36 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "rows": {
+    "bank_accounts": 4,
+    "inventory_balances": 150,
+    "inventory_movements": 150,
+    "journal_entries": 6,
+    "journal_entry_lines": 12
+  },
+  "total_rows": 322,
+  "sha256": {
+    "bank_accounts": "4e0451300800e96529a9dde13c89a147fb4071dfdf67c09698db57e5048412af",
+    "inventory_balances": "d05e329023e4fdc5ab231b18317659f42f7edbe758e8f9fca7a995833f097fb9",
+    "inventory_movements": "97ec3174116726a4571abac207a62903dcb8eb2f3e3eb3e0a41e0c7cff7d2fb5",
+    "journal_entries": "dc534df42999034e5e2560bbeb08ba6d1d2d32650c1cc9833af6c6389a71a9e5",
+    "journal_entry_lines": "b8d741a519dffbcb55e72ddc4a296a22d5e17c1872de5817df9e3608edeedb63"
+  },
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d",
+    "accounting_foundation": "e1443257eb94e2a729c8fac8cb81921e9a375e23616ced929edffad0c3bbfdac"
+  },
+  "opening_reconciliation": {
+    "cash_gbp": "500000",
+    "inventory_gbp": "27692.36",
+    "equity_gbp": "527692.36",
+    "debits_gbp": "527692.36",
+    "credits_gbp": "527692.36"
+  },
+  "journal_status": "DRAFT",
+  "inventory_balances_are_snapshots": true,
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

@@ -1,0 +1,32 @@
+{
+  "validation_pass": true,
+  "checks": {
+    "active_postable_account": 144439,
+    "bank_gl_account": 14293,
+    "bank_branch": 14293,
+    "department_branch": 2324,
+    "draft_journal": 64403,
+    "open_posting_period": 64403,
+    "balanced_journal": 64403,
+    "bank_currency_date": 14287,
+    "draft_reconciliation": 360,
+    "statement_period": 360,
+    "bank_match_account_date": 14287,
+    "ledger_match_account_date": 14287,
+    "match_sign_amount": 14287,
+    "bank_match_capacity": 14287,
+    "ledger_match_capacity": 14287
+  },
+  "error_counts": {},
+  "error_examples": [],
+  "journal_count": 64403,
+  "line_count": 144439,
+  "bank_transaction_count": 14287,
+  "reconciliation_count": 360,
+  "matched_item_count": 14287,
+  "profile": "development",
+  "canonical_manifest_sha256": "25e6d7e5eb7ef488f0a9b6ebcb9dc2f3439b25385f6321de3b76a98f13c783cf",
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Offline journal eligibility and bank matching capacity; assumes posting_date=entry_date and approval before posting. No actual trigger execution, live schema drift, or other cross-table controls certified."
+}

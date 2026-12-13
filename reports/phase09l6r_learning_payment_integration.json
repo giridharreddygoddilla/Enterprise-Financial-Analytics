@@ -1,0 +1,220 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\payment_learning__k7ijlh9",
+  "parent_workspace": "data\\calibration\\learning\\capital_probe_learning_duwrc0nk",
+  "payment_calibration_sha256": "bf6a98753c5e62418e44aaef6d0397176a338bd79e7c218287aaa1769a34ea6e",
+  "stages_passed": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "table_count": 42,
+  "total_rows": 718564,
+  "manifest_sha256": {
+    "reference": "5f5710fb0110bb9669ed480bff3d2dfd4f371dc39de2fc1b8099de0c6e91934f",
+    "organisation": "c96f295579c512e87b6a650082a78c048c449630154b19a4f60b5f5998fe7647",
+    "commercial": "991aeb2dfc568fd7b44922285313f4c6b665887a1b08a4bcf974d828107d0846",
+    "accounting_foundation": "89a6b73d2711669ccf376c38e3abe465c17496f8acb0dbda92b4fc6609754769",
+    "opening_balances": "3cae4307946b58db6e5bbffae558111c3581a4b2612d3bd8554e5210a9c01e17",
+    "procurement": "be4a9edc005eaff0bbdd151286d40f35c1b1b53ca8843e52e91a9231038ba0a1",
+    "sales": "d4721c8423382b1ffaa05d6ac8055c80cf190301879ae733107f6a90f53ce86f",
+    "inventory": "f6dfc5f1da8e061b81065df89bd770527789c7b7185c8b3a6810754783e9e359",
+    "customer_invoices": "10056d645350967d6e605dcbbfd1a6093a130d8a536f11b1aecbdcd732257888",
+    "customer_payments": "df79456fb748b894c0da9995d44cf606e7e7e7f7795cb68769f5d43345a5684e",
+    "supplier_invoices": "95c0654ac518502d3483051a8c2527b3451fc27d8b597cd741b7b3634afcca85",
+    "supplier_payments": "f9685b2d8d6a1517efbf3d60864e30d8f5826afe982158608f01bd71b7cfe934",
+    "credit_notes_refunds": "c7a575d8b6e97ac018893ccfc7b4d6bc74092fd674ed2be880613e0dad5bdc72",
+    "expenses": "9ac5edc4363b51aa5ceed01864827252cdd3069a1216e3599fd5116a41ea474e",
+    "bank_transactions": "c4b392a2a710b79d021bf319141ca2b637a84101990feb37e4c5694e34a3120d"
+  },
+  "configuration_sha256": "4151e9bce5cf6b6157f7a9910ce981b368acf4ad6edf05d1b3eabe36c51ecdd9",
+  "selected_policies": {
+    "customer": {
+      "late_probability": 0.04,
+      "advance_probability": 0.002,
+      "paid_credit_invoices": 4142,
+      "late_credit_invoices": 599,
+      "late_invoice_pct": "14.46161274746499275712216321",
+      "unallocated_gbp": "70.00",
+      "payment_count": 23244,
+      "allocation_count": 23237,
+      "passes": true
+    },
+    "supplier": {
+      "late_probability": 0.04,
+      "advance_probability": 0.002,
+      "paid_credit_invoices": 41174,
+      "late_credit_invoices": 5925,
+      "late_invoice_pct": "14.39014912323310827221061835",
+      "unallocated_gbp": "99.19",
+      "payment_count": 45514,
+      "allocation_count": 45413,
+      "passes": true
+    }
+  },
+  "payment_reconciliation": {
+    "customer": {
+      "invoiced_gbp": "877443.68",
+      "received_gbp": "797364.53",
+      "allocated_gbp": "797294.53",
+      "unallocated_gbp": "70.00",
+      "outstanding_gbp": "80149.15",
+      "difference_gbp": "0.00",
+      "invoice_status_counts": {
+        "PAID": 22329,
+        "UNPAID": 958,
+        "PARTIAL": 475
+      },
+      "ageing_gbp": {
+        "181+": "58064.16",
+        "91-180": "2652.15",
+        "61-90": "726.22",
+        "31-60": "2051.26",
+        "1-30": "2100.57",
+        "CURRENT": "14554.79"
+      }
+    },
+    "supplier": {
+      "invoiced_gbp": "510891.15",
+      "paid_gbp": "448010.41",
+      "allocated_gbp": "447911.22",
+      "unallocated_gbp": "99.19",
+      "outstanding_gbp": "62979.93",
+      "difference_gbp": "0.00",
+      "invoice_status_counts": {
+        "PARTIAL": 3484,
+        "PAID": 37690,
+        "UNPAID": 3790
+      },
+      "ageing_gbp": {
+        "181+": "39388.73",
+        "91-180": "2312.87",
+        "61-90": "840.48",
+        "31-60": "1297.93",
+        "1-30": "1705.38",
+        "CURRENT": "17434.54"
+      }
+    }
+  },
+  "adjustment_reconciliation": {
+    "customer": {
+      "opening_outstanding_gbp": "80149.15",
+      "credit_net_gbp": "2210.30",
+      "credit_vat_gbp": "442.78",
+      "credit_allocated_gbp": "266.06",
+      "credit_refunds_gbp": "1651.67",
+      "payment_refunds_gbp": "70.00",
+      "closing_outstanding_gbp": "79883.09",
+      "closing_advance_control_gbp": "735.35",
+      "difference_gbp": "0.00"
+    },
+    "supplier": {
+      "opening_outstanding_gbp": "62979.93",
+      "credit_net_gbp": "2065.79",
+      "credit_vat_gbp": "413.11",
+      "credit_allocated_gbp": "333.72",
+      "credit_refunds_gbp": "1481.72",
+      "payment_refunds_gbp": "99.19",
+      "closing_outstanding_gbp": "62646.21",
+      "closing_advance_control_gbp": "663.46",
+      "difference_gbp": "0.00"
+    }
+  },
+  "bank_reconciliation": {
+    "opening_gbp": "1500000",
+    "inflow_gbp": "798945.44",
+    "outflow_gbp": "687372.88",
+    "closing_gbp": "1611572.56",
+    "difference_gbp": "0.00",
+    "source_totals_gbp": {
+      "customer_payments": "797364.53",
+      "supplier_payments": "-448010.41",
+      "customer_refunds": "-1721.67",
+      "supplier_refunds": "1580.91",
+      "expenses": "-237640.80"
+    },
+    "source_counts": {
+      "customer_payments": 23244,
+      "supplier_payments": 45514,
+      "customer_refunds": 758,
+      "supplier_refunds": 1377,
+      "expenses": 961
+    },
+    "accounts": {
+      "1": {
+        "closing_gbp": "132768.40",
+        "minimum_gbp": "124792.09"
+      },
+      "2": {
+        "closing_gbp": "135107.52",
+        "minimum_gbp": "124870.18"
+      },
+      "3": {
+        "closing_gbp": "133812.05",
+        "minimum_gbp": "125000"
+      },
+      "4": {
+        "closing_gbp": "129802.62",
+        "minimum_gbp": "124949.25"
+      },
+      "5": {
+        "closing_gbp": "137842.86",
+        "minimum_gbp": "124536.12"
+      },
+      "6": {
+        "closing_gbp": "136172.51",
+        "minimum_gbp": "122966.89"
+      },
+      "7": {
+        "closing_gbp": "132972.54",
+        "minimum_gbp": "125000"
+      },
+      "8": {
+        "closing_gbp": "135423.20",
+        "minimum_gbp": "125000"
+      },
+      "9": {
+        "closing_gbp": "134600.08",
+        "minimum_gbp": "125000"
+      },
+      "10": {
+        "closing_gbp": "136097.63",
+        "minimum_gbp": "124851.44"
+      },
+      "11": {
+        "closing_gbp": "129812.97",
+        "minimum_gbp": "123880.01"
+      },
+      "12": {
+        "closing_gbp": "137160.18",
+        "minimum_gbp": "124570.10"
+      }
+    },
+    "negative_balance_accounts": []
+  },
+  "proposed_operating_opening_cash_by_bank_gbp": {
+    "1": "5207.91",
+    "2": "5129.82",
+    "3": "5000",
+    "4": "5050.75",
+    "5": "5463.88",
+    "6": "7033.11",
+    "7": "5000",
+    "8": "5000",
+    "9": "5000",
+    "10": "5148.56",
+    "11": "6119.99",
+    "12": "5429.90"
+  },
+  "proposed_operating_opening_cash_gbp": "64583.92",
+  "payment_integration_complete": true,
+  "independent_subledger_replay_complete": false,
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Selected policy reproduction and bank statement replay; independent AR/AP replay and combined asset/loan funding pending. No SQL."
+}

@@ -1,0 +1,53 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "calibration_applied": false,
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "tables_verified": 53,
+  "rate_coverage": {
+    "EUR": {
+      "dates_covered": 1826,
+      "maximum_rate_age_days": 4
+    },
+    "USD": {
+      "dates_covered": 1826,
+      "maximum_rate_age_days": 4
+    }
+  },
+  "currency_counts": {
+    "sales_orders": {
+      "GBP": 5000
+    },
+    "purchase_orders": {
+      "GBP": 8135
+    },
+    "customer_invoices": {
+      "GBP": 4763
+    },
+    "supplier_invoices": {
+      "GBP": 8049
+    },
+    "customer_payments": {
+      "GBP": 4742
+    },
+    "supplier_payments": {
+      "GBP": 8400
+    },
+    "bank_accounts": {
+      "GBP": 4
+    },
+    "bank_transactions": {
+      "GBP": 14287
+    }
+  },
+  "proposed_order_counts": {
+    "sales_orders": 600,
+    "purchase_orders": 976
+  },
+  "target_share_pct": 12,
+  "active_inputs_unchanged": true,
+  "scope": "Read-only baseline and historical spot-rate coverage audit; no FX transactions generated"
+}

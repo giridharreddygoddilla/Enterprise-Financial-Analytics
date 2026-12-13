@@ -1,0 +1,57 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\master_test_ug9f8k3g",
+  "parent_workspace": "data\\calibration\\learning\\isolated_learning_dan4xrjf",
+  "workspace_report_sha256": "fbc4b02b5f459758f65c012fe054daa2dc7816a69d18053cc05e16e394f62850",
+  "configuration_sha256": "068af246c7a7c3bb35f71c0c0aa89d3fac145e024714d99491537195f0e6d864",
+  "stages_passed": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "table_count": 14,
+  "total_rows": 8509,
+  "rows": {
+    "currencies": 6,
+    "exchange_rates": 7010,
+    "tax_rates": 4,
+    "fiscal_periods": 60,
+    "payment_methods": 4,
+    "branches": 4,
+    "departments": 12,
+    "employees": 48,
+    "warehouses": 4,
+    "customers": 1000,
+    "suppliers": 30,
+    "products": 250,
+    "product_categories": 10,
+    "accounts": 67
+  },
+  "manifest_sha256": {
+    "8": "5f5710fb0110bb9669ed480bff3d2dfd4f371dc39de2fc1b8099de0c6e91934f",
+    "9": "c96f295579c512e87b6a650082a78c048c449630154b19a4f60b5f5998fe7647",
+    "10": "991aeb2dfc568fd7b44922285313f4c6b665887a1b08a4bcf974d828107d0846",
+    "11": "89a6b73d2711669ccf376c38e3abe465c17496f8acb0dbda92b4fc6609754769"
+  },
+  "output_sha256": {
+    "currencies": "39e78148e359c1474b935089126d9a73e9a72636d81cddd7e5e52a264b181b88",
+    "exchange_rates": "b02248bb82fe482a6fe457a0bfd799bb967370e597bb1eb144ac01545b58f2f9",
+    "tax_rates": "197804d4ca22df642c6ba0486370a543405423ae7da41be3e208427d454ef029",
+    "fiscal_periods": "7424563d3fc19bda964f02fa52457dcd36c7382af9d7d4273f4c71d004573d20",
+    "payment_methods": "b407d498873de7b9dd1638ecffd7c7a36efab08e0f68a7168544bf294027dc85",
+    "branches": "455fd5821ae6ddee72d683c258aaae4fb5b1defa4bd961e73afca828c8295ece",
+    "departments": "154e0176cd352cdb53df70fc2fec149e2a87e0352e95692ca6ed11ecb34ad12a",
+    "employees": "7b0ca9c33b9ecf9126741e2a965d81d9def4c1940c06f443e7199d2ba9973035",
+    "warehouses": "59a58424822a7d2da5dcbed892a3524ce54ec2f050ff912b918ea1a4711d6b64",
+    "customers": "99446cdf4cd9d8e8001845079d5aadec8dd0fbc312d780db755a7e994d63c60e",
+    "suppliers": "dda1d8d045fa5cc0a1bf29f018c7384c59bbe08baba741b9095679ebe8a27a84",
+    "products": "f76f57c22d596a63aece6f408c975b64f42fea432d78969665b45ad6b8fe32a7",
+    "product_categories": "70b810f85a2a76d7db566fa433ac9ca565799ca5f7c86b13d01c83b683478487",
+    "accounts": "a9b3ff4dddec302e7d4ba7466471c62aaf198c18058ad56f2daf0627775444d6"
+  },
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Master-data runtime test only; unchanged generators 08\u201311, isolated executable config, no SQL. Transactional placeholders not authorized for execution."
+}

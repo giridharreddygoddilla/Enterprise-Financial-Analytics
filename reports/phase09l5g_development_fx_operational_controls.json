@@ -1,0 +1,35 @@
+{
+  "validation_pass": true,
+  "inventory": {
+    "movements": 22208,
+    "movement_counts": {
+      "OPENING_BALANCE": 200,
+      "SALES_ISSUE": 13873,
+      "PURCHASE_RECEIPT": 8135
+    },
+    "positions": 200,
+    "closing_gbp": "4397.39",
+    "cogs_gbp": "90280.51"
+  },
+  "fixed_assets": {
+    "assets": 20,
+    "transactions": 638,
+    "capex_gbp": "23533",
+    "depreciation_gbp": "12260.13",
+    "net_book_value_gbp": "11272.87"
+  },
+  "loans": {
+    "loans": 2,
+    "schedules": 72,
+    "transactions": 140,
+    "drawdown_gbp": "21000",
+    "principal_repaid_gbp": "11611.10",
+    "outstanding_gbp": "9388.90",
+    "interest_gbp": "872.49"
+  },
+  "profile": "development",
+  "canonical_manifest_sha256": "25e6d7e5eb7ef488f0a9b6ebcb9dc2f3439b25385f6321de3b76a98f13c783cf",
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Offline inventory replay, order quantity and GL controls, straight-line assets and equal-principal loan schedule replay. No trigger execution."
+}

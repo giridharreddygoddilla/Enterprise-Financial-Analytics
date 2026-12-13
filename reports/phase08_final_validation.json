@@ -1,0 +1,44 @@
+{
+  "validation_pass": true,
+  "volume_targets": {
+    "development": 39198,
+    "learning": 1574262,
+    "advanced": 31210644
+  },
+  "retail_rows": 1067371,
+  "fx_rates": 7010,
+  "fx_calendar_rows": 9130,
+  "mapped_tables": 53,
+  "mapped_foreign_keys": 308,
+  "sql_files": 32,
+  "publication_ready": false,
+  "outstanding": [
+    "ECB redistribution terms",
+    "Field-level schema mapping and generator implementation",
+    "Accounting policy and reconciliation tests",
+    "Database runtime and scale tests"
+  ],
+  "passed_checks": [
+    "Retail raw checksum",
+    "ECB raw checksum",
+    "Retail row conservation",
+    "Retail classifications match report",
+    "Retail worksheet counts match report",
+    "Retail quality flags match report",
+    "FX unique positive GBP rates",
+    "FX calendar coverage and SPOT references",
+    "FX monthly coverage",
+    "53 unique mapped tables",
+    "308 mapped foreign keys",
+    "53 unique volume targets",
+    "development configuration coverage and volume agreement",
+    "development period, seed and currencies",
+    "learning configuration coverage and volume agreement",
+    "learning period, seed and currencies",
+    "advanced configuration coverage and volume agreement",
+    "advanced period, seed and currencies",
+    "Generation rules and dependencies present",
+    "At least 31 SQL files present"
+  ],
+  "passed_count": 20
+}

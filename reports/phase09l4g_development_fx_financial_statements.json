@@ -1,0 +1,39 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "plan_path": "data\\calibration\\development\\fx_financial_workspace_ne17o49j",
+  "reconciliation_workspace": "data\\calibration\\development\\fx_reconciliation_workspace_9v6uld2z",
+  "financial_statements_gbp": {
+    "net_revenue": "156839.31",
+    "gross_profit": "66977.41",
+    "ebitda": "19925.45",
+    "ebit": "7665.32",
+    "net_fx_gain": "-12.82",
+    "profit_before_tax": "6780.01",
+    "assets": "129360.25",
+    "liabilities": "57052.68",
+    "equity": "72307.57",
+    "balance_sheet_difference": "0.00",
+    "opening_cash": "60200",
+    "closing_cash": "72223.26",
+    "terminal_bank_valuation": "-97.39",
+    "cash_bridge_difference": "0.00",
+    "trial_balance_difference": "0.00"
+  },
+  "carrying_cash_movements_by_category_gbp": {
+    "OPERATING": "27137.24",
+    "INTERNAL_TRANSFER": "0.00",
+    "INVESTING": "-23533",
+    "FINANCING": "8516.41"
+  },
+  "sha256": {
+    "financial_statements.csv": "ff97f73d95b6b0b8e8862b60300595f5b17f965702d673be658273347a0ade0d"
+  },
+  "baseline_unchanged": true,
+  "database_loaded": false,
+  "load_ready": false,
+  "fx_integration_complete": false,
+  "scope": "Draft GL statement arithmetic and carrying-value cash bridge; not IAS 7 spot cash flow statement, independent full subledger reconciliation or database semantic certification."
+}

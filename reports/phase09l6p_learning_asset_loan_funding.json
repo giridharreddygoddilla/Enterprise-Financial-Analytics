@@ -1,0 +1,91 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\capital_probe_learning_duwrc0nk",
+  "capital_probe_sha256": "b2fb6d0a2392087f483eb7f5f2143d3a770d9ee63c05605f5ac7c57d7daab9b4",
+  "proposed_targets": {
+    "fixed_assets": 60,
+    "fixed_asset_categories": 5,
+    "loans": 4
+  },
+  "projected_rows": {
+    "fixed_asset_categories": 5,
+    "fixed_assets": 60,
+    "fixed_asset_transactions": 1729,
+    "loans": 4,
+    "loan_repayment_schedules": 180,
+    "loan_transactions": 385
+  },
+  "asset_reconciliation": {
+    "capex_gbp": "77074",
+    "depreciation_gbp": "37507.24",
+    "closing_net_book_value_gbp": "39566.76",
+    "cash_outflow_gbp": "77074",
+    "cash_outflow_by_bank_gbp": {
+      "5": "11067",
+      "6": "11208",
+      "12": "1850",
+      "1": "8373",
+      "2": "7144",
+      "10": "10899",
+      "7": "5730",
+      "3": "6324",
+      "4": "1797",
+      "9": "7633",
+      "8": "1871",
+      "11": "3178"
+    },
+    "difference_gbp": "0.00"
+  },
+  "loan_reconciliation": {
+    "drawdown_gbp": "57000",
+    "principal_repaid_gbp": "39211.10",
+    "outstanding_principal_gbp": "17788.90",
+    "interest_expense_gbp": "5341.49",
+    "interest_paid_gbp": "5341.49",
+    "interest_payable_gbp": "0.00",
+    "future_scheduled_interest_gbp": "723.50",
+    "net_cash_gbp": "12447.41",
+    "net_cash_by_bank_gbp": {
+      "2": "9009.74",
+      "8": "-493.33",
+      "3": "5346.00",
+      "5": "-1415.00"
+    },
+    "difference_gbp": "0.00"
+  },
+  "proposed_opening_cash_by_bank_gbp": {
+    "1": "5200",
+    "2": "5200",
+    "3": "5000",
+    "4": "5200",
+    "5": "13600",
+    "6": "15600",
+    "7": "9900",
+    "8": "5200",
+    "9": "9700",
+    "10": "14900",
+    "11": "9600",
+    "12": "7000"
+  },
+  "proposed_opening_cash_gbp": "106100",
+  "projected_closing_cash_gbp": "150424.25",
+  "conservative_minimum_by_bank_gbp": {
+    "1": "5078.09",
+    "2": "5038.87",
+    "3": "5000",
+    "4": "5005.81",
+    "5": "5061.68",
+    "6": "5032.37",
+    "7": "5006.40",
+    "8": "5067.66",
+    "9": "5060.20",
+    "10": "5012.66",
+    "11": "5067.79",
+    "12": "5072.20"
+  },
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "In-memory original asset and loan builders; conservative daily outflows before inflows, GBP5000 reserve rounded up to GBP100. Excludes internal transfers and FX; no CSV generation or opening rebase. Commercial payment realism remains unresolved."
+}

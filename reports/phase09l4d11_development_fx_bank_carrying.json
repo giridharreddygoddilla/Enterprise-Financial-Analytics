@@ -1,0 +1,40 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "bank_workspace": "data\\calibration\\development\\fx_bank_workspace_zzhy0wq4",
+  "revaluation_bridge": "data\\calibration\\development\\fx_revaluation_bridge_1hfkuq0m",
+  "plan_path": "data\\calibration\\development\\fx_bank_carrying_bridge_0y65rz4w",
+  "event_count": 1562,
+  "bank_accounts": {
+    "5": {
+      "currency": "EUR",
+      "closing_foreign": "5863.08",
+      "carrying_gbp": "5019.70",
+      "closing_gbp": "5116.12",
+      "realised_gain_gbp": "-10.75",
+      "unrealised_gain_gbp": "96.42",
+      "combined_gain_gbp": "85.67"
+    },
+    "6": {
+      "currency": "USD",
+      "closing_foreign": "5995.41",
+      "carrying_gbp": "4646.23",
+      "closing_gbp": "4452.42",
+      "realised_gain_gbp": "73.81",
+      "unrealised_gain_gbp": "-193.81",
+      "combined_gain_gbp": "-120.00"
+    }
+  },
+  "net_realised_bank_gain_gbp": "63.06",
+  "net_unrealised_bank_gain_gbp": "-97.39",
+  "sha256": {
+    "bank_fx_carrying_events.csv": "66f3c425893fc24376740d037a2a26efdd65b9e647f3387696608ede04a6bc8d"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Historical weighted average foreign cash carrying value; terminal revaluation only, no interim valuation or posting. Do not load."
+}

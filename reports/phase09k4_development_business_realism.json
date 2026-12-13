@@ -1,0 +1,230 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "table_count": 53,
+  "total_rows": 63031,
+  "period_days": 1826,
+  "financial_statements_gbp": {
+    "net_revenue": "29703.86",
+    "gross_profit": "12438.11",
+    "ebitda": "3526.95",
+    "ebit": "-8733.18",
+    "profit_before_tax": "-9605.67",
+    "assets": "552283.13",
+    "liabilities": "34196.44",
+    "equity": "518086.69",
+    "balance_sheet_difference": "0.00",
+    "opening_cash": "500000",
+    "operating_cash_flow": "-75484.85",
+    "investing_cash_flow": "-23533",
+    "financing_cash_flow": "8516.41",
+    "closing_cash": "409498.56",
+    "cash_flow_difference": "0.00",
+    "closing_trial_balance_debit": "604359.37",
+    "closing_trial_balance_credit": "604359.37"
+  },
+  "sales": {
+    "order_count": 1000,
+    "status_counts": {
+      "PARTIALLY_FULFILLED": 224,
+      "FULFILLED": 723,
+      "CANCELLED": 52,
+      "CONFIRMED": 1
+    },
+    "channel_counts": {
+      "IN_STORE": 416,
+      "ONLINE": 389,
+      "SALES_REP": 75,
+      "EMAIL": 60,
+      "PHONE": 60
+    },
+    "ordered_units": "13315",
+    "fulfilled_units": "11560",
+    "fulfilment_pct": "86.82",
+    "cancelled_units": "617",
+    "invoice_net_revenue_before_credits_gbp": "29807.89",
+    "average_invoice_net_gbp": "31.48",
+    "annual_invoice_net_gbp": {
+      "2021": "4884.29",
+      "2022": "4215.22",
+      "2023": "6085.18",
+      "2024": "8111.90",
+      "2025": "6511.30"
+    },
+    "monthly_invoice_net_gbp": {
+      "2021-01": "114.54",
+      "2021-02": "206.58",
+      "2021-03": "258.36",
+      "2021-04": "318.28",
+      "2021-05": "355.63",
+      "2021-06": "779.63",
+      "2021-07": "486.39",
+      "2021-08": "303.86",
+      "2021-09": "268.20",
+      "2021-10": "498.01",
+      "2021-11": "181.06",
+      "2021-12": "1113.75",
+      "2022-01": "268.26",
+      "2022-02": "271.42",
+      "2022-03": "184.66",
+      "2022-04": "230.66",
+      "2022-05": "281.18",
+      "2022-06": "306.71",
+      "2022-07": "792.57",
+      "2022-08": "216.31",
+      "2022-09": "258.98",
+      "2022-10": "315.50",
+      "2022-11": "463.84",
+      "2022-12": "625.13",
+      "2023-01": "215.83",
+      "2023-02": "578.24",
+      "2023-03": "423.16",
+      "2023-04": "493.92",
+      "2023-05": "494.01",
+      "2023-06": "514.38",
+      "2023-07": "322.74",
+      "2023-08": "740.95",
+      "2023-09": "273.70",
+      "2023-10": "694.91",
+      "2023-11": "660.84",
+      "2023-12": "672.50",
+      "2024-01": "435.92",
+      "2024-02": "392.90",
+      "2024-03": "242.40",
+      "2024-04": "672.95",
+      "2024-05": "739.69",
+      "2024-06": "664.57",
+      "2024-07": "1154.83",
+      "2024-08": "701.74",
+      "2024-09": "536.77",
+      "2024-10": "407.62",
+      "2024-11": "1182.10",
+      "2024-12": "980.41",
+      "2025-01": "274.71",
+      "2025-02": "189.34",
+      "2025-03": "1018.10",
+      "2025-04": "207.34",
+      "2025-05": "503.67",
+      "2025-06": "372.56",
+      "2025-07": "648.38",
+      "2025-08": "689.42",
+      "2025-09": "480.52",
+      "2025-10": "816.42",
+      "2025-11": "700.18",
+      "2025-12": "610.66"
+    },
+    "branch_invoice_net_gbp": {
+      "1": "14107.84",
+      "2": "15700.05"
+    }
+  },
+  "inventory": {
+    "opening_value_gbp": "27692.36",
+    "closing_value_gbp": "107337.21",
+    "received_units": "67855",
+    "sold_units": "11560",
+    "closing_units": "75594",
+    "receipt_to_sales_units": "5.87",
+    "inventory_growth_pct": "287.61",
+    "annualised_turnover_endpoint_average": "0.05",
+    "closing_stock_days_at_historical_cogs": "11093.19",
+    "unsold_stock_positions": 0,
+    "unsold_stock_value_gbp": "0"
+  },
+  "customers": {
+    "master_count": 200,
+    "invoiced_customers": 197,
+    "repeat_order_customers": 191,
+    "top_10_invoice_revenue_share_pct": "24.73"
+  },
+  "products": {
+    "master_count": 100,
+    "invoiced_products": 100,
+    "top_10_invoiced_unit_share_pct": "14.99"
+  },
+  "procurement": {
+    "order_count": 200,
+    "ordered_units": "78995",
+    "received_units": "67855",
+    "status_counts": {
+      "RECEIVED": 158,
+      "PARTIALLY_RECEIVED": 23,
+      "CANCELLED": 12,
+      "ORDERED": 7
+    }
+  },
+  "customer_credit": {
+    "invoice_count": 947,
+    "open_invoices": 73,
+    "overdue_invoices": 67,
+    "outstanding_gbp": "3831.94",
+    "ageing_gbp": {
+      "1_30": "285.11",
+      "61_90": "48.79",
+      "91_plus": "3014.04",
+      "not_due": "484.00"
+    },
+    "payment_count": 932
+  },
+  "supplier_credit": {
+    "invoice_count": 177,
+    "open_invoices": 25,
+    "overdue_invoices": 21,
+    "outstanding_gbp": "16881.76",
+    "ageing_gbp": {
+      "1_30": "460.19",
+      "61_90": "1440.58",
+      "91_plus": "12704.58",
+      "not_due": "2276.41"
+    },
+    "payment_count": 183
+  },
+  "currency_counts": {
+    "sales_orders": {
+      "GBP": 1000
+    },
+    "purchase_orders": {
+      "GBP": 200
+    },
+    "customer_invoices": {
+      "GBP": 947
+    },
+    "supplier_invoices": {
+      "GBP": 177
+    },
+    "customer_payments": {
+      "GBP": 932
+    },
+    "supplier_payments": {
+      "GBP": 183
+    },
+    "bank_transactions": {
+      "GBP": 1520
+    }
+  },
+  "profitability": {
+    "gross_margin_pct": "41.87",
+    "ebitda_margin_pct": "11.87",
+    "pretax_margin_pct": "-32.34",
+    "five_year_revenue_to_opening_cash_pct": "5.94"
+  },
+  "coverage": {
+    "expenses": 200,
+    "assets": 20,
+    "loans": 2,
+    "budget_versions": 15,
+    "budget_rows": 11160,
+    "bank_transactions": 1520
+  },
+  "warnings": [
+    "Receipts exceed twice sales units; calibrate procurement to demand.",
+    "Closing stock exceeds one year of historical COGS; investigate overstock.",
+    "Cumulative revenue below opening cash; review scale calibration.",
+    "No non-GBP operational transactions in inspected tables."
+  ],
+  "realism_certified": false,
+  "database_loaded": false,
+  "semantic_mapping_complete": false,
+  "scope": "Descriptive development diagnostics; GBP-only invoice and allocation calculations; draft snapshots; heuristic warnings not industry benchmarks; turnover uses opening/closing average; no budget accuracy or retention cohort validation."
+}

@@ -1,0 +1,150 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\commercial_learning_y9s7s5t2",
+  "parent_workspace": "data\\calibration\\learning\\operational_learning_4q0ztn_i",
+  "operational_realism_sha256": "3bd6d54b3ed78749d53351cceb7489c85d924f9fd3d44393af9eefae0adf8d2a",
+  "stages_passed": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "table_count": 39,
+  "total_rows": 648865,
+  "new_rows": {
+    "customer_invoices": 23762,
+    "customer_invoice_items": 69215,
+    "customer_payments": 23327,
+    "customer_payment_allocations": 23177,
+    "supplier_invoices": 44964,
+    "supplier_invoice_items": 44964,
+    "supplier_payments": 47019,
+    "supplier_payment_allocations": 45216,
+    "customer_credit_notes": 1157,
+    "customer_credit_note_items": 1157,
+    "customer_credit_note_allocations": 73,
+    "customer_refunds": 890,
+    "supplier_credit_notes": 2156,
+    "supplier_credit_note_items": 2156,
+    "supplier_credit_note_allocations": 333,
+    "supplier_refunds": 3042
+  },
+  "new_total_rows": 332608,
+  "manifest_sha256": {
+    "reference": "5f5710fb0110bb9669ed480bff3d2dfd4f371dc39de2fc1b8099de0c6e91934f",
+    "organisation": "c96f295579c512e87b6a650082a78c048c449630154b19a4f60b5f5998fe7647",
+    "commercial": "991aeb2dfc568fd7b44922285313f4c6b665887a1b08a4bcf974d828107d0846",
+    "accounting_foundation": "89a6b73d2711669ccf376c38e3abe465c17496f8acb0dbda92b4fc6609754769",
+    "opening_balances": "3cae4307946b58db6e5bbffae558111c3581a4b2612d3bd8554e5210a9c01e17",
+    "procurement": "be4a9edc005eaff0bbdd151286d40f35c1b1b53ca8843e52e91a9231038ba0a1",
+    "sales": "d4721c8423382b1ffaa05d6ac8055c80cf190301879ae733107f6a90f53ce86f",
+    "inventory": "f6dfc5f1da8e061b81065df89bd770527789c7b7185c8b3a6810754783e9e359",
+    "customer_invoices": "10056d645350967d6e605dcbbfd1a6093a130d8a536f11b1aecbdcd732257888",
+    "customer_payments": "6563c03dd4896fdbda7a8ca28f94d1918b73d4e6e6737fbc79130946f64da249",
+    "supplier_invoices": "5513e3373923985a11a8076d09da260226d116c1c4716b4517dfc1b09c33cf1d",
+    "supplier_payments": "a642df99b1433fef64133beb2f7e2b9d1e35f8faaa410d2958234e46009adfd2",
+    "credit_notes_refunds": "f88cb2ad48222b0af55c35a3528bcfdf908ca2e9d9d06f48b8e819eb8f02ad0b"
+  },
+  "invoice_reconciliation": {
+    "customer": {
+      "gross_gbp": "753585.85",
+      "discount_gbp": "22371.79",
+      "revenue_gbp": "731214.06",
+      "vat_gbp": "146229.62",
+      "receivable_gbp": "877443.68",
+      "cogs_gbp": "436463.95",
+      "gross_profit_gbp": "294750.11",
+      "invoiced_units": "290579",
+      "difference_gbp": "0.00"
+    },
+    "supplier": {
+      "receipts_gbp": "430814.35",
+      "matched_grni_gbp": "425735.64",
+      "closing_grni_gbp": "5078.71",
+      "recoverable_vat_gbp": "85155.51",
+      "payable_gbp": "510891.15",
+      "received_units": "286822",
+      "invoiced_units": "283337",
+      "uninvoiced_units": "3485",
+      "eligible_orders": 45491,
+      "uninvoiced_orders": 527,
+      "difference_gbp": "0.00"
+    }
+  },
+  "payment_reconciliation": {
+    "customer": {
+      "invoiced_gbp": "877443.68",
+      "received_gbp": "793184.48",
+      "allocated_gbp": "791684.48",
+      "unallocated_gbp": "1500.00",
+      "outstanding_gbp": "85759.20",
+      "difference_gbp": "0.00",
+      "invoice_status_counts": {
+        "PAID": 22285,
+        "UNPAID": 1031,
+        "PARTIAL": 446
+      },
+      "ageing_gbp": {
+        "181+": "60610.63",
+        "91-180": "2896.62",
+        "61-90": "941.12",
+        "31-60": "2548.50",
+        "1-30": "3718.06",
+        "CURRENT": "15044.27"
+      }
+    },
+    "supplier": {
+      "invoiced_gbp": "510891.15",
+      "paid_gbp": "534772.86",
+      "allocated_gbp": "444622.86",
+      "unallocated_gbp": "90150.00",
+      "outstanding_gbp": "66268.29",
+      "difference_gbp": "0.00",
+      "invoice_status_counts": {
+        "PARTIAL": 3479,
+        "PAID": 37521,
+        "UNPAID": 3964
+      },
+      "ageing_gbp": {
+        "181+": "40375.44",
+        "91-180": "2162.99",
+        "61-90": "1342.55",
+        "31-60": "1646.08",
+        "1-30": "2871.73",
+        "CURRENT": "17869.50"
+      }
+    }
+  },
+  "adjustment_reconciliation": {
+    "customer": {
+      "opening_outstanding_gbp": "85759.20",
+      "credit_net_gbp": "2216.65",
+      "credit_vat_gbp": "444.09",
+      "credit_allocated_gbp": "346.61",
+      "credit_refunds_gbp": "1528.57",
+      "payment_refunds_gbp": "1490.00",
+      "closing_outstanding_gbp": "85412.59",
+      "closing_advance_control_gbp": "795.56",
+      "difference_gbp": "0.00"
+    },
+    "supplier": {
+      "opening_outstanding_gbp": "66268.29",
+      "credit_net_gbp": "2037.55",
+      "credit_vat_gbp": "407.48",
+      "credit_allocated_gbp": "402.95",
+      "credit_refunds_gbp": "1346.67",
+      "payment_refunds_gbp": "89850.00",
+      "closing_outstanding_gbp": "65865.34",
+      "closing_advance_control_gbp": "995.41",
+      "difference_gbp": "0.00"
+    }
+  },
+  "commercial_generation_complete": true,
+  "independent_subledger_replay_complete": false,
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Unmodified generators 16\u201320; isolated GBP draft commercial generation and manifest verification. Independent allocation replay, funding and FX calibration pending; no SQL."
+}

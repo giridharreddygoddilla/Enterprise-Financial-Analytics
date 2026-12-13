@@ -1,0 +1,44 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "customer": {
+    "invoices": 947,
+    "credit_notes": 46,
+    "items_checked": 2636,
+    "outstanding_gbp": "3831.94",
+    "advance_gbp": "10.04"
+  },
+  "supplier": {
+    "invoices": 177,
+    "credit_notes": 10,
+    "items_checked": 541,
+    "outstanding_gbp": "16881.76",
+    "advance_gbp": "82.18"
+  },
+  "banking": {
+    "transactions": 1520,
+    "matched_items": 1520,
+    "statements": 240,
+    "closing_gbp": "409498.56"
+  },
+  "fixed_assets": {
+    "assets": 20,
+    "transactions": 638,
+    "capex_gbp": "23533",
+    "depreciation_gbp": "12260.13",
+    "net_book_value_gbp": "11272.87"
+  },
+  "loans": {
+    "loans": 2,
+    "schedules": 72,
+    "transactions": 140,
+    "drawdown_gbp": "21000",
+    "principal_repaid_gbp": "11611.10",
+    "outstanding_gbp": "9388.90",
+    "interest_gbp": "872.49"
+  },
+  "database_loaded": false,
+  "semantic_mapping_complete": false,
+  "scope": "GBP document arithmetic and final residuals, bank running balances and match amounts, independent straight-line asset and equal-principal loan replay; not full source-to-event reconstruction or database posting"
+}

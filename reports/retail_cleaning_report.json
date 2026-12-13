@@ -1,0 +1,35 @@
+{
+  "source_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "total_rows": 1067371,
+  "row_conservation_pass": true,
+  "classification_counts": {
+    "IDENTIFIED_SALE_PATTERN": 776579,
+    "NON_PRODUCT_REVIEW": 5830,
+    "RETURN_OR_ADJUSTMENT_REVIEW": 21743,
+    "DUPLICATE_REVIEW": 33664,
+    "ANONYMOUS_SALE_PATTERN": 226838,
+    "NONPOSITIVE_VALUE_REVIEW": 2717
+  },
+  "quality_flag_counts": {
+    "NONPOSITIVE_OR_INVALID_QUANTITY": 22950,
+    "CANCELLATION": 19494,
+    "MISSING_CUSTOMER": 243007,
+    "NONPOSITIVE_OR_INVALID_PRICE": 6207,
+    "EXACT_REPEAT_CANDIDATE": 34335,
+    "MISSING_DESCRIPTION": 4382,
+    "DESCRIPTION_RECOVERED": 3671,
+    "CROSS_SHEET_CANDIDATE": 22523
+  },
+  "sheet_counts": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "global_distinct_nonblank_raw_identifiers": {
+    "customer": 5942,
+    "invoice": 53628,
+    "product": 5131
+  },
+  "unambiguous_description_codes": 4131,
+  "output": "data\\processed\\retail_classified.csv",
+  "policy": "All rows retained; exact repeats and non-product codes are review candidates, not confirmed errors. Only later approved patterns will feed generation."
+}

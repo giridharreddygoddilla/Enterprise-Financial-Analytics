@@ -1,0 +1,44 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "rows": {
+    "budget_versions": 15,
+    "budgets": 11160
+  },
+  "total_rows": 11175,
+  "sha256": {
+    "budget_versions": "03e05a63b8254d264abecfcbb4536293cda0059d0bd54af47fd232f622413ced",
+    "budgets": "c53c7d0475e8f225a045baaeeefbc4adbff24834ec250769ce0c406e3790b1cf"
+  },
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d",
+    "accounting_foundation": "e1443257eb94e2a729c8fac8cb81921e9a375e23616ced929edffad0c3bbfdac",
+    "opening_balances": "63d9988a29260025f50d61259e355904ad30cb4ed23fbce69dfd18f1324c550b",
+    "procurement": "57df6d27bceba8948b8fb05784983714a43d9d294d0416616d171c610b94ddd3",
+    "sales": "0c70701252323ab9cf3f766d8ab4fe4d598d446bc01137c68ff0eb461c392084",
+    "inventory": "38be96f6d4ba3ba91f6c850de457df717ae9ffa20668e8d3828b5c162226ab30",
+    "customer_invoices": "5c9b60943c2d2478f7616e8d19006e606f7f67aba8b30b7a792f1940c2976cc2",
+    "customer_payments": "0c054f9523d258156c86acc74d58acc29ee287585e63970f730bd31f0bd36b95",
+    "supplier_invoices": "1c4027ee7c120c8ae54bc468318c70cf4852cbbdefc8317f2bbcf20cab8c1b82",
+    "supplier_payments": "e6d56df6da5ac738aba310caf4e2434d59b1abc2b1b86f757b9089c1edcf2190",
+    "credit_notes_refunds": "1437e2dae68e1457dcc685cb36ddc0545ba97b27cf114f196d356828a0cd7d18",
+    "expenses": "49e4f05af9c70c3ec23624bd51ddd0f13610c2e85d7c3fb821643e9aa49619e1",
+    "bank_transactions": "1e63815c3fd1238009e4b961b412384deaad61dfdc0f46457df1e17964a9c277",
+    "bank_transfers": "0ee912bd8b8ca8d14858e2f6babe84fc6e89619434ccab70b3366147cae69867",
+    "bank_reconciliations": "2e2c9197ab0835e6b6540a29b3476b502b23f47910b8303548a18896263c6c35",
+    "fixed_assets": "3a591571b609bc576fdaf1ac702426d00bdcc5ace7ccdc1f0c7583562b31c884",
+    "loans": "15ec7a95894ac067fbbe051ef25df4ac17b6a4e1882f12beb647e973d51845d3",
+    "general_ledger": "4715b6f868bb3f576ff141e854ce6e15cdb5ba6ceda2c0c1ede491552015f4f3"
+  },
+  "configured_targets": {
+    "budget_versions": 5,
+    "budgets": 300
+  },
+  "budget_status": "DRAFT",
+  "actual_source": "DRAFT_GL",
+  "budget_sign": "positive revenue, costs, returns and favourable purchase variance; negative values allowed",
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

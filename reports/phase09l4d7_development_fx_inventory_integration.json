@@ -1,0 +1,36 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "commercial_workspace": "data\\calibration\\development\\fx_commercial_workspace_atyuwp_p",
+  "bank_workspace": "data\\calibration\\development\\fx_bank_workspace_zzhy0wq4",
+  "plan_path": "data\\calibration\\development\\fx_inventory_workspace_j9cgcuqs",
+  "movement_count": 22208,
+  "balance_count": 200,
+  "receipt_count": 8135,
+  "inventory_reconciliation": {
+    "opening_gbp": "5327.56",
+    "receipts_gbp": "89350.34",
+    "cogs_gbp": "90280.51",
+    "closing_gbp": "4397.39",
+    "opening_units": "3558",
+    "received_units": "59586",
+    "issued_units": "60283",
+    "closing_units": "2861",
+    "value_difference_gbp": "0.00",
+    "quantity_difference": "0",
+    "changed_movements": 0
+  },
+  "sha256": {
+    "inventory_movements.csv": "e96255882c9fc08f85468b9a6869e176042a2a26c90dad59d57632ce0ca329aa",
+    "inventory_balances.csv": "fd94333461073dd3fe751e8cc340a113384e00d90f2d08a9bc71bdc0a00e38ec",
+    "receipt_events.csv": "125e1d116bd065e1eee2ce4486ced4d87da61abeb58f919df517261fc93f483f"
+  },
+  "baseline_unchanged": true,
+  "inventory_csv_integration_complete": true,
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Order-date GBP receipt valuation and WAC replay only; GRNI, purchase variance, inventory accounting events and GL regeneration pending. Do not load."
+}

@@ -1,0 +1,39 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "invoice_plan_path": "data\\calibration\\development\\fx_invoice_line_plan_03laiek5",
+  "plan_path": "data\\calibration\\development\\fx_subledger_plan_tkh1rqxy",
+  "results": {
+    "customer": {
+      "customer_payment": 570,
+      "customer_credit_note": 27,
+      "customer_credit_note_allocation": 1,
+      "customer_payment_allocation": 570,
+      "customer_refund": 15,
+      "customer_invoice_outstanding": 575,
+      "customer_payment_unused": 570,
+      "customer_credit_note_unused": 27
+    },
+    "supplier": {
+      "supplier_payment": 956,
+      "supplier_credit_note": 45,
+      "supplier_payment_allocation": 956,
+      "supplier_credit_note_allocation": 9,
+      "supplier_refund": 21,
+      "supplier_invoice_outstanding": 964,
+      "supplier_payment_unused": 956,
+      "supplier_credit_note_unused": 45
+    }
+  },
+  "sha256": {
+    "customer_subledger_plan.csv": "d9b1706bf59e4943b7f986176da3540b6d17b144a2158ab554cb2997d356bb91",
+    "supplier_subledger_plan.csv": "27076c64eea2aa4ffd6bc5e1e19df450eabc3c873a700ffa310b8a8dffba5c4f"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "bank_funding_final": false,
+  "database_loaded": false,
+  "scope": "Candidate proportional foreign subledger amounts; no credit line tax split, historical settlement valuation, posting or final funding"
+}

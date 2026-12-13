@@ -1,0 +1,55 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "commercial_workspace": "data\\calibration\\development\\fx_commercial_workspace_atyuwp_p",
+  "plan_path": "data\\calibration\\development\\fx_subledger_workspace_nksjjado",
+  "results": {
+    "customer": {
+      "payment": 4742,
+      "credit_note": 241,
+      "credit_note_item": 241,
+      "payment_allocation": 4686,
+      "credit_note_allocation": 12,
+      "refund": 223
+    },
+    "supplier": {
+      "payment": 8400,
+      "credit_note": 393,
+      "credit_note_item": 393,
+      "payment_allocation": 8069,
+      "credit_note_allocation": 58,
+      "refund": 576
+    }
+  },
+  "foreign_bank_ids": {
+    "EUR": "5",
+    "USD": "6"
+  },
+  "credit_rounding_adjustments": 18,
+  "zero_records_removed": 0,
+  "sha256": {
+    "accounts.csv": "55e53387711174a185ced9d0b42c28b492594a3b6ead22322ea221e31d5a4c4b",
+    "bank_accounts.csv": "04520bb88df73a0297926b1f701b57eb96005b9de49541509760ae513852033d",
+    "customer_payments.csv": "4a3d8fefb580ef3ec9d24ccafecd0bf180f2c9ded051e324282b2e7510ad73a4",
+    "customer_credit_notes.csv": "976a9f5c0d2103531babf0057a12289bdbb3c9c563c665c339feb4f9a7e00b2a",
+    "customer_credit_note_items.csv": "38e5c36582b9e22312d998965d76a73c64761d16c0bb9e3b1a8195ce195399a4",
+    "customer_payment_allocations.csv": "ffde8558ee4f2b212aa5326998ffbba7d3f4d078b22fccef3d6e91add1991162",
+    "customer_credit_note_allocations.csv": "946a5cd4c3d29619f546c65015f958021449924dcc215ad51691d73af8d40d6f",
+    "customer_refunds.csv": "f2670744d5ddf7351381108a56ad24a16888f26cc42f29c7716f63710a69991a",
+    "supplier_payments.csv": "8b5b6fa3ab629ce356347b9772761c4b7b06580eda7d216236839ba7f5d5aadb",
+    "supplier_credit_notes.csv": "b838ba3b576f9fd39139508dc3e295e39a00b256e6eb38fac59e93a64be99fb0",
+    "supplier_credit_note_items.csv": "e855ac17164058d982252c06521e17b1daa1b04f49db25581a8f00d7ddc4d74a",
+    "supplier_payment_allocations.csv": "b10943cc5f69dfa93fd9f6af9248273f0b99f1a506d1f8d3cbb2bdcbc8b68081",
+    "supplier_credit_note_allocations.csv": "0de60f50ac0dbd250c7166865dc9f58e941c755d4f3d2361b2d2e0ee451b905c",
+    "supplier_refunds.csv": "1ef2ea709162ade0d8ffb982926ccba324d7243aa36dc479a4674ef01ad73171"
+  },
+  "baseline_unchanged": true,
+  "subledger_csv_integration_complete": true,
+  "bank_funding_final": false,
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Isolated subledger and bank master CSVs; cash replay, opening journals, credit line caps, database constraints and GL reconciliation still required. Do not load."
+}

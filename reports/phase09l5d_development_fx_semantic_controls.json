@@ -1,0 +1,13 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "canonical_manifest_sha256": "25e6d7e5eb7ef488f0a9b6ebcb9dc2f3439b25385f6321de3b76a98f13c783cf",
+  "table_count": 53,
+  "total_rows": 379015,
+  "check_constraints_tested": 447,
+  "violations": {},
+  "violating_constraint_count": 0,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Native PostgreSQL row CHECK evaluation on temporary typed copies using schema contract expressions; no core writes. Exclusion, unique expression indexes, cross-table triggers, posting and live schema drift remain pending."
+}

@@ -1,0 +1,20 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "orders": 1000,
+  "demand_lines": 3000,
+  "ordered_units": 13092,
+  "cancelled_units": 411,
+  "forecast_units": 12681,
+  "inventory_positions": 200,
+  "planned_opening_units": 345,
+  "sha256": {
+    "demand_lines.csv": "6bfac65e6d35afdb5256f6fa834056d3cd8ecab226b39b2be842210bea6826f8",
+    "inventory_policy.csv": "4b83daf96690246a75680c2f9ab3931338918d575461811bdd75dc717987860a"
+  },
+  "active_inputs_unchanged": true,
+  "calibration_applied": false,
+  "database_loaded": false,
+  "scope": "Forecast prototype; no purchase receipts, stock simulation or financial regeneration"
+}

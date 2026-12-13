@@ -1,0 +1,69 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "plan_path": "data\\calibration\\development\\fx_commercial_workspace_atyuwp_p",
+  "results": {
+    "sales_order": {
+      "headers": 5000,
+      "items": 15000,
+      "foreign_headers": 600,
+      "foreign_items": 1800,
+      "currency_counts": {
+        "GBP": 4400,
+        "EUR": 300,
+        "USD": 300
+      }
+    },
+    "customer_invoice": {
+      "headers": 4763,
+      "items": 13873,
+      "foreign_headers": 575,
+      "foreign_items": 1669,
+      "currency_counts": {
+        "GBP": 4188,
+        "EUR": 286,
+        "USD": 289
+      }
+    },
+    "purchase_order": {
+      "headers": 8135,
+      "items": 8135,
+      "foreign_headers": 976,
+      "foreign_items": 976,
+      "currency_counts": {
+        "GBP": 7159,
+        "USD": 488,
+        "EUR": 488
+      }
+    },
+    "supplier_invoice": {
+      "headers": 8049,
+      "items": 8049,
+      "foreign_headers": 964,
+      "foreign_items": 964,
+      "currency_counts": {
+        "GBP": 7085,
+        "USD": 481,
+        "EUR": 483
+      }
+    }
+  },
+  "sha256": {
+    "sales_orders.csv": "fc03c42631246bcd2073f80cf4494c8ddca938357014474c76c6b0f2bcffe2ef",
+    "sales_order_items.csv": "9611c56dfe51305977b96195aef0558292653df5706819e4e2bb90a13b5d9029",
+    "customer_invoices.csv": "9c07bccf76830ca1c29d2a2505b72ec57a56490b96ff01d12c2cd82b893d975a",
+    "customer_invoice_items.csv": "3d3f960de454bdf68f39aa7be88e09b2a55ea39d9d23b08ebd6965a435758279",
+    "purchase_orders.csv": "36e0112b7153e5c6a8b2facabe7ccece1f7d5b694b13ff47195c559492b7d5ea",
+    "purchase_order_items.csv": "af3ef6296f4c90f05c35ac46a79363d51c9fbc7b116665e4c0b4a47bfeaac6af",
+    "supplier_invoices.csv": "b9d53f3208779222451b8b18838b897e9e04c68cac38aafcd32b727b5a95d6bb",
+    "supplier_invoice_items.csv": "5a7dd0c8185b5230ac53cf31b893fb7cf275e53d340dc0f2fd5c4b8e28777c49"
+  },
+  "baseline_unchanged": true,
+  "commercial_csv_integration_complete": true,
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Eight physically repriced order and invoice CSVs only; inventory, subledgers, journals and canonical manifest not integrated. Do not load."
+}

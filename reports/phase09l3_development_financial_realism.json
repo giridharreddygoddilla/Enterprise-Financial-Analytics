@@ -1,0 +1,82 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\financial_workspace_20261213T144407452813Z",
+  "manifest_sha256": "b2c797226919a6b5430799e40721f2c5658aaa4206b5da5df9e9552b54908822",
+  "metrics": {
+    "gross_margin_pct": "42.70",
+    "ebitda_margin_pct": "12.70",
+    "annualised_value_turnover": "4.03",
+    "closing_inventory_days": "88.94",
+    "fulfilment_excluding_cancelled_pct": "91.93",
+    "five_year_revenue_to_opening_cash_pct": "31.37"
+  },
+  "target_checks": {
+    "gross_margin_pct": true,
+    "ebitda_margin_pct": true,
+    "annualised_value_turnover": true,
+    "closing_inventory_days": true,
+    "fulfilment_excluding_cancelled_pct": true
+  },
+  "annual_invoice_net_before_credits_gbp": {
+    "2021": "27061.14",
+    "2022": "29489.02",
+    "2023": "32922.76",
+    "2024": "33600.93",
+    "2025": "34245.59"
+  },
+  "annual_invoice_growth_pct": {
+    "2022": "8.97",
+    "2023": "11.64",
+    "2024": "2.06",
+    "2025": "1.92"
+  },
+  "currency_counts": {
+    "sales_orders": {
+      "GBP": 5000
+    },
+    "purchase_orders": {
+      "GBP": 8135
+    },
+    "customer_invoices": {
+      "GBP": 4763
+    },
+    "supplier_invoices": {
+      "GBP": 8049
+    },
+    "customer_payments": {
+      "GBP": 4742
+    },
+    "supplier_payments": {
+      "GBP": 8400
+    }
+  },
+  "opening_inventory_gbp": "5327.56",
+  "closing_inventory_gbp": "4397.39",
+  "average_daily_inventory_gbp": "4480.78",
+  "inventory_issue_cost_gbp": "90280.51",
+  "financial_statements_gbp": {
+    "net_revenue": "156839.87",
+    "gross_profit": "66967.58",
+    "ebitda": "19915.62",
+    "ebit": "7655.49",
+    "profit_before_tax": "6783.00",
+    "assets": "569193.20",
+    "liabilities": "57082.64",
+    "equity": "512110.56",
+    "balance_sheet_difference": "0.00",
+    "opening_cash": "500000",
+    "operating_cash_flow": "27059.07",
+    "investing_cash_flow": "-23533",
+    "financing_cash_flow": "8516.41",
+    "closing_cash": "512042.48",
+    "cash_flow_difference": "0.00",
+    "closing_trial_balance_debit": "732397.99",
+    "closing_trial_balance_credit": "732397.99"
+  },
+  "capital_review_required": true,
+  "calibration_applied": false,
+  "database_loaded": false,
+  "realism_certified": false,
+  "scope": "Read-only GBP diagnostics; daily closing inventory valuation; annual invoice revenue before credits; rounded KPI gates; no capital or FX changes."
+}

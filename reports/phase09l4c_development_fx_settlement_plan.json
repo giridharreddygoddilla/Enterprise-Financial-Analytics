@@ -1,0 +1,42 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "pricing_plan_path": "data\\calibration\\development\\fx_pricing_plan_v20tj14p",
+  "plan_path": "data\\calibration\\development\\fx_settlement_plan_m3lab0ny",
+  "results": {
+    "customer": {
+      "invoices": 575,
+      "allocations": 570,
+      "indicative_fx_gain_gbp": "32.14"
+    },
+    "supplier": {
+      "invoices": 964,
+      "allocations": 956,
+      "indicative_fx_gain_gbp": "-24.94"
+    }
+  },
+  "funding": {
+    "EUR": {
+      "minimum_opening_foreign_allocated_only": "0",
+      "net_cash_foreign": "5878.01"
+    },
+    "USD": {
+      "minimum_opening_foreign_allocated_only": "0",
+      "net_cash_foreign": "6000.37"
+    }
+  },
+  "sha256": {
+    "customer_invoice_projection.csv": "4845b85ed8ac071ca46d399fa998ed2862c7e7f482224138de17df545f460c32",
+    "customer_allocation_projection.csv": "227ad3cf8e09fc1182f91b063cac6afe4d3be021d0d98eb698cde16468ff0861",
+    "supplier_invoice_projection.csv": "80bb569c045adf354788c7eb7c0f2e57d9620686eff82bf67742a6f1b95c97a4",
+    "supplier_allocation_projection.csv": "2100a930b6270efb3f0dc3b4faae57ad7d92557c47286cdf9f5f2d27034a4d99"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "bank_funding_final": false,
+  "database_loaded": false,
+  "calibration_applied": false,
+  "scope": "Indicative header-level invoice conversion and allocated payments only; excludes unallocated advances, refunds, credit notes, line repricing and bank revaluation; not final funding or posting evidence"
+}

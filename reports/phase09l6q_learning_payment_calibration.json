@@ -1,0 +1,175 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\capital_probe_learning_duwrc0nk",
+  "asset_loan_report_sha256": "3d4adb6967915e1153e9e4a22ee2b97b793fe1929101efa3c25a3c73cea60194",
+  "results": {
+    "customer": {
+      "scenarios": [
+        {
+          "late_probability": 0.04,
+          "advance_probability": 0.002,
+          "paid_credit_invoices": 4142,
+          "late_credit_invoices": 599,
+          "late_invoice_pct": "14.46161274746499275712216321",
+          "unallocated_gbp": "70.00",
+          "payment_count": 23244,
+          "allocation_count": 23237,
+          "passes": true
+        },
+        {
+          "late_probability": 0.04,
+          "advance_probability": 0.005,
+          "paid_credit_invoices": 4142,
+          "late_credit_invoices": 599,
+          "late_invoice_pct": "14.46161274746499275712216321",
+          "unallocated_gbp": "210.00",
+          "payment_count": 23258,
+          "allocation_count": 23237,
+          "passes": true
+        },
+        {
+          "late_probability": 0.06,
+          "advance_probability": 0.002,
+          "paid_credit_invoices": 4123,
+          "late_credit_invoices": 658,
+          "late_invoice_pct": "15.95925297113752122241086587",
+          "unallocated_gbp": "40.00",
+          "payment_count": 23208,
+          "allocation_count": 23204,
+          "passes": true
+        },
+        {
+          "late_probability": 0.06,
+          "advance_probability": 0.005,
+          "paid_credit_invoices": 4123,
+          "late_credit_invoices": 658,
+          "late_invoice_pct": "15.95925297113752122241086587",
+          "unallocated_gbp": "120.00",
+          "payment_count": 23216,
+          "allocation_count": 23204,
+          "passes": true
+        },
+        {
+          "late_probability": 0.08,
+          "advance_probability": 0.002,
+          "paid_credit_invoices": 4103,
+          "late_credit_invoices": 724,
+          "late_invoice_pct": "17.64562515232756519619790397",
+          "unallocated_gbp": "50.00",
+          "payment_count": 23176,
+          "allocation_count": 23171,
+          "passes": true
+        },
+        {
+          "late_probability": 0.08,
+          "advance_probability": 0.005,
+          "paid_credit_invoices": 4103,
+          "late_credit_invoices": 724,
+          "late_invoice_pct": "17.64562515232756519619790397",
+          "unallocated_gbp": "160.00",
+          "payment_count": 23187,
+          "allocation_count": 23171,
+          "passes": true
+        }
+      ],
+      "selected": {
+        "late_probability": 0.04,
+        "advance_probability": 0.002,
+        "paid_credit_invoices": 4142,
+        "late_credit_invoices": 599,
+        "late_invoice_pct": "14.46161274746499275712216321",
+        "unallocated_gbp": "70.00",
+        "payment_count": 23244,
+        "allocation_count": 23237,
+        "passes": true
+      }
+    },
+    "supplier": {
+      "scenarios": [
+        {
+          "late_probability": 0.04,
+          "advance_probability": 0.002,
+          "paid_credit_invoices": 41174,
+          "late_credit_invoices": 5925,
+          "late_invoice_pct": "14.39014912323310827221061835",
+          "unallocated_gbp": "99.19",
+          "payment_count": 45514,
+          "allocation_count": 45413,
+          "passes": true
+        },
+        {
+          "late_probability": 0.04,
+          "advance_probability": 0.005,
+          "paid_credit_invoices": 41174,
+          "late_credit_invoices": 5925,
+          "late_invoice_pct": "14.39014912323310827221061835",
+          "unallocated_gbp": "285.06",
+          "payment_count": 45657,
+          "allocation_count": 45413,
+          "passes": true
+        },
+        {
+          "late_probability": 0.06,
+          "advance_probability": 0.002,
+          "paid_credit_invoices": 41152,
+          "late_credit_invoices": 6733,
+          "late_invoice_pct": "16.36129471228615863141524106",
+          "unallocated_gbp": "153.61",
+          "payment_count": 45477,
+          "allocation_count": 45376,
+          "passes": true
+        },
+        {
+          "late_probability": 0.06,
+          "advance_probability": 0.005,
+          "paid_credit_invoices": 41152,
+          "late_credit_invoices": 6733,
+          "late_invoice_pct": "16.36129471228615863141524106",
+          "unallocated_gbp": "299.35",
+          "payment_count": 45620,
+          "allocation_count": 45376,
+          "passes": true
+        },
+        {
+          "late_probability": 0.08,
+          "advance_probability": 0.002,
+          "paid_credit_invoices": 41114,
+          "late_credit_invoices": 7630,
+          "late_invoice_pct": "18.55815537286569051904460768",
+          "unallocated_gbp": "128.92",
+          "payment_count": 45444,
+          "allocation_count": 45343,
+          "passes": true
+        },
+        {
+          "late_probability": 0.08,
+          "advance_probability": 0.005,
+          "paid_credit_invoices": 41114,
+          "late_credit_invoices": 7630,
+          "late_invoice_pct": "18.55815537286569051904460768",
+          "unallocated_gbp": "331.82",
+          "payment_count": 45586,
+          "allocation_count": 45343,
+          "passes": true
+        }
+      ],
+      "selected": {
+        "late_probability": 0.04,
+        "advance_probability": 0.002,
+        "paid_credit_invoices": 41174,
+        "late_credit_invoices": 5925,
+        "late_invoice_pct": "14.39014912323310827221061835",
+        "unallocated_gbp": "99.19",
+        "payment_count": 45514,
+        "allocation_count": 45413,
+        "passes": true
+      }
+    }
+  },
+  "calibration_pass": true,
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "In-memory payment policy experiments; conditional lateness among credit invoices with observed allocations. Supplier advance capped at 10% of invoice and GBP50. No credit-note/refund regeneration or funding replay; no CSV or SQL writes."
+}

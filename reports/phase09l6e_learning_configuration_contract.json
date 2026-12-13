@@ -1,0 +1,1619 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "proposal_sha256": "c45282161139a6caa5867159c06bdfa60b3367a0aa2eff85aed0389063709851",
+  "portability_sha256": "e63fb01899fc4377b0e7883b6d2424cf2c8cc1e8a022eae161727a37d34c4a6f",
+  "learning_config_sha256": "3e8b2743b9b7ba5c606b6d97ea46ea8a287e99a822a09faadbb6629d30cab468",
+  "selected_sales_orders": 25000,
+  "table_count": 53,
+  "reference_targets": {
+    "currencies": 6,
+    "exchange_rates": 7010,
+    "fiscal_periods": 60,
+    "payment_methods": 4,
+    "tax_rates": 4
+  },
+  "proposed_driver_targets": {
+    "branches": 4,
+    "departments": 12,
+    "employees": 48,
+    "warehouses": 4,
+    "customers": 1000,
+    "suppliers": 30,
+    "products": 250,
+    "product_categories": 10,
+    "bank_accounts": 12,
+    "fixed_assets": 60,
+    "loans": 4,
+    "accounts": 67,
+    "expense_categories": 12,
+    "fixed_asset_categories": 5,
+    "sales_orders": 25000,
+    "budget_versions": 15
+  },
+  "derived_targets_pending": {
+    "bank_reconciliation_items": {
+      "original_planning_target": 75000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "bank_reconciliations": {
+      "original_planning_target": 960,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "bank_transactions": {
+      "original_planning_target": 75000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "bank_transfers": {
+      "original_planning_target": 500,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "budgets": {
+      "original_planning_target": 6000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "customer_credit_note_allocations": {
+      "original_planning_target": 2000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "customer_credit_note_items": {
+      "original_planning_target": 4500,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "customer_credit_notes": {
+      "original_planning_target": 2250,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "customer_invoice_items": {
+      "original_planning_target": 135000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "customer_invoices": {
+      "original_planning_target": 45000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "customer_payment_allocations": {
+      "original_planning_target": 45000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "customer_payments": {
+      "original_planning_target": 42000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "customer_refunds": {
+      "original_planning_target": 500,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "expenses": {
+      "original_planning_target": 10000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "fixed_asset_transactions": {
+      "original_planning_target": 2000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "inventory_balances": {
+      "original_planning_target": 10000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "inventory_movements": {
+      "original_planning_target": 200000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "journal_entries": {
+      "original_planning_target": 150000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "journal_entry_lines": {
+      "original_planning_target": 450000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "loan_repayment_schedules": {
+      "original_planning_target": 180,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "loan_transactions": {
+      "original_planning_target": 500,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "purchase_order_items": {
+      "original_planning_target": 30000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "purchase_orders": {
+      "original_planning_target": 10000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "sales_order_items": {
+      "original_planning_target": 150000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "supplier_credit_note_allocations": {
+      "original_planning_target": 400,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "supplier_credit_note_items": {
+      "original_planning_target": 950,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "supplier_credit_notes": {
+      "original_planning_target": 475,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "supplier_invoice_items": {
+      "original_planning_target": 28500,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "supplier_invoices": {
+      "original_planning_target": 9500,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "supplier_payment_allocations": {
+      "original_planning_target": 9500,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "supplier_payments": {
+      "original_planning_target": 9000,
+      "status": "DERIVE_FROM_EVENTS"
+    },
+    "supplier_refunds": {
+      "original_planning_target": 100,
+      "status": "DERIVE_FROM_EVENTS"
+    }
+  },
+  "business_assumptions": {
+    "annual_order_growth": 0.08,
+    "monthly_seasonality_weights": [
+      0.8,
+      0.8,
+      0.9,
+      0.9,
+      1,
+      1,
+      0.95,
+      0.95,
+      1,
+      1.1,
+      1.35,
+      1.25
+    ],
+    "wholesale_order_share": 0.2,
+    "return_order_probability": 0.05,
+    "late_credit_payment_probability": 0.15,
+    "foreign_currency_order_probability": 0.1,
+    "payment_terms_days": [
+      0,
+      30,
+      60
+    ],
+    "inventory_method": "moving_weighted_average",
+    "allow_negative_stock": false,
+    "loan_type": "TERM",
+    "interest_rate_type": "FIXED",
+    "initial_period_status": "OPEN",
+    "source_sale_classes": [
+      "IDENTIFIED_SALE_PATTERN",
+      "ANONYMOUS_SALE_PATTERN"
+    ]
+  },
+  "seed": 20251231,
+  "start_date": "2021-01-01",
+  "end_date": "2025-12-31",
+  "base_currency": "GBP",
+  "currencies": [
+    "GBP",
+    "USD",
+    "EUR",
+    "CAD",
+    "AUD",
+    "CHF"
+  ],
+  "priority_reviews": [
+    {
+      "stage": 8,
+      "file": "08_generate_reference_data.py",
+      "literal_target_keys": [],
+      "profile_arguments": [
+        "parser.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 12,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "    out=root/'data/generated'/profile/'reference'; out.parent.mkdir(parents=True,exist_ok=True)"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "parser.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    parser=argparse.ArgumentParser(); parser.add_argument('--profile',choices=['development','learning','advanced'],default='development'); args=parser.parse_args(); main(Path(__file__).resolve().parents[2],args.profile)"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    parser=argparse.ArgumentParser(); parser.add_argument('--profile',choices=['development','learning','advanced'],default='development'); args=parser.parse_args(); main(Path(__file__).resolve().parents[2],args.profile)"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 9,
+      "file": "09_generate_organisational_data.py",
+      "literal_target_keys": [
+        "currencies"
+      ],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 11,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "    base=root/'data/generated'/profile; ref=base/'reference'; manifest=json.loads((ref/'manifest.json').read_text(encoding='utf-8'))"
+        },
+        {
+          "line": 31,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+        },
+        {
+          "line": 31,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser(); p.add_argument('--profile',choices=['development','learning','advanced'],default='development'); main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        },
+        {
+          "line": 31,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser(); p.add_argument('--profile',choices=['development','learning','advanced'],default='development'); main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 10,
+      "file": "10_generate_commercial_data.py",
+      "literal_target_keys": [
+        "products"
+      ],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 20,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "    base=root/'data/generated'/profile; ref=base/'reference'; org=base/'organisation'; out=base/'commercial'"
+        },
+        {
+          "line": 44,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+        },
+        {
+          "line": 44,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser(); p.add_argument('--profile',choices=['development','learning','advanced'],default='development'); main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        },
+        {
+          "line": 44,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser(); p.add_argument('--profile',choices=['development','learning','advanced'],default='development'); main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 11,
+      "file": "11_generate_accounting_foundation.py",
+      "literal_target_keys": [
+        "accounts"
+      ],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 12,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "    base=root/'data/generated'/profile; out=base/'accounting_foundation'"
+        },
+        {
+          "line": 42,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+        },
+        {
+          "line": 42,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser(); p.add_argument('--profile',choices=['development','learning','advanced'],default='development'); main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        },
+        {
+          "line": 42,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser(); p.add_argument('--profile',choices=['development','learning','advanced'],default='development'); main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 12,
+      "file": "12_generate_opening_balances.py",
+      "literal_target_keys": [
+        "accounts",
+        "bank_accounts",
+        "branches",
+        "employees",
+        "fiscal_periods",
+        "inventory_balances",
+        "products",
+        "warehouses"
+      ],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 44,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "    schema=Schema(root/'data/data_dictionary/schema_contract.json'); cfg=load_config(root,profile,schema.tables); base=root/'data/generated'/profile; out=base/'opening_balances'"
+        },
+        {
+          "line": 66,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+        },
+        {
+          "line": 66,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser(); p.add_argument('--profile',choices=['development','learning','advanced'],default='development'); main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        },
+        {
+          "line": 66,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser(); p.add_argument('--profile',choices=['development','learning','advanced'],default='development'); main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 13,
+      "file": "13_generate_procurement.py",
+      "literal_target_keys": [
+        "employees",
+        "products",
+        "purchase_order_items",
+        "purchase_orders",
+        "suppliers",
+        "tax_rates",
+        "warehouses"
+      ],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 38,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "    schema=Schema(root/'data/data_dictionary/schema_contract.json'); cfg=load_config(root,profile,schema.tables); base=root/'data/generated'/profile; out=base/'procurement'"
+        },
+        {
+          "line": 64,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+        },
+        {
+          "line": 64,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development','learning','advanced'],default='development');main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        },
+        {
+          "line": 64,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development','learning','advanced'],default='development');main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 14,
+      "file": "14_generate_sales.py",
+      "literal_target_keys": [
+        "customers",
+        "employees",
+        "inventory_balances",
+        "products",
+        "sales_order_items",
+        "sales_orders",
+        "tax_rates",
+        "warehouses"
+      ],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 41,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "    schema=Schema(root/'data/data_dictionary/schema_contract.json');cfg=load_config(root,profile,schema.tables);base=root/'data/generated'/profile;out=base/'sales'"
+        },
+        {
+          "line": 71,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+        },
+        {
+          "line": 71,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development','learning','advanced'],default='development');main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        },
+        {
+          "line": 71,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development','learning','advanced'],default='development');main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 15,
+      "file": "15_generate_inventory.py",
+      "literal_target_keys": [
+        "employees",
+        "inventory_balances",
+        "inventory_movements",
+        "products",
+        "warehouses"
+      ],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 47,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "    schema=Schema(root/'data/data_dictionary/schema_contract.json');cfg=load_config(root,profile,schema.tables);base=root/'data/generated'/profile;out=base/'inventory'"
+        },
+        {
+          "line": 73,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+        },
+        {
+          "line": 73,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development','learning','advanced'],default='development');main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        },
+        {
+          "line": 73,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development','learning','advanced'],default='development');main(Path(__file__).resolve().parents[2],p.parse_args().profile)"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 34,
+      "file": "34_run_generation_pipeline.py",
+      "literal_target_keys": [],
+      "profile_arguments": [
+        "parser.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 24,
+          "tags": [
+            "execution_or_workspace_operation"
+          ],
+          "excerpt": "    os.replace(temp, path)"
+        },
+        {
+          "line": 30,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "    base = root / 'data/generated' / profile"
+        },
+        {
+          "line": 55,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "        archive = root / 'data/generated_archive' / profile / run_id"
+        },
+        {
+          "line": 83,
+          "tags": [
+            "execution_or_workspace_operation"
+          ],
+          "excerpt": "                        result = subprocess.run([sys.executable, str(scripts / name), '--profile', profile], cwd=root, stdout=stream, stderr=subprocess.STDOUT)"
+        },
+        {
+          "line": 104,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "            if final['manifest_sha256'] != digest(base / 'canonical_dataset_manifest.json'):"
+        },
+        {
+          "line": 122,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "parser.add_argument('--profile', choices=['development', 'learning', 'advanced'], default='development')"
+        },
+        {
+          "line": 122,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    parser.add_argument('--profile', choices=['development','learning','advanced'], default='development')"
+        },
+        {
+          "line": 122,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    parser.add_argument('--profile', choices=['development','learning','advanced'], default='development')"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 44,
+      "file": "44_generate_demand_plan.py",
+      "literal_target_keys": [
+        "customers",
+        "products",
+        "sales_order_items",
+        "sales_orders",
+        "warehouses"
+      ],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 32,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    reports=root/'reports';lock=reports/'.generation_development.lock';fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY);os.close(fd)"
+        },
+        {
+          "line": 34,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development'; mp=base/'canonical_dataset_manifest.json';mh=digest(mp);m=load(mp); prior=load(reports/'phase09l1_development_business_calibration.json');proposal=root/'config/business_calibration_proposal.json';cfgpath=root/'config/development.json';cfg=load(cfgpath)"
+        },
+        {
+          "line": 34,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development'; mp=base/'canonical_dataset_manifest.json';mh=digest(mp);m=load(mp); prior=load(reports/'phase09l1_development_business_calibration.json');proposal=root/'config/business_calibration_proposal.json';cfgpath=root/'config/development.json';cfg=load(cfgpath)"
+        },
+        {
+          "line": 34,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development'; mp=base/'canonical_dataset_manifest.json';mh=digest(mp);m=load(mp); prior=load(reports/'phase09l1_development_business_calibration.json');proposal=root/'config/business_calibration_proposal.json';cfgpath=root/'config/development.json';cfg=load(cfgpath)"
+        },
+        {
+          "line": 34,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development'; mp=base/'canonical_dataset_manifest.json';mh=digest(mp);m=load(mp); prior=load(reports/'phase09l1_development_business_calibration.json');proposal=root/'config/business_calibration_proposal.json';cfgpath=root/'config/development.json';cfg=load(cfgpath)"
+        },
+        {
+          "line": 34,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development'; mp=base/'canonical_dataset_manifest.json';mh=digest(mp);m=load(mp); prior=load(reports/'phase09l1_development_business_calibration.json');proposal=root/'config/business_calibration_proposal.json';cfgpath=root/'config/development.json';cfg=load(cfgpath)"
+        },
+        {
+          "line": 35,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        require(prior['validation_pass'] and prior['baseline_preserved'] and prior['manifest_sha256']==mh and load(proposal)['baseline_manifest_sha256']==mh,'Stale baseline');require(m['profile']=='development' and m['validation_pass'],'Invalid manifest')"
+        },
+        {
+          "line": 42,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        out=root/'data/calibration/development/demand_plan';out.parent.mkdir(parents=True,exist_ok=True);require(not out.exists(),'Demand plan exists; preserve or rename before rerun')"
+        },
+        {
+          "line": 50,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "            report=dict(validation_pass=True,profile='development',manifest_sha256=mh,orders=cfg['targets']['sales_orders'],demand_lines=len(rows),ordered_units=sum(x['ordered_units'] for x in rows),cancelled_units=sum(x['cancelled_units'] for x in rows),forecast_units=sum(x['forecast_units'] for x "
+        },
+        {
+          "line": 52,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        (reports/'phase09l2a_development_demand_plan.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report,indent=2))"
+        },
+        {
+          "line": 55,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development'], default='development')"
+        },
+        {
+          "line": 55,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development'],default='development');p.parse_args();main(Path(__file__).resolve().parents[2])"
+        },
+        {
+          "line": 55,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development'],default='development');p.parse_args();main(Path(__file__).resolve().parents[2])"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 45,
+      "file": "45_simulate_inventory_replenishment.py",
+      "literal_target_keys": [],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 43,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    reports=root/'reports';lock=reports/'.generation_development.lock';fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY);os.close(fd)"
+        },
+        {
+          "line": 45,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development/canonical_dataset_manifest.json';mh=digest(base);m=load(base);plan=root/'data/calibration/development/demand_plan';prior=reports/'phase09l2a_development_demand_plan.json';p=load(prior);cfgpath=root/'config/development.json';cfg=load(cfgpath)"
+        },
+        {
+          "line": 45,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development/canonical_dataset_manifest.json';mh=digest(base);m=load(base);plan=root/'data/calibration/development/demand_plan';prior=reports/'phase09l2a_development_demand_plan.json';p=load(prior);cfgpath=root/'config/development.json';cfg=load(cfgpath)"
+        },
+        {
+          "line": 45,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development/canonical_dataset_manifest.json';mh=digest(base);m=load(base);plan=root/'data/calibration/development/demand_plan';prior=reports/'phase09l2a_development_demand_plan.json';p=load(prior);cfgpath=root/'config/development.json';cfg=load(cfgpath)"
+        },
+        {
+          "line": 45,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development/canonical_dataset_manifest.json';mh=digest(base);m=load(base);plan=root/'data/calibration/development/demand_plan';prior=reports/'phase09l2a_development_demand_plan.json';p=load(prior);cfgpath=root/'config/development.json';cfg=load(cfgpath)"
+        },
+        {
+          "line": 61,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "            report=dict(validation_pass=True,profile='development',manifest_sha256=mh,**stats,sha256=hashes,active_inputs_unchanged=True,calibration_applied=False,database_loaded=False,scope='Daily lost-sales simulation; fixed lead times, full receipts, no supplier constraints or financial valuation"
+        },
+        {
+          "line": 63,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        (reports/'phase09l2b_development_replenishment_simulation.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report,indent=2))"
+        },
+        {
+          "line": 66,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development'], default='development')"
+        },
+        {
+          "line": 66,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development'],default='development');p.parse_args();main(Path(__file__).resolve().parents[2])"
+        },
+        {
+          "line": 66,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development'],default='development');p.parse_args();main(Path(__file__).resolve().parents[2])"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 47,
+      "file": "47_calibrate_demand_density.py",
+      "literal_target_keys": [
+        "customers",
+        "products",
+        "warehouses"
+      ],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 38,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    planner=module('44_generate_demand_plan');s=module('45_simulate_inventory_replenishment');reports=root/'reports';lock=reports/'.generation_development.lock';fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY);os.close(fd)"
+        },
+        {
+          "line": 40,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development/canonical_dataset_manifest.json';mh=s.digest(base);m=s.load(base);folder=root/'data/calibration/development';cfgpath=root/'config/development.json';proposal=root/'config/business_calibration_proposal.json';cfg=s.load(cfgpath);pr=s.load(proposal);s.requir"
+        },
+        {
+          "line": 40,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development/canonical_dataset_manifest.json';mh=s.digest(base);m=s.load(base);folder=root/'data/calibration/development';cfgpath=root/'config/development.json';proposal=root/'config/business_calibration_proposal.json';cfg=s.load(cfgpath);pr=s.load(proposal);s.requir"
+        },
+        {
+          "line": 40,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development/canonical_dataset_manifest.json';mh=s.digest(base);m=s.load(base);folder=root/'data/calibration/development';cfgpath=root/'config/development.json';proposal=root/'config/business_calibration_proposal.json';cfg=s.load(cfgpath);pr=s.load(proposal);s.requir"
+        },
+        {
+          "line": 40,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development/canonical_dataset_manifest.json';mh=s.digest(base);m=s.load(base);folder=root/'data/calibration/development';cfgpath=root/'config/development.json';proposal=root/'config/business_calibration_proposal.json';cfg=s.load(cfgpath);pr=s.load(proposal);s.requir"
+        },
+        {
+          "line": 45,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        for sub,report in [('demand_plan','phase09l2a_development_demand_plan.json'),('replenishment_optimisation','phase09l2b1_development_replenishment_optimisation.json')]:"
+        },
+        {
+          "line": 45,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        for sub,report in [('demand_plan','phase09l2a_development_demand_plan.json'),('replenishment_optimisation','phase09l2b1_development_replenishment_optimisation.json')]:"
+        },
+        {
+          "line": 50,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "        out=folder/'density_calibration';s.require(not out.exists(),'Output exists; archive before rerun');rows,best=evaluate(cfg,masters,pr['targets'],planner,s);_,selected,c,lines,policy,result=best"
+        },
+        {
+          "line": 58,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "            p=stage/'candidate_development.json';p.write_text(json.dumps(c,indent=2),encoding='utf-8');hashes[p.name]=s.digest(p)"
+        },
+        {
+          "line": 60,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "            report=dict(validation_pass=True,profile='development',manifest_sha256=mh,original_demand_replay_pass=True,scenarios_tested=len(rows),scenarios_meeting_targets=sum(r['targets_met'] for r in rows),selected=selected,commercial_gate_pass=selected['targets_met'],sha256=hashes,active_inputs_u"
+        },
+        {
+          "line": 62,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        (reports/'phase09l2b2_development_density_calibration.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report,indent=2))"
+        },
+        {
+          "line": 65,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development'], default='development')"
+        },
+        {
+          "line": 65,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development'],default='development');p.parse_args();main(Path(__file__).resolve().parents[2])"
+        },
+        {
+          "line": 65,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development'],default='development');p.parse_args();main(Path(__file__).resolve().parents[2])"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 49,
+      "file": "49_integrate_calibrated_generators.py",
+      "literal_target_keys": [
+        "bank_accounts",
+        "employees",
+        "inventory_balances",
+        "inventory_movements",
+        "journal_entries",
+        "journal_entry_lines",
+        "products",
+        "suppliers",
+        "tax_rates",
+        "warehouses"
+      ],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 20,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    reports=root/'reports'; lock=reports/'.generation_development.lock'; fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY);os.close(fd)"
+        },
+        {
+          "line": 22,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development'; plan=root/'data/calibration/development/density_calibration'; gate=load(reports/'phase09l2c_development_operational_plan_validation.json'); manifest=load(plan/'manifest.json'); mh=digest(base/'canonical_dataset_manifest.json')"
+        },
+        {
+          "line": 22,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development'; plan=root/'data/calibration/development/density_calibration'; gate=load(reports/'phase09l2c_development_operational_plan_validation.json'); manifest=load(plan/'manifest.json'); mh=digest(base/'canonical_dataset_manifest.json')"
+        },
+        {
+          "line": 22,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development'; plan=root/'data/calibration/development/density_calibration'; gate=load(reports/'phase09l2c_development_operational_plan_validation.json'); manifest=load(plan/'manifest.json'); mh=digest(base/'canonical_dataset_manifest.json')"
+        },
+        {
+          "line": 22,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "        base=root/'data/generated/development'; plan=root/'data/calibration/development/density_calibration'; gate=load(reports/'phase09l2c_development_operational_plan_validation.json'); manifest=load(plan/'manifest.json'); mh=digest(base/'canonical_dataset_manifest.json')"
+        },
+        {
+          "line": 24,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "        inputs={base/'canonical_dataset_manifest.json':mh,plan/'manifest.json':digest(plan/'manifest.json')}"
+        },
+        {
+          "line": 25,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "        for t in load(base/'canonical_dataset_manifest.json')['tables']: inputs[root/t['path']]=t['sha256']"
+        },
+        {
+          "line": 28,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        cfg=load(plan/'candidate_development.json'); policies=read(plan/'inventory_policy.csv'); purchases=read(plan/'replenishment_orders.csv'); demand=read(plan/'demand_lines.csv'); fills={(x['order_id'],x['line_number']):int(x['fulfilled_units']) for x in read(plan/'demand_fulfilment.csv')}"
+        },
+        {
+          "line": 31,
+          "tags": [
+            "execution_or_workspace_operation"
+          ],
+          "excerpt": "        work=root/'data/calibration/development'/('operational_workspace_'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')); work.mkdir(); target=work/'data/generated/development'; target.mkdir(parents=True); (work/'reports').mkdir(); (work/'config').mkdir(); (work/'config/development.json')"
+        },
+        {
+          "line": 31,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        work=root/'data/calibration/development'/('operational_workspace_'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')); work.mkdir(); target=work/'data/generated/development'; target.mkdir(parents=True); (work/'reports').mkdir(); (work/'config').mkdir(); (work/'config/development.json')"
+        },
+        {
+          "line": 31,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        work=root/'data/calibration/development'/('operational_workspace_'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')); work.mkdir(); target=work/'data/generated/development'; target.mkdir(parents=True); (work/'reports').mkdir(); (work/'config').mkdir(); (work/'config/development.json')"
+        },
+        {
+          "line": 31,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        work=root/'data/calibration/development'/('operational_workspace_'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')); work.mkdir(); target=work/'data/generated/development'; target.mkdir(parents=True); (work/'reports').mkdir(); (work/'config').mkdir(); (work/'config/development.json')"
+        },
+        {
+          "line": 32,
+          "tags": [
+            "execution_or_workspace_operation"
+          ],
+          "excerpt": "        for folder in ('reference','organisation','commercial','accounting_foundation'): shutil.copytree(base/folder,target/folder)"
+        },
+        {
+          "line": 58,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        opening.build=opening_build;opening.main(work,'development')"
+        },
+        {
+          "line": 65,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "                headers.append(dict(purchase_order_id=i,purchase_order_number=f'PO-{i:09}',supplier_id=int(s['supplier_id']),branch_id=int(w['branch_id']),warehouse_id=int(w['warehouse_id']),ordered_by_employee_id=buyer,approved_by_employee_id=approver,order_date=day+'T09:00:00+00:00',approved_at=da"
+        },
+        {
+          "line": 69,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        procurement.build=purchase_build;procurement.main(work,'development')"
+        },
+        {
+          "line": 82,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "                headers.append(dict(sales_order_id=i,order_number=f'SO-{i:09}',customer_id=int(x['customer_id']),branch_id=int(x['branch_id']),employee_id=emp,order_date=day+'T10:00:00+00:00',required_delivery_date=day,cancelled_at=day+'T11:00:00+00:00' if cancel else None,cancellation_reason='Synth"
+        },
+        {
+          "line": 84,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        sales.build=sales_build;sales.main(work,'development');inventory.main(work,'development')"
+        },
+        {
+          "line": 84,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        sales.build=sales_build;sales.main(work,'development');inventory.main(work,'development')"
+        },
+        {
+          "line": 89,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        report=dict(validation_pass=True,profile='development',workspace=str(work.relative_to(root)),manifest_sha256=mh,plan_manifest_sha256=gate['plan_manifest_sha256'],orders=len({x['order_id'] for x in demand}),sales_lines=len(demand),purchase_lines=len(purchases),inventory_reconciliation=inv,clo"
+        },
+        {
+          "line": 90,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        (work/'reports/integration_report.json').write_text(json.dumps(report,indent=2),encoding='utf-8');(reports/'phase09l2c2_development_operational_integration.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report,indent=2))"
+        },
+        {
+          "line": 93,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development'], default='development')"
+        },
+        {
+          "line": 93,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development'],default='development');p.parse_args();main(Path(__file__).resolve().parents[2])"
+        },
+        {
+          "line": 93,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development'],default='development');p.parse_args();main(Path(__file__).resolve().parents[2])"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 53,
+      "file": "53_integrate_opening_capital.py",
+      "literal_target_keys": [
+        "accounts",
+        "bank_accounts",
+        "bank_transactions"
+      ],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 54,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "    base=source/'data/generated/development'"
+        },
+        {
+          "line": 57,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    cfg=load(source/'config/development.json'); cfg['profile']='development'"
+        },
+        {
+          "line": 57,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    cfg=load(source/'config/development.json'); cfg['profile']='development'"
+        },
+        {
+          "line": 84,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "    require(sig==expected,'Baseline transfer replay mismatch; refusing calibration')"
+        },
+        {
+          "line": 100,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    reports=root/'reports'; lock=reports/'.generation_development.lock'; fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY); os.close(fd)"
+        },
+        {
+          "line": 102,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        gate=load(reports/'phase09l2c3_development_financial_regeneration.json'); proposal=load(reports/'phase09l3a_development_opening_capital.json'); op=load(reports/'phase09l2c2_development_operational_integration.json')"
+        },
+        {
+          "line": 102,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        gate=load(reports/'phase09l2c3_development_financial_regeneration.json'); proposal=load(reports/'phase09l3a_development_opening_capital.json'); op=load(reports/'phase09l2c2_development_operational_integration.json')"
+        },
+        {
+          "line": 102,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        gate=load(reports/'phase09l2c3_development_financial_regeneration.json'); proposal=load(reports/'phase09l3a_development_opening_capital.json'); op=load(reports/'phase09l2c2_development_operational_integration.json')"
+        },
+        {
+          "line": 103,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        cal=root/'data/calibration/development'; source=(root/gate['workspace']).resolve(); operational=(root/op['workspace']).resolve(); base=root/'data/generated/development'"
+        },
+        {
+          "line": 103,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        cal=root/'data/calibration/development'; source=(root/gate['workspace']).resolve(); operational=(root/op['workspace']).resolve(); base=root/'data/generated/development'"
+        },
+        {
+          "line": 107,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        mp=source/'data/generated/development/canonical_dataset_manifest.json'; require(digest(mp)==gate['manifest_sha256'],'Stale manifest')"
+        },
+        {
+          "line": 118,
+          "tags": [
+            "execution_or_workspace_operation"
+          ],
+          "excerpt": "        work=cal/('capital_workspace_'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')); shutil.copytree(operational,work); shutil.copytree(scripts,work/'scripts/data_generation',dirs_exist_ok=True,ignore=shutil.ignore_patterns('__pycache__','*.pyc')); logs=work/'logs'; logs.mkdir(exist_ok=T"
+        },
+        {
+          "line": 118,
+          "tags": [
+            "execution_or_workspace_operation"
+          ],
+          "excerpt": "        work=cal/('capital_workspace_'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')); shutil.copytree(operational,work); shutil.copytree(scripts,work/'scripts/data_generation',dirs_exist_ok=True,ignore=shutil.ignore_patterns('__pycache__','*.pyc')); logs=work/'logs'; logs.mkdir(exist_ok=T"
+        },
+        {
+          "line": 119,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        target=work/'data/generated/development'; out=reports/'phase09l3b_development_capital_integration.json'; r=dict(validation_pass=False,profile='development',workspace=str(work.relative_to(root)),stages=[],calibration_applied=False,database_loaded=False)"
+        },
+        {
+          "line": 119,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        target=work/'data/generated/development'; out=reports/'phase09l3b_development_capital_integration.json'; r=dict(validation_pass=False,profile='development',workspace=str(work.relative_to(root)),stages=[],calibration_applied=False,database_loaded=False)"
+        },
+        {
+          "line": 119,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        target=work/'data/generated/development'; out=reports/'phase09l3b_development_capital_integration.json'; r=dict(validation_pass=False,profile='development',workspace=str(work.relative_to(root)),stages=[],calibration_applied=False,database_loaded=False)"
+        },
+        {
+          "line": 145,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "            save(work/'reports'/stages[4][1].format(profile='development'),m)"
+        },
+        {
+          "line": 150,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "                save(p,a); save(work/'reports'/stages[idx][1].format(profile='development'),a)"
+        },
+        {
+          "line": 152,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "                expected=work/'reports'/template.format(profile='development'); require(not expected.exists(),'Stale report '+name); log=logs/(name+'.log'); item=dict(script=name,status='RUNNING',log=str(log.relative_to(root))); r['stages'].append(item); save(out,r); print('Running '+name,flush=True"
+        },
+        {
+          "line": 153,
+          "tags": [
+            "execution_or_workspace_operation"
+          ],
+          "excerpt": "                with log.open('wb') as f: result=subprocess.run([sys.executable,'-c',STAGE_BOOTSTRAP,str(work/'scripts/data_generation'/name),'--profile','development'],cwd=work,stdout=f,stderr=subprocess.STDOUT)"
+        },
+        {
+          "line": 153,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "                with log.open('wb') as f: result=subprocess.run([sys.executable,'-c',STAGE_BOOTSTRAP,str(work/'scripts/data_generation'/name),'--profile','development'],cwd=work,stdout=f,stderr=subprocess.STDOUT)"
+        },
+        {
+          "line": 155,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "            final=load(work/'reports'/stages[-1][1].format(profile='development')); fs=final['financial_statements_gbp']; manifest=target/'canonical_dataset_manifest.json'; require(digest(manifest)==final['manifest_sha256'],'Final manifest mismatch')"
+        },
+        {
+          "line": 155,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "            final=load(work/'reports'/stages[-1][1].format(profile='development')); fs=final['financial_statements_gbp']; manifest=target/'canonical_dataset_manifest.json'; require(digest(manifest)==final['manifest_sha256'],'Final manifest mismatch')"
+        },
+        {
+          "line": 168,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development'], default='development')"
+        },
+        {
+          "line": 168,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser(); p.add_argument('--profile',choices=['development'],default='development'); p.parse_args()"
+        },
+        {
+          "line": 168,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser(); p.add_argument('--profile',choices=['development'],default='development'); p.parse_args()"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 54,
+      "file": "54_validate_fx_readiness.py",
+      "literal_target_keys": [],
+      "profile_arguments": [
+        "p.add_argument('--profile', choices=['development'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 18,
+          "tags": [
+            "execution_or_workspace_operation"
+          ],
+          "excerpt": "        try: os.replace(t,p);return"
+        },
+        {
+          "line": 40,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    reports=root/'reports';lock=reports/'.generation_development.lock';fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY);os.close(fd)"
+        },
+        {
+          "line": 41,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    out=reports/'phase09l4a_development_fx_readiness.json';r={'validation_pass':False,'profile':'development','fx_integration_complete':False,'database_loaded':False,'calibration_applied':False}"
+        },
+        {
+          "line": 41,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "    out=reports/'phase09l4a_development_fx_readiness.json';r={'validation_pass':False,'profile':'development','fx_integration_complete':False,'database_loaded':False,'calibration_applied':False}"
+        },
+        {
+          "line": 41,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    out=reports/'phase09l4a_development_fx_readiness.json';r={'validation_pass':False,'profile':'development','fx_integration_complete':False,'database_loaded':False,'calibration_applied':False}"
+        },
+        {
+          "line": 43,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        g=load(reports/'phase09l3b_development_capital_integration.json');w=(root/g['workspace']).resolve();require(w.parent==(root/'data/calibration/development').resolve() and w.name.startswith('capital_workspace_'),'Invalid workspace')"
+        },
+        {
+          "line": 43,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        g=load(reports/'phase09l3b_development_capital_integration.json');w=(root/g['workspace']).resolve();require(w.parent==(root/'data/calibration/development').resolve() and w.name.startswith('capital_workspace_'),'Invalid workspace')"
+        },
+        {
+          "line": 46,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        m=w/'data/generated/development/canonical_dataset_manifest.json';require(digest(m)==g['manifest_sha256'],'Manifest mismatch');tables={t['table']:t for t in load(m)['tables']};require(len(tables)==53,'Unexpected table count')"
+        },
+        {
+          "line": 51,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        cfg=load(w/'config/development.json');start=date.fromisoformat(cfg['start_date']);end=date.fromisoformat(cfg['end_date']);dates=[start+timedelta(days=i) for i in range((end-start).days+1)]"
+        },
+        {
+          "line": 63,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "p.add_argument('--profile', choices=['development'], default='development')"
+        },
+        {
+          "line": 63,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development'],default='development');p.parse_args();main(Path(__file__).resolve().parents[2])"
+        },
+        {
+          "line": 63,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    p=argparse.ArgumentParser();p.add_argument('--profile',choices=['development'],default='development');p.parse_args();main(Path(__file__).resolve().parents[2])"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": 73,
+      "file": "73_regenerate_fx_canonical_dataset.py",
+      "literal_target_keys": [
+        "bank_transactions"
+      ],
+      "profile_arguments": [
+        "a.add_argument('--profile', choices=['development'], default='development')"
+      ],
+      "review_locations": [
+        {
+          "line": 7,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    reports=root/'reports';lock=reports/'.generation_development.lock';fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY);os.close(fd)"
+        },
+        {
+          "line": 10,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        cap=h.load(reports/'phase09l3b_development_capital_integration.json');cal=(root/'data/calibration/development').resolve();w=(root/cap['workspace']).resolve();m=w/'data/generated/development/canonical_dataset_manifest.json'"
+        },
+        {
+          "line": 10,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        cap=h.load(reports/'phase09l3b_development_capital_integration.json');cal=(root/'data/calibration/development').resolve();w=(root/cap['workspace']).resolve();m=w/'data/generated/development/canonical_dataset_manifest.json'"
+        },
+        {
+          "line": 10,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        cap=h.load(reports/'phase09l3b_development_capital_integration.json');cal=(root/'data/calibration/development').resolve();w=(root/cap['workspace']).resolve();m=w/'data/generated/development/canonical_dataset_manifest.json'"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        stages=['4d4_development_fx_commercial_integration','4d5_development_fx_subledger_integration','4d6_development_fx_bank_integration','4d7_development_fx_inventory_integration','4d8_development_fx_procurement_reconciliation','4d9_development_fx_realised_bridge','4d10_development_fx_revaluatio"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        stages=['4d4_development_fx_commercial_integration','4d5_development_fx_subledger_integration','4d6_development_fx_bank_integration','4d7_development_fx_inventory_integration','4d8_development_fx_procurement_reconciliation','4d9_development_fx_realised_bridge','4d10_development_fx_revaluatio"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        stages=['4d4_development_fx_commercial_integration','4d5_development_fx_subledger_integration','4d6_development_fx_bank_integration','4d7_development_fx_inventory_integration','4d8_development_fx_procurement_reconciliation','4d9_development_fx_realised_bridge','4d10_development_fx_revaluatio"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        stages=['4d4_development_fx_commercial_integration','4d5_development_fx_subledger_integration','4d6_development_fx_bank_integration','4d7_development_fx_inventory_integration','4d8_development_fx_procurement_reconciliation','4d9_development_fx_realised_bridge','4d10_development_fx_revaluatio"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        stages=['4d4_development_fx_commercial_integration','4d5_development_fx_subledger_integration','4d6_development_fx_bank_integration','4d7_development_fx_inventory_integration','4d8_development_fx_procurement_reconciliation','4d9_development_fx_realised_bridge','4d10_development_fx_revaluatio"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        stages=['4d4_development_fx_commercial_integration','4d5_development_fx_subledger_integration','4d6_development_fx_bank_integration','4d7_development_fx_inventory_integration','4d8_development_fx_procurement_reconciliation','4d9_development_fx_realised_bridge','4d10_development_fx_revaluatio"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        stages=['4d4_development_fx_commercial_integration','4d5_development_fx_subledger_integration','4d6_development_fx_bank_integration','4d7_development_fx_inventory_integration','4d8_development_fx_procurement_reconciliation','4d9_development_fx_realised_bridge','4d10_development_fx_revaluatio"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        stages=['4d4_development_fx_commercial_integration','4d5_development_fx_subledger_integration','4d6_development_fx_bank_integration','4d7_development_fx_inventory_integration','4d8_development_fx_procurement_reconciliation','4d9_development_fx_realised_bridge','4d10_development_fx_revaluatio"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        stages=['4d4_development_fx_commercial_integration','4d5_development_fx_subledger_integration','4d6_development_fx_bank_integration','4d7_development_fx_inventory_integration','4d8_development_fx_procurement_reconciliation','4d9_development_fx_realised_bridge','4d10_development_fx_revaluatio"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        stages=['4d4_development_fx_commercial_integration','4d5_development_fx_subledger_integration','4d6_development_fx_bank_integration','4d7_development_fx_inventory_integration','4d8_development_fx_procurement_reconciliation','4d9_development_fx_realised_bridge','4d10_development_fx_revaluatio"
+        },
+        {
+          "line": 23,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        stages=['4d4_development_fx_commercial_integration','4d5_development_fx_subledger_integration','4d6_development_fx_bank_integration','4d7_development_fx_inventory_integration','4d8_development_fx_procurement_reconciliation','4d9_development_fx_realised_bridge','4d10_development_fx_revaluatio"
+        },
+        {
+          "line": 32,
+          "tags": [
+            "development_literal",
+            "workspace_literal"
+          ],
+          "excerpt": "        out=Path(tempfile.mkdtemp(prefix='fx_canonical_workspace_',dir=cal));dest=out/'data/generated/development';dest.mkdir(parents=True);aux=out/'evidence';aux.mkdir();entries=[]"
+        },
+        {
+          "line": 52,
+          "tags": [
+            "workspace_literal"
+          ],
+          "excerpt": "        path=dest/'canonical_dataset_manifest.json';h.save(path,manifest)"
+        },
+        {
+          "line": 53,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        result=dict(validation_pass=True,profile='development',workspace=cap['workspace'],manifest_sha256=cap['manifest_sha256'],plan_path=str(out.relative_to(root)),canonical_manifest_path=str(path.relative_to(root)),canonical_manifest_sha256=h.digest(path),table_count=len(entries),total_rows=sum(c"
+        },
+        {
+          "line": 54,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "        h.save(out/'manifest.json',result);h.save(reports/'phase09l5a_development_fx_canonical_dataset.json',result);print(json.dumps(result,indent=2))"
+        },
+        {
+          "line": 56,
+          "tags": [
+            "execution_or_workspace_operation"
+          ],
+          "excerpt": "        if out is not None:shutil.rmtree(out,ignore_errors=True)"
+        },
+        {
+          "line": 60,
+          "tags": [
+            "profile_argument"
+          ],
+          "excerpt": "a.add_argument('--profile', choices=['development'], default='development')"
+        },
+        {
+          "line": 60,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    a=argparse.ArgumentParser();a.add_argument('--profile',choices=['development'],default='development');a.parse_args();main(Path(__file__).resolve().parents[2])"
+        },
+        {
+          "line": 60,
+          "tags": [
+            "development_literal"
+          ],
+          "excerpt": "    a=argparse.ArgumentParser();a.add_argument('--profile',choices=['development'],default='development');a.parse_args();main(Path(__file__).resolve().parents[2])"
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    }
+  ],
+  "workspace_policy": {
+    "isolated_root_required": true,
+    "preserve_development": true,
+    "execute_original_generators": false,
+    "config_install_authorized": false
+  },
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Non-executable contract; literal target references are candidates only. No generator adaptation, execution, config installation or database writes."
+}

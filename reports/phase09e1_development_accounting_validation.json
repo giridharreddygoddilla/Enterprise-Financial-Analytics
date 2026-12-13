@@ -1,0 +1,22 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "tables": 1,
+  "rows": {
+    "accounts": 65
+  },
+  "total_rows": 65,
+  "postable_accounts": 52,
+  "reserved_accounts": 7,
+  "sha256": {
+    "accounts": "8c2d5115ea1a264b2762c443d4a7f9c68f3df70fb07f5c3a0a4651266130074d"
+  },
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d"
+  },
+  "posting_primitive_tests": 3,
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

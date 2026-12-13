@@ -1,0 +1,108 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "development_validation_gate_pass": true,
+  "table_count": 53,
+  "total_rows": 63031,
+  "fields_checked": 1090,
+  "cells_checked": 899381,
+  "evidence_reports": 11,
+  "evidence": {
+    "j4": {
+      "file": "phase09j4_development_canonical_manifest_validation.json",
+      "sha256": "a8b4ebc1c8b21f449054784cf8fe636d9eba894a13ea946aa3a41a06c23e5f0f",
+      "manifest_bound": true
+    },
+    "j5": {
+      "file": "phase09j5_development_integrated_validation.json",
+      "sha256": "3694c1bd6b4c474c13afdfb0f67ea4d3e0a1cd1cfd04f568498e53e657d9f333",
+      "manifest_bound": true
+    },
+    "j3": {
+      "file": "phase09j3_development_financial_subledger_validation.json",
+      "sha256": "f24ebb188265806728ef367790bb02b1b3e6c1ac341ae9793e0d92a9935d02de",
+      "manifest_bound": true
+    },
+    "k2": {
+      "file": "phase09k2_development_reproducibility_validation.json",
+      "sha256": "0098286b5878c280093bae3b235592625c43c87815d2d2b2fb4f9a71865ce206",
+      "manifest_bound": true
+    },
+    "k1": {
+      "file": "pipeline_runs\\development\\20261212T235343Z-a936e4b0\\pipeline_report.json",
+      "sha256": "36027618771f6a1b61274fdcd275e98a456a9e4f0daab167411c89b84ea5173f",
+      "manifest_bound": true
+    },
+    "k3": {
+      "file": "phase09k3_development_negative_testing.json",
+      "sha256": "7ce33c4ff88abfdc9520d22462a8a5e4b57b37f7f8d981e41e165c93ac519014",
+      "manifest_bound": false
+    },
+    "k4": {
+      "file": "phase09k4_development_business_realism.json",
+      "sha256": "d8d731ddb5269c417d35472c90d330358bbf366976c042eccf6e8cae9692a3e6",
+      "manifest_bound": true
+    },
+    "k5a": {
+      "file": "phase09k5a_development_accounting_event_traceability.json",
+      "sha256": "0346d855fa5f6e193f24d4a827943dd5556ec1ac68f6e7921e92466719b46bab",
+      "manifest_bound": true
+    },
+    "k5b": {
+      "file": "phase09k5b_development_inventory_costing_replay.json",
+      "sha256": "6abee28ac66fa3b14639e63e15b9a2de114a3eab6a67d7830f14531c31b45225",
+      "manifest_bound": true
+    },
+    "k5c": {
+      "file": "phase09k5c_development_extended_financial_controls.json",
+      "sha256": "3de1e2471003ba278d3bcde22574cad8286a061b7412ba52efe306b0ea2a0b47",
+      "manifest_bound": true
+    },
+    "k5d": {
+      "file": "phase09k5d_development_semantic_mapping_validation.json",
+      "sha256": "9af0f3d86c2661274710dab30d011b2e19cb332825262312fa4fbbc91baeef87",
+      "manifest_bound": true
+    }
+  },
+  "negative_tests_passed": 20,
+  "negative_test_manifest_binding": false,
+  "financial_statements_gbp": {
+    "net_revenue": "29703.86",
+    "gross_profit": "12438.11",
+    "ebitda": "3526.95",
+    "ebit": "-8733.18",
+    "profit_before_tax": "-9605.67",
+    "assets": "552283.13",
+    "liabilities": "34196.44",
+    "equity": "518086.69",
+    "balance_sheet_difference": "0.00",
+    "opening_cash": "500000",
+    "operating_cash_flow": "-75484.85",
+    "investing_cash_flow": "-23533",
+    "financing_cash_flow": "8516.41",
+    "closing_cash": "409498.56",
+    "cash_flow_difference": "0.00",
+    "closing_trial_balance_debit": "604359.37",
+    "closing_trial_balance_credit": "604359.37"
+  },
+  "business_realism_warnings": [
+    "Receipts exceed twice sales units; calibrate procurement to demand.",
+    "Closing stock exceeds one year of historical COGS; investigate overstock.",
+    "Cumulative revenue below opening cash; review scale calibration.",
+    "No non-GBP operational transactions in inspected tables."
+  ],
+  "review_required_fields": 543,
+  "database_load_ready": false,
+  "database_loaded": false,
+  "semantic_mapping_complete": false,
+  "load_order_is_executable": false,
+  "realism_certified": false,
+  "blockers": [
+    "Resolve or explicitly accept business realism warnings before scaling",
+    "Review field semantics and controlled loading rules",
+    "Implement and test PostgreSQL loading, constraints, posting and replay",
+    "Full operational source-to-event reconstruction remains incomplete"
+  ],
+  "scope": "Consolidated historical evidence and current file integrity; negative test report has no manifest fingerprint; no rerun of underlying validators or PostgreSQL execution"
+}

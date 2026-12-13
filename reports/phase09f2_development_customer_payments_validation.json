@@ -1,0 +1,51 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "rows": {
+    "customer_payments": 932,
+    "customer_payment_allocations": 920
+  },
+  "total_rows": 1852,
+  "sha256": {
+    "customer_payments": "6c55aede973a5dcb623029a877bc22cbc6e413e44e598cd1aed542988b3dacff",
+    "customer_payment_allocations": "7569df0bf614cd5f6e66975858badc3448b6813f8418cd10200383992644b6a5"
+  },
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d",
+    "accounting_foundation": "e1443257eb94e2a729c8fac8cb81921e9a375e23616ced929edffad0c3bbfdac",
+    "opening_balances": "63d9988a29260025f50d61259e355904ad30cb4ed23fbce69dfd18f1324c550b",
+    "procurement": "57df6d27bceba8948b8fb05784983714a43d9d294d0416616d171c610b94ddd3",
+    "sales": "0c70701252323ab9cf3f766d8ab4fe4d598d446bc01137c68ff0eb461c392084",
+    "inventory": "38be96f6d4ba3ba91f6c850de457df717ae9ffa20668e8d3828b5c162226ab30",
+    "customer_invoices": "5c9b60943c2d2478f7616e8d19006e606f7f67aba8b30b7a792f1940c2976cc2"
+  },
+  "payment_reconciliation": {
+    "invoiced_gbp": "35768.89",
+    "received_gbp": "32053.40",
+    "allocated_gbp": "31933.40",
+    "unallocated_gbp": "120.00",
+    "outstanding_gbp": "3835.49",
+    "difference_gbp": "0.00",
+    "invoice_status_counts": {
+      "PAID": 874,
+      "UNPAID": 43,
+      "PARTIAL": 30
+    },
+    "ageing_gbp": {
+      "181+": "2810.74",
+      "91-180": "206.49",
+      "61-90": "48.79",
+      "1-30": "285.47",
+      "31-60": "0.00",
+      "CURRENT": "484.00"
+    }
+  },
+  "customer_payment_accounting_events": 1852,
+  "customer_payment_accounting_events_sha256": "00223e5d225466b72b00fb0ddd16755ab4254dd79ae81b57a45322f08af81b45",
+  "document_status": "DRAFT",
+  "allocations_require_posted_parents": true,
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

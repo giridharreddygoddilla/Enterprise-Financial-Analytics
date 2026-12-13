@@ -1,0 +1,37 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "bank_workspace": "data\\calibration\\development\\fx_bank_workspace_zzhy0wq4",
+  "realised_bridge": "data\\calibration\\development\\fx_realised_bridge_sj2y84wq",
+  "plan_path": "data\\calibration\\development\\fx_revaluation_bridge_1hfkuq0m",
+  "valuation_date": "2025-12-31",
+  "position_counts": {
+    "customer_credit_note": 16,
+    "customer_invoice": 40,
+    "customer_payment": 2,
+    "supplier_credit_note": 21,
+    "supplier_invoice": 173,
+    "supplier_payment": 15,
+    "bank": 2
+  },
+  "net_fx_gain_by_position_gbp": {
+    "customer_credit_note": "1.01",
+    "customer_invoice": "-11.86",
+    "customer_payment": "0.00",
+    "supplier_credit_note": "0.01",
+    "supplier_invoice": "25.27",
+    "supplier_payment": "0.00",
+    "bank": "-34.33"
+  },
+  "net_terminal_fx_gain_gbp": "-19.90",
+  "sha256": {
+    "closing_fx_valuation.csv": "9ef0bec7f06ec4e5b22566e63d4ab78f928c9443a021de7ee48021fc8be2eeed"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Terminal valuation only; bank difference includes cumulative disposal FX, not separately classified realised/unrealised; advances assumed monetary pending review; no interim revaluation or posting. Do not load."
+}

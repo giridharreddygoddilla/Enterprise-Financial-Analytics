@@ -1,0 +1,174 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "stages": [
+    {
+      "script": "16_generate_customer_invoices.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\16_generate_customer_invoices.py.log",
+      "returncode": 0,
+      "report_sha256": "0f518bd934f869936e3f2076f5985a702619921f53c4f2b9af4e820d358d5e00"
+    },
+    {
+      "script": "17_generate_customer_payments.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\17_generate_customer_payments.py.log",
+      "returncode": 0,
+      "report_sha256": "2de425dea1e929f99d311cda31e4c2e51544acb62f82074f05716d4cf798f5e5"
+    },
+    {
+      "script": "18_generate_supplier_invoices.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\18_generate_supplier_invoices.py.log",
+      "returncode": 0,
+      "report_sha256": "e674440c0fb8851159fbe9b773eb11b35b2a80cde13797d1a654ee40a6421a3f"
+    },
+    {
+      "script": "19_generate_supplier_payments.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\19_generate_supplier_payments.py.log",
+      "returncode": 0,
+      "report_sha256": "ebb67baa6da26b520f4044cfc6989e9400e9157e9011b60069e7cb1b1a9ac996"
+    },
+    {
+      "script": "20_generate_credit_notes_refunds.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\20_generate_credit_notes_refunds.py.log",
+      "returncode": 0,
+      "report_sha256": "833605d6218b7eb7940bbd3efa5783db6b3698ed98abc8513000d09492ff2b47"
+    },
+    {
+      "script": "21_generate_expenses.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\21_generate_expenses.py.log",
+      "returncode": 0,
+      "report_sha256": "a1704b18eab9457a9c4629293fcae3341631518fbd420b40cc9f6d4262c6c8d5"
+    },
+    {
+      "script": "22_generate_bank_transactions.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\22_generate_bank_transactions.py.log",
+      "returncode": 0,
+      "report_sha256": "89476f462eacae62d0babbe826cfc9c00ef117afe9185857588a61a34b0b289c"
+    },
+    {
+      "script": "23_generate_bank_transfers.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\23_generate_bank_transfers.py.log",
+      "returncode": 0,
+      "report_sha256": "a909430d20fee63c80cab74db1042c61d96b2e3e1ee74b246d49604b82b19b9f"
+    },
+    {
+      "script": "24_generate_bank_reconciliations.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\24_generate_bank_reconciliations.py.log",
+      "returncode": 0,
+      "report_sha256": "a3d2988d9a97f5381e8975fa087b78f088c246b9f37576553683f53604975bef"
+    },
+    {
+      "script": "25_generate_fixed_assets.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\25_generate_fixed_assets.py.log",
+      "returncode": 0,
+      "report_sha256": "f152150403e3d2ac36fd2a91a78b55e43ff11b8b41ce8764735bc03e5748c2f5"
+    },
+    {
+      "script": "26_generate_loans.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\26_generate_loans.py.log",
+      "returncode": 0,
+      "report_sha256": "8f92e2ba42d1387dbaafa2d79509d4d63b40294cb11c662a23fa4397c708eb26"
+    },
+    {
+      "script": "27_generate_general_ledger.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\27_generate_general_ledger.py.log",
+      "returncode": 0,
+      "report_sha256": "d9643ea8404b039528089234c6109ca96b2a41308eec847b88b42b9ef17271ca"
+    },
+    {
+      "script": "28_generate_budgets.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\28_generate_budgets.py.log",
+      "returncode": 0,
+      "report_sha256": "ac883b2b045b6d6fcd2e8941ce80715a09fe14156d2697172989d9926f0c76c7"
+    },
+    {
+      "script": "29_integrate_bank_transactions.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\29_integrate_bank_transactions.py.log",
+      "returncode": 0,
+      "report_sha256": "4440e05c7de72f07aea9441ee1adbddcbf4954644509a0d1597de675d6810640"
+    },
+    {
+      "script": "30_integrate_bank_reconciliations.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\30_integrate_bank_reconciliations.py.log",
+      "returncode": 0,
+      "report_sha256": "9cbe64abb23249847881dfbec3c52a068d980c0a10899f8f674d6feea6f9d908"
+    },
+    {
+      "script": "31_reconcile_financial_subledgers.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\31_reconcile_financial_subledgers.py.log",
+      "returncode": 0,
+      "report_sha256": "07720f0aae930968e623e39d0b4ff5b467af7302436ac8ab473407cfbe4d6e90"
+    },
+    {
+      "script": "32_build_dataset_manifest.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\32_build_dataset_manifest.py.log",
+      "returncode": 0,
+      "report_sha256": "34b535eae50e2c672c0f2e01ceb0a679b6129840e34fb0030b302988165149d0"
+    },
+    {
+      "script": "33_validate_integrated_financial_dataset.py",
+      "status": "PASS",
+      "log": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z\\logs\\33_validate_integrated_financial_dataset.py.log",
+      "returncode": 0,
+      "report_sha256": "a69feb3365866f924f3c04f22e5cb7ba3d5234584e9458fd826429fc567addbd"
+    }
+  ],
+  "calibration_applied": false,
+  "database_loaded": false,
+  "minimum_bank_balances_gbp": {
+    "1": "10061.97",
+    "2": "13019.89",
+    "3": "12370.17",
+    "4": "12562.86"
+  },
+  "opening_cash_gbp": "58600",
+  "retry_amounts": {
+    "1": "17100",
+    "2": "14000",
+    "3": "14800",
+    "4": "12700"
+  },
+  "capital_integration_complete": true,
+  "financial_regeneration_complete": true,
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "table_count": 53,
+  "total_rows": 375407,
+  "opening_equity_gbp": "63927.56",
+  "financial_statements_gbp": {
+    "net_revenue": "156839.87",
+    "gross_profit": "66967.58",
+    "ebitda": "19915.62",
+    "ebit": "7655.49",
+    "profit_before_tax": "6783.00",
+    "assets": "127793.20",
+    "liabilities": "57082.64",
+    "equity": "70710.56",
+    "balance_sheet_difference": "0.00",
+    "opening_cash": "58600",
+    "operating_cash_flow": "27059.07",
+    "investing_cash_flow": "-23533",
+    "financing_cash_flow": "8516.41",
+    "closing_cash": "70642.48",
+    "cash_flow_difference": "0.00",
+    "closing_trial_balance_debit": "290997.99",
+    "closing_trial_balance_credit": "290997.99"
+  },
+  "active_inputs_unchanged": true
+}

@@ -1,0 +1,64 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "table_count": 53,
+  "total_rows": 63031,
+  "upstream_manifests": 23,
+  "superseded_files": 8,
+  "foreign_keys": 308,
+  "dependency_groups": 51,
+  "cyclic_groups": [
+    [
+      "accounts"
+    ],
+    [
+      "branches",
+      "departments",
+      "employees"
+    ],
+    [
+      "expense_categories"
+    ],
+    [
+      "fixed_asset_categories"
+    ],
+    [
+      "product_categories"
+    ],
+    [
+      "budget_versions"
+    ],
+    [
+      "journal_entries"
+    ],
+    [
+      "customer_payment_allocations"
+    ],
+    [
+      "inventory_movements"
+    ],
+    [
+      "loan_transactions"
+    ],
+    [
+      "supplier_payment_allocations"
+    ],
+    [
+      "customer_credit_note_allocations"
+    ],
+    [
+      "fixed_assets"
+    ],
+    [
+      "supplier_credit_note_allocations"
+    ],
+    [
+      "fixed_asset_transactions"
+    ]
+  ],
+  "manifest_path": "data/generated/development/canonical_dataset_manifest.json",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "database_loaded": false,
+  "semantic_mapping_complete": false,
+  "load_order_is_executable": false
+}

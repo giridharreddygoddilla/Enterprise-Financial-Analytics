@@ -1,0 +1,26 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "manifest_sha256": "72e35ae25b04b0d109739974fe80ee2033991b94de517678115382e76395e3aa",
+  "movements_checked": 3283,
+  "movement_counts": {
+    "OPENING_BALANCE": 150,
+    "SALES_ISSUE": 2590,
+    "PURCHASE_RECEIPT": 543
+  },
+  "closing_positions": 195,
+  "inventory_events_checked": 3133,
+  "opening_units": "19299",
+  "received_units": "67855",
+  "issued_units": "11560",
+  "closing_units": "75594",
+  "opening_gbp": "27692.36",
+  "receipts_gbp": "97313.15",
+  "cogs_gbp": "17668.30",
+  "closing_gbp": "107337.21",
+  "quantity_difference": "0",
+  "valuation_difference_gbp": "0.00",
+  "database_loaded": false,
+  "semantic_mapping_complete": false,
+  "scope": "Independent current GBP inventory replay from opening records, receipt and fulfilment events and order snapshots; aggregate GL comparison plus prior event-to-GL evidence; not database trigger replay"
+}

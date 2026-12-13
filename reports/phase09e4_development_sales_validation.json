@@ -1,0 +1,36 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "rows": {
+    "sales_orders": 1000,
+    "sales_order_items": 3000
+  },
+  "total_rows": 4000,
+  "sha256": {
+    "sales_orders": "82fe0acccdcb735d65345afe00d5f5c31dd26726d9744191bf14a9d85764a6fb",
+    "sales_order_items": "8ee51a5d34dfbdefbd6fe3218c0dcc18a0cec92ee6b8163554d23a39b1c0f9f1"
+  },
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d",
+    "accounting_foundation": "e1443257eb94e2a729c8fac8cb81921e9a375e23616ced929edffad0c3bbfdac",
+    "opening_balances": "63d9988a29260025f50d61259e355904ad30cb4ed23fbce69dfd18f1324c550b",
+    "procurement": "57df6d27bceba8948b8fb05784983714a43d9d294d0416616d171c610b94ddd3"
+  },
+  "fulfilment_events": 2590,
+  "fulfilment_events_sha256": "cc26dd5e2f48ac585fd5abecad75713af3d66036df6eeb07efacf736468fd6ad",
+  "order_status_counts": {
+    "PARTIALLY_FULFILLED": 224,
+    "FULFILLED": 723,
+    "CANCELLED": 52,
+    "CONFIRMED": 1
+  },
+  "ordered_units": 13315,
+  "fulfilled_units": 11560,
+  "cancelled_units": 617,
+  "sales_items_are_snapshots": true,
+  "inventory_movements_generated": false,
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

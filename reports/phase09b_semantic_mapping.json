@@ -1,0 +1,14 @@
+{
+  "validation_pass": true,
+  "tables": 53,
+  "columns": 1090,
+  "foreign_keys": 308,
+  "generated_columns": 54,
+  "identity_columns": 52,
+  "required_input_columns": 341,
+  "schema_sha256": "c181fc1c4d49c5891a3f45ab63429a451c51f6849b8cb04534b900fd4f55aa0e",
+  "semantic_mapping_complete": false,
+  "review_required": 543,
+  "planned": 493,
+  "structural_rules": 54
+}

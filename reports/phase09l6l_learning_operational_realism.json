@@ -1,0 +1,35 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\operational_learning_4q0ztn_i",
+  "operational_report_sha256": "e8c06139ff15ea098d20361779f43e360f15587ba5c139c61ec07b9785aaef91",
+  "table_count": 23,
+  "total_rows": 316257,
+  "movement_count": 115706,
+  "positions_checked": 1000,
+  "negative_stock_positions": 0,
+  "metrics": {
+    "fulfilment_pct": "91.0892",
+    "inventory_turnover": "4.1600",
+    "inventory_days": "87.7405",
+    "closing_inventory_days": "81.1939"
+  },
+  "target_checks": {
+    "fulfilment_pct": true,
+    "inventory_turnover": true,
+    "inventory_days": true
+  },
+  "annual_cogs_gbp": {
+    "2021": "74951.57",
+    "2022": "82790.59",
+    "2023": "89504.05",
+    "2024": "91008.55",
+    "2025": "98209.19"
+  },
+  "average_daily_inventory_gbp": "20972.38",
+  "wac_business_metrics_certified": true,
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Independent CSV WAC replay and unrounded KPI gates; daily closing average inventory, 365-day annualisation. No SQL or funding calibration."
+}

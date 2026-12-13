@@ -1,0 +1,42 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "plan_path": "data\\calibration\\development\\fx_pricing_plan_v20tj14p",
+  "results": {
+    "sales": {
+      "orders": 5000,
+      "foreign_orders": 600,
+      "foreign_items": 1800,
+      "currency_counts": {
+        "EUR": 300,
+        "USD": 300
+      },
+      "foreign_share_pct": "12.00",
+      "max_absolute_line_roundtrip_difference_gbp": "0.01"
+    },
+    "purchase": {
+      "orders": 8135,
+      "foreign_orders": 976,
+      "foreign_items": 976,
+      "currency_counts": {
+        "EUR": 488,
+        "USD": 488
+      },
+      "foreign_share_pct": "12.00",
+      "max_absolute_line_roundtrip_difference_gbp": "0.01"
+    }
+  },
+  "sha256": {
+    "sales_order_plan.csv": "9473bbc04f480e8f359cf2d26de99a6023c40df6413d8dcbc4b5aad1d8daf2ec",
+    "sales_item_plan.csv": "69fee828487b810fee9e723bd91a3050027a753f2a57f05e72ba9d7807a061e0",
+    "purchase_order_plan.csv": "c9ec064e3e3ea2e7943a1ac6914a2274b5441fbec7c8484c46e1e61f5f6d6615",
+    "purchase_item_plan.csv": "b129444d6f47a558a36728df93a940b39c11ab8aa3c71127c2f671a0e443f80f"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "calibration_applied": false,
+  "database_loaded": false,
+  "scope": "Indicative order-date pricing only; no invoice, settlement, inventory or GL changes"
+}

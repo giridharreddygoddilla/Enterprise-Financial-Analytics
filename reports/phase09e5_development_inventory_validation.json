@@ -1,0 +1,45 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "rows": {
+    "inventory_movements": 3283,
+    "inventory_balances": 195
+  },
+  "total_rows": 3478,
+  "sha256": {
+    "inventory_movements": "16d9c8c19086012f9185b4463a60630a49114a41e5e2e1f3dad1293a1ca7195c",
+    "inventory_balances": "89942051959eda0bdb548ed0e198756bdf990380b1c8e82517fb48cb7eb05dfd"
+  },
+  "upstream_manifest_sha256": {
+    "reference": "8551bd93033f02184f5e98c9384686ff9f42377e9edc8529e8964c6db033e31e",
+    "organisation": "61aed70e0d07861679f04cb48d78fb4858a4021d693d7739831aee1ffc5bf38e",
+    "commercial": "c656bcb8e0dba0572c196a10e7093e62233b22eba8e64ca46d84f5ac59046f2d",
+    "accounting_foundation": "e1443257eb94e2a729c8fac8cb81921e9a375e23616ced929edffad0c3bbfdac",
+    "opening_balances": "63d9988a29260025f50d61259e355904ad30cb4ed23fbce69dfd18f1324c550b",
+    "procurement": "57df6d27bceba8948b8fb05784983714a43d9d294d0416616d171c610b94ddd3",
+    "sales": "0c70701252323ab9cf3f766d8ab4fe4d598d446bc01137c68ff0eb461c392084"
+  },
+  "movement_counts": {
+    "OPENING_BALANCE": 150,
+    "SALES_ISSUE": 2590,
+    "PURCHASE_RECEIPT": 543
+  },
+  "inventory_reconciliation": {
+    "opening_gbp": "27692.36",
+    "receipts_gbp": "97313.15",
+    "cogs_gbp": "17668.30",
+    "closing_gbp": "107337.21",
+    "opening_units": "19299",
+    "received_units": "67855",
+    "issued_units": "11560",
+    "closing_units": "75594",
+    "value_difference_gbp": "0.00",
+    "quantity_difference": "0"
+  },
+  "inventory_accounting_events": 3133,
+  "inventory_accounting_events_sha256": "489d070af10a3eb4b02ed29b8cd83a1fe9e723094dd0cb0bc631201ccdf64d3a",
+  "supersedes_opening_inventory_files": true,
+  "inventory_balances_are_snapshots": true,
+  "database_loaded": false,
+  "semantic_mapping_complete": false
+}

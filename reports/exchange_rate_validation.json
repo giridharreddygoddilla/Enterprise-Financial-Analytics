@@ -1,0 +1,15 @@
+{
+  "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+  "attribution": "Source: ECB statistics; GBP cross rates and monthly aggregates calculated by project",
+  "sha256": "088d71d10bcc39214ff4639021061e378b80c562e96a27af96fcf076e67791a1",
+  "rate_counts": {
+    "SPOT": 6410,
+    "MONTHLY_AVERAGE": 300,
+    "MONTH_END": 300
+  },
+  "total_rates": 7010,
+  "calendar_rows": 9130,
+  "calendar_start": "2021-01-01",
+  "calendar_end": "2025-12-31",
+  "validation_pass": true
+}

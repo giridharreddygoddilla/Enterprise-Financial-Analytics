@@ -1,0 +1,17 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "canonical_manifest_sha256": "25e6d7e5eb7ef488f0a9b6ebcb9dc2f3439b25385f6321de3b76a98f13c783cf",
+  "table_count": 53,
+  "checks": {
+    "columns": 1090,
+    "constraints": 1579,
+    "triggers": 75
+  },
+  "index_count": 430,
+  "error_count": 0,
+  "errors": [],
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Read-only exact catalog comparison of contract columns, constraints and trigger declarations; index validity/readiness only. Function bodies, standalone index definition equivalence and actual trigger execution not certified."
+}

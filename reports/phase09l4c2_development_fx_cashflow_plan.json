@@ -1,0 +1,32 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "settlement_plan_path": "data\\calibration\\development\\fx_settlement_plan_m3lab0ny",
+  "plan_path": "data\\calibration\\development\\fx_cashflow_plan__jaszdnj",
+  "cashflow_counts": {
+    "customer_payment": 570,
+    "customer_refund": 15,
+    "supplier_payment": 956,
+    "supplier_refund": 21
+  },
+  "funding": {
+    "EUR": {
+      "minimum_opening_projected_foreign": "0",
+      "net_cash_foreign": "5862.53"
+    },
+    "USD": {
+      "minimum_opening_projected_foreign": "0",
+      "net_cash_foreign": "5994.69"
+    }
+  },
+  "sha256": {
+    "foreign_cashflows.csv": "5ed914918a637d7f732922f7f10fa679f2fc026ea359f48dcab35c12dcc6d11f"
+  },
+  "baseline_unchanged": true,
+  "bank_funding_final": false,
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "scope": "Full payment amounts for linked invoices and associated refunds; unlinked advances remain GBP; indicative order-rate conversion, not final invoice-line or bank valuation evidence"
+}

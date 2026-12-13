@@ -1,0 +1,54 @@
+target_table,planning_stage,source,provenance_policy,transformation_rule,fk_dependencies
+currencies,1,Project reference policy,SYNTHETIC,Six supported codes; GBP base; two decimal places,
+tax_rates,1,Project reference policy,SYNTHETIC,Effective-dated UK VAT policy; verify historical rates before generation,
+fiscal_periods,1,Project reference policy,SYNTHETIC,60 calendar months; initially OPEN,employees
+payment_methods,1,Project reference policy,SYNTHETIC,"Define cash, card and bank payment policies",
+exchange_rates,1,ECB exchange_rates.csv,PUBLIC_SOURCE derived,"Map base_currency_code, quote_currency_code, effective_date, rate_type, exchange_rate; assign stable IDs; preserve pre-period observations; budget rates later",currencies
+branches,2,Project master configuration,SYNTHETIC,Create branch codes and opening dates; managers initially null,employees
+departments,2,Project master configuration,SYNTHETIC,Branch-specific cost centres; parent before child; managers initially null,branches;departments;employees
+employees,2,Project master configuration,SYNTHETIC,Synthetic names and assignments; managers assigned after insert,branches;currencies;departments;employees
+suppliers,2,Project master configuration,SYNTHETIC,"Synthetic supplier terms, currency and lead time",currencies
+product_categories,2,Project master configuration,SYNTHETIC,Synthetic category tree and tax defaults,product_categories;tax_rates
+warehouses,2,Project master configuration,SYNTHETIC,Branch-specific storage locations; manager after employee creation,branches;employees
+accounts,2,Project master configuration,SYNTHETIC,Approved chart of accounts; parent before child; distinguish posting accounts,accounts
+expense_categories,2,Project master configuration,SYNTHETIC,Map category to expense account; parent before child,accounts;expense_categories
+bank_accounts,2,Project master configuration,SYNTHETIC,Dedicated GL account and currency; opening balance policy,accounts;branches;currencies
+fixed_asset_categories,2,Project master configuration,SYNTHETIC,Map asset and depreciation accounts; define depreciation policy,accounts;fixed_asset_categories
+customers,3,UCI retail_classified.csv + project configuration,SYNTHETIC_EXPANSION,Customer ID to synthetic customer key; anonymous sales use configured walk-in customer; never infer identity,branches;currencies;employees
+products,3,UCI retail_classified.csv + project configuration,SYNTHETIC_EXPANSION,"StockCode to SKU; resolved_description to product_name; synthetic category, cost and supplier; Price informs price distribution",currencies;product_categories;suppliers;tax_rates
+budget_versions,4,Project contracts and budgets,SYNTHETIC,Fiscal year and scenario; baseline approval policy,budget_versions;currencies;employees
+budgets,4,Project contracts and budgets,SYNTHETIC,"Version, fiscal period, account, branch and optional department; no double-counted totals",accounts;branches;budget_versions;departments;employees;fiscal_periods
+fixed_assets,4,Project contracts and budgets,SYNTHETIC,Asset master from acquisition plan; link purchase or invoice only when available,branches;currencies;departments;employees;exchange_rates;fixed_asset_categories;fixed_assets;purchase_order_items;supplier_invoice_items;suppliers;warehouses
+loans,4,Project contracts and budgets,SYNTHETIC,Fixed-rate term contracts; approved principal and dates,accounts;bank_accounts;branches;currencies
+loan_repayment_schedules,4,Project contracts and budgets,SYNTHETIC,Derive principal and interest schedule from contract; round final instalment,currencies;loans
+sales_orders,5,UCI approved sale patterns + synthetic event plan,SYNTHETIC_EXPANSION,"Invoice informs basket grouping; InvoiceDate informs seasonality; generate new dates, order IDs and branch assignments",branches;currencies;customers;employees;exchange_rates
+sales_order_items,5,UCI approved sale patterns + synthetic event plan,SYNTHETIC_EXPANSION,StockCode maps product_id; Quantity informs ordered quantity; Price informs unit_price; derive tax and discounts; fulfilment via inventory controls,products;sales_orders;tax_rates;warehouses
+purchase_orders,5,Stock replenishment plan,SYNTHETIC,"Replenishment demand, supplier lead time and approvals",branches;currencies;employees;exchange_rates;suppliers;warehouses
+purchase_order_items,5,Stock replenishment plan,SYNTHETIC,"Product demand, supplier cost and quantity; receipt via inventory controls",products;purchase_orders;tax_rates
+inventory_balances,6,Linked event engine,SYNTHETIC,Initialize zero; derive balances from movements; never independently randomize,products;warehouses
+inventory_movements,6,Linked event engine,SYNTHETIC,"Opening, receipt, issue, return and transfer in chronological order; weighted average controls",employees;inventory_movements;products;purchase_order_items;sales_order_items;warehouses
+customer_invoices,6,Linked event engine,SYNTHETIC,Generate from fulfilled sales; reconcile header and lines before posting,branches;currencies;customers;exchange_rates;sales_orders
+customer_invoice_items,6,Linked event engine,SYNTHETIC,"Map fulfilled order items; compute quantity, price, tax and discount",customer_invoices;products;sales_order_items;tax_rates
+customer_payments,6,Linked event engine,SYNTHETIC,Generate settlement events from invoice terms and customer behaviour,bank_accounts;branches;currencies;customers;exchange_rates;payment_methods
+customer_payment_allocations,6,Linked event engine,SYNTHETIC,Apply posted payments within outstanding amount; exact reversal rules,currencies;customer_invoices;customer_payment_allocations;customer_payments;customers;employees
+customer_credit_notes,6,Linked event engine,SYNTHETIC,Generate approved return or price adjustment events,branches;currencies;customer_invoices;customers;exchange_rates
+customer_credit_note_items,6,Linked event engine,SYNTHETIC,Reference original invoice items where applicable; derive credit amounts,customer_credit_notes;customer_invoice_items;products;sales_order_items;tax_rates
+customer_credit_note_allocations,6,Linked event engine,SYNTHETIC,Apply posted credits within available balance,currencies;customer_credit_note_allocations;customer_credit_notes;customer_invoices;customers;employees
+customer_refunds,6,Linked event engine,SYNTHETIC,Refund unused payment or credit; never exceed source balance,bank_accounts;branches;currencies;customer_credit_notes;customer_payments;customers;exchange_rates;payment_methods
+supplier_invoices,6,Linked event engine,SYNTHETIC,Generate from receipts or approved expenses; reconcile header and lines,branches;currencies;exchange_rates;purchase_orders;suppliers
+supplier_invoice_items,6,Linked event engine,SYNTHETIC,Map received purchase items and expense account; derive recoverable tax,accounts;products;purchase_order_items;supplier_invoices;tax_rates
+supplier_payments,6,Linked event engine,SYNTHETIC,Generate settlement from supplier terms,bank_accounts;branches;currencies;exchange_rates;payment_methods;suppliers
+supplier_payment_allocations,6,Linked event engine,SYNTHETIC,Apply posted payments within outstanding amount,currencies;employees;supplier_invoices;supplier_payment_allocations;supplier_payments;suppliers
+supplier_credit_notes,6,Linked event engine,SYNTHETIC,Generate supplier return or price adjustment events,branches;currencies;exchange_rates;supplier_invoices;suppliers
+supplier_credit_note_items,6,Linked event engine,SYNTHETIC,Reference original invoice lines; derive credit and recoverable tax,accounts;products;purchase_order_items;supplier_credit_notes;supplier_invoice_items;tax_rates
+supplier_credit_note_allocations,6,Linked event engine,SYNTHETIC,Apply posted credits within available balance,currencies;employees;supplier_credit_note_allocations;supplier_credit_notes;supplier_invoices;suppliers
+supplier_refunds,6,Linked event engine,SYNTHETIC,Refund unused supplier payment or credit,bank_accounts;branches;currencies;exchange_rates;payment_methods;supplier_credit_notes;supplier_payments;suppliers
+expenses,6,Linked event engine,SYNTHETIC,Generate approved operating expense events; avoid duplicate AP recognition,accounts;bank_accounts;branches;currencies;departments;employees;exchange_rates;expense_categories;payment_methods;suppliers;tax_rates
+bank_transactions,6,Linked event engine,SYNTHETIC,Derive cash movements from settlements and other cash events,bank_accounts;currencies;exchange_rates
+bank_transfers,6,Linked event engine,SYNTHETIC,Use atomic transfer procedure; baseline fee-free GBP,bank_accounts;bank_transactions;currencies;employees
+bank_reconciliations,6,Linked event engine,SYNTHETIC,Derive statement and ledger balances; close only when matched,bank_accounts;employees;fiscal_periods
+bank_reconciliation_items,6,Linked event engine,SYNTHETIC,Allocate bank movements to supported source events without excess,bank_reconciliations;bank_transactions;employees;journal_entry_lines
+journal_entries,6,Linked event engine,SYNTHETIC,Generate unique posting event keys; balanced journal per accounting event,currencies;employees;fiscal_periods;journal_entries
+journal_entry_lines,6,Linked event engine,SYNTHETIC,Derive debit and credit GBP lines from event accounting rules,accounts;bank_accounts;branches;currencies;customers;departments;exchange_rates;journal_entries;products;suppliers;warehouses
+fixed_asset_transactions,6,Linked event engine,SYNTHETIC,"Acquisition, depreciation and disposal events; chronological carrying value controls",branches;currencies;departments;employees;exchange_rates;fiscal_periods;fixed_asset_transactions;fixed_assets;journal_entries;supplier_invoice_items
+loan_transactions,6,Linked event engine,SYNTHETIC,"Drawdown, accrual and repayment events; principal and interest controls",bank_accounts;bank_transactions;currencies;employees;exchange_rates;fiscal_periods;journal_entries;loan_repayment_schedules;loan_transactions;loans

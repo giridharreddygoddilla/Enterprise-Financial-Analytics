@@ -1,0 +1,36 @@
+{
+  "validation_pass": true,
+  "profile": "development",
+  "workspace": "data\\calibration\\development\\capital_workspace_20261213T150723683387Z",
+  "manifest_sha256": "e56264dc9ac986c46c640d2dcd9508a407777e0a69f6de5c632ed127e36fd740",
+  "commercial_workspace": "data\\calibration\\development\\fx_commercial_workspace_atyuwp_p",
+  "subledger_workspace": "data\\calibration\\development\\fx_subledger_workspace_nksjjado",
+  "bank_workspace": "data\\calibration\\development\\fx_bank_workspace_zzhy0wq4",
+  "procurement_bridge": "data\\calibration\\development\\fx_procurement_bridge_4bvcvm9k",
+  "plan_path": "data\\calibration\\development\\fx_realised_bridge_sj2y84wq",
+  "results": {
+    "customer": {
+      "credit_note_allocation": 1,
+      "net_realised_gain_gbp": "32.08",
+      "payment_allocation": 570,
+      "refund": 15
+    },
+    "supplier": {
+      "payment_allocation": 956,
+      "net_realised_gain_gbp": "-25.00",
+      "credit_note_allocation": 9,
+      "refund": 21
+    }
+  },
+  "sha256": {
+    "customer_realised_fx.csv": "26b4be5da8a052ce6c97af865a67dc49412f0352621812f0aeefde547a1825e8",
+    "customer_open_carrying_values.csv": "08028f41bb8170bba7f63d5c40c23e2fc988320a5ebfee0dac02376cd7742da9",
+    "supplier_realised_fx.csv": "38ceee67e5e0775223d4c82075320d2f74ce68007b8cd17731e14cf777c94dfb",
+    "supplier_open_carrying_values.csv": "532dbc9bfce6c7d3250366a9e8d1dac23a360208ad8e698f64b3a12de388c11b"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "database_loaded": false,
+  "load_ready": false,
+  "scope": "Historical carrying value allocation and refund bridge; no interim revaluation, bank FX or journal posting. Do not load."
+}
