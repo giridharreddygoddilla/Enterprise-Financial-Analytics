@@ -1,4 +1,4 @@
 source_id,publisher,title,url,licence,coverage,status,role,sha256
 UCI502,UCI,Online Retail II,https://doi.org/10.24432/C5CG6D,CC BY 4.0,2009-2011,profiled_classified,retail pattern calibration,bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980
 ECB_FX,ECB,Euro foreign exchange reference rates,https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip,redistribution terms pending verification,2021-2025 plus opening observation,processed_validated,GBP cross rates and monthly aggregates,088d71d10bcc39214ff4639021061e378b80c562e96a27af96fcf076e67791a1
-SYNTHETIC,Project,Generated financial events,,project-defined,2021-2025,planned,linked financial transactions,
+SYNTHETIC,Project,Generated financial events,,project-defined,2021-2025,certified_learning,linked synthetic financial transactions,

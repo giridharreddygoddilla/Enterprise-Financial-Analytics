@@ -1,4 +1,25 @@
-# Financial data generation rules — proposed baseline
+# Financial data generation rules
+
+## Current status: Phase 2 complete
+
+The original proposed rules below are retained as design history, not a description of outstanding work. The final learning profile has been generated, calibrated, assembled, loaded and reconciled in PostgreSQL. The [certification report](../reports/phase09l9f_learning_dataset_certification.json) records the authoritative final results.
+
+- Scope: fictional UK enterprise, calendar years 2021–2025, GBP reporting, six currencies (GBP, USD, EUR, CAD, AUD, CHF).
+- Final shape: 53 tables, 1,979,306 rows, 60 months, 7,010 reference FX rates, 22,320 budget rows and 15 DRAFT versions. Planning targets are not final output counts.
+- Data generation uses staged, deterministic inputs, source provenance and hashed evidence. Retail patterns are calibrated from UCI Online Retail II; linked financial events are synthetic. Raw source data remains unchanged.
+- The completed learning dataset includes FX-aware commercial subledgers, bank integration, inventory procurement, realised FX and monthly revaluation, financial statement validation and corrected depreciation budgets. See final approval, manifest, schema, load, reconciliation and certification reports.
+- Final load compared typed source data; Stage 137 reconciled financial aggregates and controls; Stage 138 reconciled the backup snapshot, with 102,176 recorded checks and zero differences. Archive readability and table coverage passed; an independent restore has not been tested.
+- The accounting policy in [accounting_policies.md](accounting_policies.md) describes final reporting definitions and overrides historical proposals where they conflict (especially payment allocation controls, FX and draft budgets).
+- The final database is logically frozen. Use SELECT-only analysis in pgAdmin. Any loading, trigger or write experiments belong in an isolated database, and regeneration must preserve the approved evidence chain.
+- Raw data, generated CSVs, calibration workspaces and backups remain local. ECB redistribution terms are unresolved; do not publish data or backups. The Git repository contains scripts, definitions and reports, not a complete ready-to-load dataset.
+
+### Historical stage numbering
+
+After certification, the former script numbers 132b, 133 and 134 were renamed to 133, 134 and 135 respectively. Original report IDs, internal stage messages and saved SHA-256 evidence intentionally remain unchanged. Stages 136–138 retain their original filenames.
+
+---
+
+## Historical proposed baseline
 
 ## Scope and reproducibility
 Single fictional UK enterprise, calendar years 2021–2025, GBP reporting, six currencies. Use a fixed seed and stable sorted source identifiers, separate deterministic random streams per module, record generator version and input checksums. Never represent generated events as historical facts. Keep raw files unchanged. Use source_dataset and source_record_id for source-derived rows; use SYNTHETIC_EXPANSION for adapted retail patterns, SYNTHETIC for invented events. Follow actual table-specific provenance constraints; do not add columns silently.
