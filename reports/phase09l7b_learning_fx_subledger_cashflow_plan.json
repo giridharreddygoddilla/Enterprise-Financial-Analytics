@@ -1,0 +1,255 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\ageing_financial_learning_8aqew7xg",
+  "canonical_manifest_sha256": "9d74e359e93ad3411443871bfe4231da72ec4534d18b0dab8e1f4b6c407a9adf",
+  "pricing_plan_sha256": "3db87d77b4eefbe5ab652e4ccbc6a862ed00faece26ee0e15966c58ac11642a7",
+  "pricing_plan_path": "data\\calibration\\learning\\fx_learning_pricing_kqlu81fg",
+  "plan_path": "data\\calibration\\learning\\fx_learning_subledger__o3ezbw4",
+  "results": {
+    "customer": {
+      "foreign_invoices": 2845,
+      "plan_counts": {
+        "customer_payment_allocation": 2853,
+        "customer_refund": 111,
+        "customer_credit_note": 153,
+        "customer_credit_note_unused": 153,
+        "customer_payment": 2853,
+        "customer_payment_unused": 2853,
+        "customer_invoice_outstanding": 2845
+      },
+      "cash_counts": {
+        "customer_refund": 111,
+        "customer_payment": 2853
+      },
+      "closing_invoice_balance_by_currency": {
+        "EUR": "701.68",
+        "USD": "1050.47"
+      },
+      "payment_credit_rounding_adjustments": {
+        "credit_note": 27,
+        "payment": 5
+      },
+      "maximum_source_rounding_adjustment_foreign": "0.01",
+      "standalone_unallocated_payments_preserved_gbp": 6,
+      "zero_cash_records_removed": 0,
+      "settlement_status_preserved": true,
+      "chronological_capacity_pass": true
+    },
+    "supplier": {
+      "foreign_invoices": 5394,
+      "plan_counts": {
+        "supplier_payment_allocation": 5464,
+        "supplier_credit_note_allocation": 7,
+        "supplier_refund": 164,
+        "supplier_credit_note": 253,
+        "supplier_credit_note_unused": 253,
+        "supplier_payment": 5464,
+        "supplier_payment_unused": 5464,
+        "supplier_invoice_outstanding": 5394
+      },
+      "cash_counts": {
+        "supplier_refund": 164,
+        "supplier_payment": 5464
+      },
+      "closing_invoice_balance_by_currency": {
+        "USD": "1373.73",
+        "EUR": "1266.15"
+      },
+      "payment_credit_rounding_adjustments": {
+        "credit_note": 34,
+        "payment": 53
+      },
+      "maximum_source_rounding_adjustment_foreign": "0.01",
+      "standalone_unallocated_payments_preserved_gbp": 98,
+      "zero_cash_records_removed": 0,
+      "settlement_status_preserved": true,
+      "chronological_capacity_pass": true
+    }
+  },
+  "cashflow_counts": {
+    "customer_refund": 111,
+    "customer_payment": 2853,
+    "supplier_refund": 164,
+    "supplier_payment": 5464
+  },
+  "matched_cashflows": 8592,
+  "gbp_accounts": {
+    "1": {
+      "opening_gbp": "12900",
+      "baseline_minimum_gbp": "5178.78",
+      "projected_minimum_gbp": "3877.31",
+      "projected_closing_gbp": "9617.93",
+      "additional_opening_gbp": "1300",
+      "conservative_minimum_gbp": "3753.65",
+      "adjusted_minimum_gbp": "5053.65",
+      "proposed_opening_gbp": "14200",
+      "proposed_closing_gbp": "10917.93"
+    },
+    "2": {
+      "opening_gbp": "5200",
+      "baseline_minimum_gbp": "5019.15",
+      "projected_minimum_gbp": "4836.28",
+      "projected_closing_gbp": "16903.66",
+      "additional_opening_gbp": "200",
+      "conservative_minimum_gbp": "4806.81",
+      "adjusted_minimum_gbp": "5006.81",
+      "proposed_opening_gbp": "5400",
+      "proposed_closing_gbp": "17103.66"
+    },
+    "3": {
+      "opening_gbp": "6200",
+      "baseline_minimum_gbp": "5046.15",
+      "projected_minimum_gbp": "3904.97",
+      "projected_closing_gbp": "11489.91",
+      "additional_opening_gbp": "1200",
+      "conservative_minimum_gbp": "3864.76",
+      "adjusted_minimum_gbp": "5064.76",
+      "proposed_opening_gbp": "7400",
+      "proposed_closing_gbp": "12689.91"
+    },
+    "4": {
+      "opening_gbp": "6100",
+      "baseline_minimum_gbp": "6100",
+      "projected_minimum_gbp": "4600.78",
+      "projected_closing_gbp": "9092.84",
+      "additional_opening_gbp": "500",
+      "conservative_minimum_gbp": "4596.00",
+      "adjusted_minimum_gbp": "5096.00",
+      "proposed_opening_gbp": "6600",
+      "proposed_closing_gbp": "9592.84"
+    },
+    "5": {
+      "opening_gbp": "10200",
+      "baseline_minimum_gbp": "6670.55",
+      "projected_minimum_gbp": "3726.98",
+      "projected_closing_gbp": "3726.98",
+      "additional_opening_gbp": "1300",
+      "conservative_minimum_gbp": "3710.24",
+      "adjusted_minimum_gbp": "5010.24",
+      "proposed_opening_gbp": "11500",
+      "proposed_closing_gbp": "5026.98"
+    },
+    "6": {
+      "opening_gbp": "9500",
+      "baseline_minimum_gbp": "7161.22",
+      "projected_minimum_gbp": "4969.58",
+      "projected_closing_gbp": "6322.13",
+      "additional_opening_gbp": "200",
+      "conservative_minimum_gbp": "4850.01",
+      "adjusted_minimum_gbp": "5050.01",
+      "proposed_opening_gbp": "9700",
+      "proposed_closing_gbp": "6522.13"
+    },
+    "7": {
+      "opening_gbp": "6900",
+      "baseline_minimum_gbp": "6900",
+      "projected_minimum_gbp": "4486.82",
+      "projected_closing_gbp": "9330.47",
+      "additional_opening_gbp": "600",
+      "conservative_minimum_gbp": "4482.39",
+      "adjusted_minimum_gbp": "5082.39",
+      "proposed_opening_gbp": "7500",
+      "proposed_closing_gbp": "9930.47"
+    },
+    "8": {
+      "opening_gbp": "5200",
+      "baseline_minimum_gbp": "5200",
+      "projected_minimum_gbp": "5200",
+      "projected_closing_gbp": "15747.95",
+      "additional_opening_gbp": "0",
+      "conservative_minimum_gbp": "5200",
+      "adjusted_minimum_gbp": "5200",
+      "proposed_opening_gbp": "5200",
+      "proposed_closing_gbp": "15747.95"
+    },
+    "9": {
+      "opening_gbp": "10800",
+      "baseline_minimum_gbp": "5537.31",
+      "projected_minimum_gbp": "4677.67",
+      "projected_closing_gbp": "8892.38",
+      "additional_opening_gbp": "500",
+      "conservative_minimum_gbp": "4560.14",
+      "adjusted_minimum_gbp": "5060.14",
+      "proposed_opening_gbp": "11300",
+      "proposed_closing_gbp": "9392.38"
+    },
+    "10": {
+      "opening_gbp": "8500",
+      "baseline_minimum_gbp": "5054.16",
+      "projected_minimum_gbp": "4019.36",
+      "projected_closing_gbp": "4049.14",
+      "additional_opening_gbp": "1100",
+      "conservative_minimum_gbp": "3958.97",
+      "adjusted_minimum_gbp": "5058.97",
+      "proposed_opening_gbp": "9600",
+      "proposed_closing_gbp": "5149.14"
+    },
+    "11": {
+      "opening_gbp": "6200",
+      "baseline_minimum_gbp": "6200",
+      "projected_minimum_gbp": "5501.26",
+      "projected_closing_gbp": "13320.40",
+      "additional_opening_gbp": "0",
+      "conservative_minimum_gbp": "5495.63",
+      "adjusted_minimum_gbp": "5495.63",
+      "proposed_opening_gbp": "6200",
+      "proposed_closing_gbp": "13320.40"
+    },
+    "12": {
+      "opening_gbp": "5500",
+      "baseline_minimum_gbp": "5470.40",
+      "projected_minimum_gbp": "5470.40",
+      "projected_closing_gbp": "9580.88",
+      "additional_opening_gbp": "0",
+      "conservative_minimum_gbp": "5470.40",
+      "adjusted_minimum_gbp": "5470.40",
+      "proposed_opening_gbp": "5500",
+      "proposed_closing_gbp": "9580.88"
+    }
+  },
+  "foreign_accounts": {
+    "EUR": {
+      "minimum_opening_foreign": "0",
+      "net_cash_foreign": "24833.97",
+      "conservative_minimum_unfunded": "0",
+      "proposed_opening_foreign": "0",
+      "opening_rate_date": "2020-12-31",
+      "opening_rate_id": "4",
+      "opening_rate_to_gbp": "0.89903000",
+      "proposed_opening_gbp": "0.00",
+      "adjusted_minimum_foreign": "0",
+      "proposed_closing_foreign": "24833.97"
+    },
+    "USD": {
+      "minimum_opening_foreign": "0",
+      "net_cash_foreign": "25888.29",
+      "conservative_minimum_unfunded": "0",
+      "proposed_opening_foreign": "0",
+      "opening_rate_date": "2020-12-31",
+      "opening_rate_id": "5",
+      "opening_rate_to_gbp": "0.73264608",
+      "proposed_opening_gbp": "0.00",
+      "adjusted_minimum_foreign": "0",
+      "proposed_closing_foreign": "25888.29"
+    }
+  },
+  "additional_gbp_bank_opening_funding": "6900",
+  "proposed_foreign_opening_funding_gbp": "0.00",
+  "projected_reserve_pass": true,
+  "sha256": {
+    "customer_subledger_plan.csv": "58d9edff5437f51b8b70f46808ca319bcbc60156294f575f32d812d404d9cb03",
+    "supplier_subledger_plan.csv": "ce21e47c0042424779b387dfe131fbb113a79ddcec7eea02b5806d91530a3961",
+    "foreign_cashflows.csv": "026c2c6c33024b9bcddba64b9ae54f43a0695fb4ffe6cacd62dc264c899fccc0",
+    "rerouted_cashflows.csv": "51c1a00f832b562ffdf72e6cce3c505b5cb14628b7285a9e013c7acf9dff7e72"
+  },
+  "baseline_unchanged": true,
+  "exact_fx_subledger_plan_complete": true,
+  "bank_funding_final": false,
+  "fx_integration_complete": false,
+  "ageing_realism_approved": false,
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Exact candidate EUR/USD source/application/refund amounts with preserved document IDs, historical cash rates, tax-consistent credit line capacities and conservative daily funding projection. Unlinked advances remain GBP; native foreign opening reserve proposed at zero minimum, GBP reserve at 5000. No GL, materialised bank or SQL changes."
+}

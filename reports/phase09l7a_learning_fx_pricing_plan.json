@@ -1,0 +1,140 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\ageing_financial_learning_8aqew7xg",
+  "gbp_baseline_sha256": "de45d4bcc71dfa03ffbcb962c38d566d9e2346bd7a091874f413efef3110e94f",
+  "canonical_manifest_sha256": "9d74e359e93ad3411443871bfe4231da72ec4534d18b0dab8e1f4b6c407a9adf",
+  "configuration_sha256": "24adf99f23e03b5d2fbb537073394c494404e19b231bb0e0935eebaf9b53e32e",
+  "plan_path": "data\\calibration\\learning\\fx_learning_pricing_kqlu81fg",
+  "source_tables_verified": 53,
+  "source_total_rows": 1894643,
+  "proposed_foreign_order_share_pct": 12,
+  "foreign_order_target_range_pct": [
+    10,
+    15
+  ],
+  "rate_coverage": {
+    "EUR": {
+      "dates_covered": 1826,
+      "spot_rates": 1282,
+      "max_rate_age_days": 4,
+      "days_using_previous_rate": 545
+    },
+    "USD": {
+      "dates_covered": 1826,
+      "spot_rates": 1282,
+      "max_rate_age_days": 4,
+      "days_using_previous_rate": 545
+    }
+  },
+  "baseline_currency_counts": {
+    "sales_orders": {
+      "GBP": 25000
+    },
+    "purchase_orders": {
+      "GBP": 45491
+    },
+    "customer_invoices": {
+      "GBP": 23762
+    },
+    "supplier_invoices": {
+      "GBP": 44964
+    },
+    "customer_payments": {
+      "GBP": 23796
+    },
+    "supplier_payments": {
+      "GBP": 45456
+    },
+    "customer_credit_notes": {
+      "GBP": 1161
+    },
+    "supplier_credit_notes": {
+      "GBP": 2161
+    },
+    "customer_refunds": {
+      "GBP": 800
+    },
+    "supplier_refunds": {
+      "GBP": 1548
+    },
+    "bank_accounts": {
+      "GBP": 12
+    },
+    "bank_transactions": {
+      "GBP": 72919
+    }
+  },
+  "order_results": {
+    "sales": {
+      "orders": 25000,
+      "foreign_orders": 3000,
+      "foreign_items": 9000,
+      "foreign_share_pct": "12.0000",
+      "currency_counts": {
+        "EUR": 1500,
+        "USD": 1500
+      },
+      "maximum_line_net_roundtrip_difference_gbp": "0.01"
+    },
+    "purchase": {
+      "orders": 45491,
+      "foreign_orders": 5459,
+      "foreign_items": 5459,
+      "foreign_share_pct": "12.0002",
+      "currency_counts": {
+        "EUR": 2730,
+        "USD": 2729
+      },
+      "maximum_line_net_roundtrip_difference_gbp": "0.01"
+    }
+  },
+  "invoice_results": {
+    "customer": {
+      "invoices": 23762,
+      "foreign_invoices": 2845,
+      "foreign_items": 8296,
+      "currency_counts": {
+        "EUR": 1427,
+        "USD": 1418
+      },
+      "original_net_gbp": "83752.18",
+      "repriced_net_gbp": "83751.86",
+      "net_change_gbp": "-0.32",
+      "total_recognised_gbp": "100502.53",
+      "tax_recognised_gbp": "16750.67"
+    },
+    "supplier": {
+      "invoices": 44964,
+      "foreign_invoices": 5394,
+      "foreign_items": 5394,
+      "currency_counts": {
+        "USD": 2694,
+        "EUR": 2700
+      },
+      "original_net_gbp": "49769.92",
+      "repriced_net_gbp": "49767.01",
+      "net_change_gbp": "-2.91",
+      "total_recognised_gbp": "59720.58",
+      "tax_recognised_gbp": "9953.57"
+    }
+  },
+  "sha256": {
+    "sales_order_plan.csv": "fa9c157b23943ab9dad0a078a836c58082a2927c0409ed6b8b36e3c649ea7b0c",
+    "sales_item_plan.csv": "35fb70f7688a64a0348f2d0a8829fba7ffb2d23ccb5f8d7d3daec32b5fe652a7",
+    "customer_invoice_plan.csv": "b8f9bf2928e7637640001c5481494017a7949a496cded4cfca715e119242fc40",
+    "customer_invoice_item_plan.csv": "ca0b25658ad40090598621ca73ed12d72367b4efbd219f5eedf318d506bfd22b",
+    "purchase_order_plan.csv": "8259ff30886d870ade64835af30fdeb143c36c0071a8544ef41e067c2c0b0290",
+    "purchase_item_plan.csv": "af217441e496b64489c0bd565e022b7b6d762ff463de248b6016da32f1e488bd",
+    "supplier_invoice_plan.csv": "4b9d0979a8d661a5e1e07cab3bde11f88f07b6fdd6d99d436eb4e683926b11c3",
+    "supplier_invoice_item_plan.csv": "a0accafa88064e36aca73655dc4f5be830ec5c60ca7b584067195e8260374d38"
+  },
+  "baseline_unchanged": true,
+  "fx_pricing_plan_complete": true,
+  "fx_integration_complete": false,
+  "ageing_realism_approved": false,
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "EUR/USD deterministic order assignment and exact line/header invoice repricing; 12% default selected within the original 10\u201315% order target. Historical SPOT rates only, latest available on or before event date, max age four days. No settlement, credit/refund, inventory, banking or GL conversion applied."
+}

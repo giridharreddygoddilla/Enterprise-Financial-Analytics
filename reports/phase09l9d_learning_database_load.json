@@ -1,0 +1,751 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "database": "finance_analytics_learning",
+  "canonical_manifest_sha256": "469e459cc68986fecb5f78f57093a531dd99d9318df642b2a385fb3f894d10af",
+  "structural_validation_sha256": "4f46c13dfe985ddf0d234bc4f4a11e867a134da2df4878f5d3f8a103ef7ab99a",
+  "business_approval_sha256": "8c1b0a218cdddbe084b099bb1aa57ba6d2c2d51cb1202a0e5add26fb22cd945c",
+  "schema_sha256": "c181fc1c4d49c5891a3f45ab63429a451c51f6849b8cb04534b900fd4f55aa0e",
+  "table_count": 53,
+  "total_rows": 1979306,
+  "loaded_rows": 1979306,
+  "core_row_counts": {
+    "suppliers": 30,
+    "loans": 4,
+    "fixed_assets": 60,
+    "products": 250,
+    "warehouses": 4,
+    "branches": 4,
+    "employees": 48,
+    "accounts": 69,
+    "bank_accounts": 14,
+    "budget_versions": 15,
+    "loan_transactions": 385,
+    "tax_rates": 4,
+    "fixed_asset_categories": 5,
+    "expense_categories": 12,
+    "departments": 12,
+    "bank_transfers": 20,
+    "payment_methods": 4,
+    "product_categories": 10,
+    "supplier_credit_note_allocations": 70,
+    "customer_credit_note_allocations": 10,
+    "currencies": 6,
+    "loan_repayment_schedules": 180,
+    "fiscal_periods": 60,
+    "customer_credit_note_items": 1161,
+    "customers": 1000,
+    "expenses": 1000,
+    "fixed_asset_transactions": 1729,
+    "customer_refunds": 800,
+    "supplier_credit_note_items": 2161,
+    "customer_credit_notes": 1161,
+    "supplier_refunds": 1548,
+    "bank_reconciliations": 840,
+    "exchange_rates": 7010,
+    "supplier_credit_notes": 2161,
+    "customer_payment_allocations": 23790,
+    "budgets": 22320,
+    "sales_orders": 25000,
+    "supplier_payment_allocations": 45358,
+    "customer_payments": 23796,
+    "supplier_invoice_items": 44964,
+    "customer_invoices": 23762,
+    "purchase_orders": 45491,
+    "customer_invoice_items": 69215,
+    "bank_reconciliation_items": 72919,
+    "supplier_payments": 45456,
+    "purchase_order_items": 45491,
+    "supplier_invoices": 44964,
+    "bank_transactions": 72919,
+    "inventory_balances": 1000,
+    "journal_entry_lines": 801828,
+    "sales_order_items": 75000,
+    "inventory_movements": 115706,
+    "journal_entries": 358480
+  },
+  "loaded_tables": [
+    "currencies",
+    "payment_methods",
+    "tax_rates",
+    "exchange_rates",
+    "suppliers",
+    "accounts",
+    "branches",
+    "departments",
+    "employees",
+    "fiscal_periods",
+    "product_categories",
+    "products",
+    "warehouses",
+    "expense_categories",
+    "fixed_asset_categories",
+    "bank_accounts",
+    "customers",
+    "purchase_orders",
+    "sales_orders",
+    "purchase_order_items",
+    "sales_order_items",
+    "inventory_balances",
+    "inventory_movements",
+    "customer_invoices",
+    "customer_invoice_items",
+    "customer_payments",
+    "customer_credit_notes",
+    "customer_credit_note_items",
+    "customer_payment_allocations",
+    "customer_credit_note_allocations",
+    "customer_refunds",
+    "supplier_invoices",
+    "supplier_invoice_items",
+    "supplier_payments",
+    "supplier_credit_notes",
+    "supplier_credit_note_items",
+    "supplier_payment_allocations",
+    "supplier_credit_note_allocations",
+    "supplier_refunds",
+    "expenses",
+    "bank_transactions",
+    "bank_transfers",
+    "fixed_assets",
+    "loans",
+    "loan_repayment_schedules",
+    "fixed_asset_transactions",
+    "loan_transactions",
+    "journal_entries",
+    "journal_entry_lines",
+    "bank_reconciliations",
+    "bank_reconciliation_items",
+    "budget_versions",
+    "budgets"
+  ],
+  "source_value_comparison_tables": [
+    "currencies",
+    "payment_methods",
+    "tax_rates",
+    "exchange_rates",
+    "suppliers",
+    "accounts",
+    "branches",
+    "departments",
+    "employees",
+    "fiscal_periods",
+    "product_categories",
+    "products",
+    "warehouses",
+    "expense_categories",
+    "fixed_asset_categories",
+    "bank_accounts",
+    "customers",
+    "purchase_orders",
+    "sales_orders",
+    "purchase_order_items",
+    "sales_order_items",
+    "inventory_balances",
+    "inventory_movements",
+    "customer_invoices",
+    "customer_invoice_items",
+    "customer_payments",
+    "customer_credit_notes",
+    "customer_credit_note_items",
+    "customer_payment_allocations",
+    "customer_credit_note_allocations",
+    "customer_refunds",
+    "supplier_invoices",
+    "supplier_invoice_items",
+    "supplier_payments",
+    "supplier_credit_notes",
+    "supplier_credit_note_items",
+    "supplier_payment_allocations",
+    "supplier_credit_note_allocations",
+    "supplier_refunds",
+    "expenses",
+    "bank_transactions",
+    "bank_transfers",
+    "fixed_assets",
+    "loans",
+    "loan_repayment_schedules",
+    "fixed_asset_transactions",
+    "loan_transactions",
+    "journal_entries",
+    "journal_entry_lines",
+    "bank_reconciliations",
+    "bank_reconciliation_items",
+    "budget_versions",
+    "budgets"
+  ],
+  "catalog_checks": {
+    "columns": 1090,
+    "constraints": 1579,
+    "triggers": 75
+  },
+  "loader_revision": 3,
+  "equivalent_check_array_cast_rewrites": [
+    "accounts.constraints.accounts_account_type_check.definition",
+    "accounts.constraints.accounts_check.definition",
+    "accounts.constraints.accounts_financial_statement_check.definition",
+    "accounts.constraints.accounts_normal_balance_check.definition",
+    "bank_reconciliation_items.constraints.bank_reconciliation_items_item_type_check.definition",
+    "bank_reconciliation_items.constraints.bank_reconciliation_items_matching_status_check.definition",
+    "bank_reconciliations.constraints.bank_reconciliations_check3.definition",
+    "bank_reconciliations.constraints.bank_reconciliations_reconciliation_status_check.definition",
+    "bank_transactions.constraints.bank_transactions_data_origin_check.definition",
+    "bank_transfers.constraints.bank_transfers_check3.definition",
+    "bank_transfers.constraints.bank_transfers_check4.definition",
+    "bank_transfers.constraints.bank_transfers_transfer_status_check.definition",
+    "branches.constraints.chk_branches_status.definition",
+    "branches.constraints.chk_branches_type.definition",
+    "budget_versions.constraints.budget_versions_budget_status_check.definition",
+    "budget_versions.constraints.budget_versions_budget_type_check.definition",
+    "budget_versions.constraints.budget_versions_scenario_type_check.definition",
+    "customer_credit_note_allocations.constraints.chk_customer_credit_note_allocations_type.definition",
+    "customer_credit_note_items.constraints.chk_customer_credit_note_items_reason.definition",
+    "customer_credit_notes.constraints.chk_customer_credit_notes_origin.definition",
+    "customer_credit_notes.constraints.chk_customer_credit_notes_status.definition",
+    "customer_invoices.constraints.chk_customer_invoices_origin.definition",
+    "customer_invoices.constraints.chk_customer_invoices_status.definition",
+    "customer_payment_allocations.constraints.chk_customer_payment_allocations_type.definition",
+    "customer_payments.constraints.chk_customer_payments_origin.definition",
+    "customer_payments.constraints.chk_customer_payments_status.definition",
+    "customer_refunds.constraints.chk_customer_refunds_origin.definition",
+    "customer_refunds.constraints.chk_customer_refunds_status.definition",
+    "customers.constraints.chk_customers_credit_risk.definition",
+    "customers.constraints.chk_customers_origin.definition",
+    "customers.constraints.chk_customers_status.definition",
+    "customers.constraints.chk_customers_type.definition",
+    "departments.constraints.chk_departments_type.definition",
+    "employees.constraints.chk_employees_employment_type.definition",
+    "employees.constraints.chk_employees_status.definition",
+    "exchange_rates.constraints.chk_exchange_rates_type.definition",
+    "expense_categories.constraints.expense_categories_cost_behaviour_check.definition",
+    "expenses.constraints.expenses_check4.definition",
+    "expenses.constraints.expenses_data_origin_check.definition",
+    "expenses.constraints.expenses_expense_status_check.definition",
+    "fiscal_periods.constraints.chk_fiscal_periods_closure.definition",
+    "fiscal_periods.constraints.chk_fiscal_periods_status.definition",
+    "fixed_asset_categories.constraints.fixed_asset_categories_default_depreciation_method_check.definition",
+    "fixed_asset_transactions.constraints.fixed_asset_transactions_check1.definition",
+    "fixed_asset_transactions.constraints.fixed_asset_transactions_check3.definition",
+    "fixed_asset_transactions.constraints.fixed_asset_transactions_check6.definition",
+    "fixed_asset_transactions.constraints.fixed_asset_transactions_check7.definition",
+    "fixed_asset_transactions.constraints.fixed_asset_transactions_data_origin_check.definition",
+    "fixed_asset_transactions.constraints.fixed_asset_transactions_transaction_status_check.definition",
+    "fixed_asset_transactions.constraints.fixed_asset_transactions_transaction_type_check.definition",
+    "fixed_assets.constraints.fixed_assets_asset_status_check.definition",
+    "fixed_assets.constraints.fixed_assets_check4.definition",
+    "fixed_assets.constraints.fixed_assets_check5.definition",
+    "fixed_assets.constraints.fixed_assets_data_origin_check.definition",
+    "fixed_assets.constraints.fixed_assets_depreciation_method_check.definition",
+    "inventory_movements.constraints.chk_inventory_movements_direction.definition",
+    "inventory_movements.constraints.chk_inventory_movements_origin.definition",
+    "inventory_movements.constraints.chk_inventory_movements_purchase_reference.definition",
+    "inventory_movements.constraints.chk_inventory_movements_reason.definition",
+    "inventory_movements.constraints.chk_inventory_movements_sales_reference.definition",
+    "inventory_movements.constraints.chk_inventory_movements_transfer.definition",
+    "inventory_movements.constraints.chk_inventory_movements_type.definition",
+    "journal_entries.constraints.journal_entries_check3.definition",
+    "journal_entries.constraints.journal_entries_journal_status_check.definition",
+    "loan_repayment_schedules.constraints.loan_repayment_schedules_schedule_status_check.definition",
+    "loan_transactions.constraints.loan_transactions_check1.definition",
+    "loan_transactions.constraints.loan_transactions_data_origin_check.definition",
+    "loan_transactions.constraints.loan_transactions_transaction_status_check.definition",
+    "loan_transactions.constraints.loan_transactions_transaction_type_check.definition",
+    "loans.constraints.loans_data_origin_check.definition",
+    "loans.constraints.loans_loan_status_check.definition",
+    "loans.constraints.loans_repayment_frequency_check.definition",
+    "loans.constraints.loans_repayment_method_check.definition",
+    "payment_methods.constraints.chk_payment_methods_category.definition",
+    "products.constraints.chk_products_origin.definition",
+    "products.constraints.chk_products_status.definition",
+    "products.constraints.chk_products_unit_of_measure.definition",
+    "purchase_order_items.constraints.chk_purchase_order_items_type.definition",
+    "purchase_orders.constraints.chk_purchase_orders_approval_status.definition",
+    "purchase_orders.constraints.chk_purchase_orders_origin.definition",
+    "purchase_orders.constraints.chk_purchase_orders_status.definition",
+    "purchase_orders.constraints.chk_purchase_orders_type.definition",
+    "sales_orders.constraints.chk_sales_orders_channel.definition",
+    "sales_orders.constraints.chk_sales_orders_origin.definition",
+    "sales_orders.constraints.chk_sales_orders_status.definition",
+    "sales_orders.constraints.chk_sales_orders_type.definition",
+    "supplier_credit_note_allocations.constraints.chk_supplier_credit_note_allocations_type.definition",
+    "supplier_credit_note_items.constraints.chk_supplier_credit_note_items_reason.definition",
+    "supplier_credit_notes.constraints.chk_supplier_credit_notes_origin.definition",
+    "supplier_credit_notes.constraints.chk_supplier_credit_notes_status.definition",
+    "supplier_invoices.constraints.chk_supplier_invoices_origin.definition",
+    "supplier_invoices.constraints.chk_supplier_invoices_status.definition",
+    "supplier_payment_allocations.constraints.chk_supplier_payment_allocations_type.definition",
+    "supplier_payments.constraints.chk_supplier_payments_origin.definition",
+    "supplier_payments.constraints.chk_supplier_payments_status.definition",
+    "supplier_refunds.constraints.chk_supplier_refunds_origin.definition",
+    "supplier_refunds.constraints.chk_supplier_refunds_status.definition",
+    "suppliers.constraints.chk_suppliers_origin.definition",
+    "suppliers.constraints.chk_suppliers_risk.definition",
+    "suppliers.constraints.chk_suppliers_status.definition",
+    "suppliers.constraints.chk_suppliers_type.definition",
+    "tax_rates.constraints.chk_tax_rates_treatment.definition",
+    "tax_rates.constraints.chk_tax_rates_type.definition",
+    "tax_rates.constraints.chk_tax_rates_zero_treatment.definition",
+    "warehouses.constraints.chk_warehouses_status.definition",
+    "warehouses.constraints.chk_warehouses_type.definition"
+  ],
+  "equivalent_catalog_rewrites": [
+    {
+      "path": "accounts.constraints.accounts_account_type_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "accounts.constraints.accounts_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "accounts.constraints.accounts_financial_statement_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "accounts.constraints.accounts_normal_balance_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "bank_reconciliation_items.constraints.bank_reconciliation_items_item_type_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "bank_reconciliation_items.constraints.bank_reconciliation_items_matching_status_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "bank_reconciliations.constraints.bank_reconciliations_check3.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "bank_reconciliations.constraints.bank_reconciliations_reconciliation_status_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "bank_transactions.constraints.bank_transactions_data_origin_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "bank_transfers.constraints.bank_transfers_check3.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "bank_transfers.constraints.bank_transfers_check4.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "bank_transfers.constraints.bank_transfers_transfer_status_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "branches.constraints.chk_branches_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "branches.constraints.chk_branches_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "budget_versions.constraints.budget_versions_budget_status_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "budget_versions.constraints.budget_versions_budget_type_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "budget_versions.constraints.budget_versions_scenario_type_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customer_credit_note_allocations.constraints.chk_customer_credit_note_allocations_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customer_credit_note_items.constraints.chk_customer_credit_note_items_reason.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customer_credit_note_items.constraints.chk_customer_credit_note_items_tax.definition",
+      "category": "tax_and_associativity"
+    },
+    {
+      "path": "customer_credit_notes.constraints.chk_customer_credit_notes_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customer_credit_notes.constraints.chk_customer_credit_notes_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customer_invoice_items.constraints.chk_customer_invoice_items_tax.definition",
+      "category": "tax_and_associativity"
+    },
+    {
+      "path": "customer_invoices.constraints.chk_customer_invoices_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customer_invoices.constraints.chk_customer_invoices_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customer_payment_allocations.constraints.chk_customer_payment_allocations_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customer_payments.constraints.chk_customer_payments_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customer_payments.constraints.chk_customer_payments_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customer_refunds.constraints.chk_customer_refunds_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customer_refunds.constraints.chk_customer_refunds_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customers.constraints.chk_customers_credit_risk.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customers.constraints.chk_customers_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customers.constraints.chk_customers_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "customers.constraints.chk_customers_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "departments.constraints.chk_departments_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "employees.constraints.chk_employees_employment_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "employees.constraints.chk_employees_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "exchange_rates.constraints.chk_exchange_rates_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "expense_categories.constraints.expense_categories_cost_behaviour_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "expenses.constraints.expenses_check4.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "expenses.constraints.expenses_data_origin_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "expenses.constraints.expenses_expense_status_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fiscal_periods.constraints.chk_fiscal_periods_closure.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fiscal_periods.constraints.chk_fiscal_periods_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_asset_categories.constraints.fixed_asset_categories_default_depreciation_method_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_asset_transactions.constraints.fixed_asset_transactions_check1.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_asset_transactions.constraints.fixed_asset_transactions_check3.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_asset_transactions.constraints.fixed_asset_transactions_check6.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_asset_transactions.constraints.fixed_asset_transactions_check7.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_asset_transactions.constraints.fixed_asset_transactions_data_origin_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_asset_transactions.constraints.fixed_asset_transactions_transaction_status_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_asset_transactions.constraints.fixed_asset_transactions_transaction_type_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_assets.constraints.fixed_assets_asset_status_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_assets.constraints.fixed_assets_check4.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_assets.constraints.fixed_assets_check5.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_assets.constraints.fixed_assets_data_origin_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "fixed_assets.constraints.fixed_assets_depreciation_method_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "inventory_movements.constraints.chk_inventory_movements_direction.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "inventory_movements.constraints.chk_inventory_movements_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "inventory_movements.constraints.chk_inventory_movements_purchase_reference.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "inventory_movements.constraints.chk_inventory_movements_reason.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "inventory_movements.constraints.chk_inventory_movements_sales_reference.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "inventory_movements.constraints.chk_inventory_movements_transfer.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "inventory_movements.constraints.chk_inventory_movements_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "inventory_movements.triggers.trg_inv_prepare_movement.definition",
+      "category": "trigger_literal_array_cast"
+    },
+    {
+      "path": "inventory_movements.triggers.trg_inv_transfer_pair.definition",
+      "category": "trigger_literal_array_cast"
+    },
+    {
+      "path": "journal_entries.constraints.journal_entries_check3.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "journal_entries.constraints.journal_entries_journal_status_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "loan_repayment_schedules.constraints.loan_repayment_schedules_schedule_status_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "loan_transactions.constraints.loan_transactions_check1.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "loan_transactions.constraints.loan_transactions_data_origin_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "loan_transactions.constraints.loan_transactions_transaction_status_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "loan_transactions.constraints.loan_transactions_transaction_type_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "loans.constraints.loans_data_origin_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "loans.constraints.loans_loan_status_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "loans.constraints.loans_repayment_frequency_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "loans.constraints.loans_repayment_method_check.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "payment_methods.constraints.chk_payment_methods_category.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "products.constraints.chk_products_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "products.constraints.chk_products_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "products.constraints.chk_products_unit_of_measure.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "purchase_order_items.constraints.chk_purchase_order_items_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "purchase_orders.constraints.chk_purchase_orders_approval_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "purchase_orders.constraints.chk_purchase_orders_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "purchase_orders.constraints.chk_purchase_orders_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "purchase_orders.constraints.chk_purchase_orders_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "sales_orders.constraints.chk_sales_orders_channel.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "sales_orders.constraints.chk_sales_orders_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "sales_orders.constraints.chk_sales_orders_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "sales_orders.constraints.chk_sales_orders_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "supplier_credit_note_allocations.constraints.chk_supplier_credit_note_allocations_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "supplier_credit_note_items.constraints.chk_supplier_credit_note_items_reason.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "supplier_credit_note_items.constraints.chk_supplier_credit_note_items_tax.definition",
+      "category": "tax_and_associativity"
+    },
+    {
+      "path": "supplier_credit_notes.constraints.chk_supplier_credit_notes_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "supplier_credit_notes.constraints.chk_supplier_credit_notes_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "supplier_invoice_items.constraints.chk_supplier_invoice_items_tax.definition",
+      "category": "tax_and_associativity"
+    },
+    {
+      "path": "supplier_invoices.constraints.chk_supplier_invoices_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "supplier_invoices.constraints.chk_supplier_invoices_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "supplier_payment_allocations.constraints.chk_supplier_payment_allocations_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "supplier_payments.constraints.chk_supplier_payments_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "supplier_payments.constraints.chk_supplier_payments_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "supplier_refunds.constraints.chk_supplier_refunds_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "supplier_refunds.constraints.chk_supplier_refunds_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "suppliers.constraints.chk_suppliers_origin.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "suppliers.constraints.chk_suppliers_risk.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "suppliers.constraints.chk_suppliers_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "suppliers.constraints.chk_suppliers_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "tax_rates.constraints.chk_tax_rates_treatment.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "tax_rates.constraints.chk_tax_rates_type.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "tax_rates.constraints.chk_tax_rates_zero_treatment.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "warehouses.constraints.chk_warehouses_status.definition",
+      "category": "check_literal_array_cast"
+    },
+    {
+      "path": "warehouses.constraints.chk_warehouses_type.definition",
+      "category": "check_literal_array_cast"
+    }
+  ],
+  "unresolved_catalog_differences": 0,
+  "transaction_committed": true,
+  "database_loaded": true,
+  "budget_status": "DRAFT",
+  "learning_generation_ready": false,
+  "load_ready": false,
+  "reconciliation_complete": false,
+  "certified": false,
+  "scope": "Learning database load only; final source comparisons except approved lifecycle changes. Independent financial reconciliation and certification pending.",
+  "lifecycle_policy": "Native inventory replay; synthetic document, capital and journal approval/posting; native journal posting date; bank close with synthetic reviewer; DRAFT budget versions retained."
+}

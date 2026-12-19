@@ -1,0 +1,203 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\ageing_financial_learning_8aqew7xg",
+  "canonical_manifest_sha256": "9d74e359e93ad3411443871bfe4231da72ec4534d18b0dab8e1f4b6c407a9adf",
+  "configuration_sha256": "24adf99f23e03b5d2fbb537073394c494404e19b231bb0e0935eebaf9b53e32e",
+  "pricing_plan_sha256": "3db87d77b4eefbe5ab652e4ccbc6a862ed00faece26ee0e15966c58ac11642a7",
+  "subledger_plan_sha256": "7065b95bac995a26a528c7d774e307351b42a2f9b514f6ecac10b6f7b99d0614",
+  "pricing_plan_path": "data\\calibration\\learning\\fx_learning_pricing_kqlu81fg",
+  "subledger_plan_path": "data\\calibration\\learning\\fx_learning_subledger__o3ezbw4",
+  "plan_path": "data\\calibration\\learning\\fx_learning_commercial_b27zqpih",
+  "table_count": 22,
+  "row_counts": {
+    "accounts": 69,
+    "bank_accounts": 14,
+    "sales_orders": 25000,
+    "sales_order_items": 75000,
+    "customer_invoices": 23762,
+    "customer_invoice_items": 69215,
+    "customer_payments": 23796,
+    "customer_payment_allocations": 23790,
+    "customer_credit_notes": 1161,
+    "customer_credit_note_items": 1161,
+    "customer_credit_note_allocations": 10,
+    "customer_refunds": 800,
+    "purchase_orders": 45491,
+    "purchase_order_items": 45491,
+    "supplier_invoices": 44964,
+    "supplier_invoice_items": 44964,
+    "supplier_payments": 45456,
+    "supplier_payment_allocations": 45358,
+    "supplier_credit_notes": 2161,
+    "supplier_credit_note_items": 2161,
+    "supplier_credit_note_allocations": 70,
+    "supplier_refunds": 1548
+  },
+  "total_rows": 521442,
+  "commercial_results": {
+    "sales_order": {
+      "headers": 25000,
+      "items": 75000,
+      "foreign_headers": 3000,
+      "foreign_items": 9000,
+      "currency_counts": {
+        "GBP": 22000,
+        "USD": 1500,
+        "EUR": 1500
+      }
+    },
+    "customer_invoice": {
+      "headers": 23762,
+      "items": 69215,
+      "foreign_headers": 2845,
+      "foreign_items": 8296,
+      "currency_counts": {
+        "GBP": 20917,
+        "EUR": 1427,
+        "USD": 1418
+      }
+    },
+    "purchase_order": {
+      "headers": 45491,
+      "items": 45491,
+      "foreign_headers": 5459,
+      "foreign_items": 5459,
+      "currency_counts": {
+        "GBP": 40032,
+        "USD": 2729,
+        "EUR": 2730
+      }
+    },
+    "supplier_invoice": {
+      "headers": 44964,
+      "items": 44964,
+      "foreign_headers": 5394,
+      "foreign_items": 5394,
+      "currency_counts": {
+        "GBP": 39570,
+        "USD": 2694,
+        "EUR": 2700
+      }
+    }
+  },
+  "subledger_results": {
+    "customer": {
+      "foreign_cash_documents": 2964,
+      "closing_invoice_balance_by_currency": {
+        "EUR": "701.68",
+        "USD": "1050.47"
+      },
+      "chronological_capacity_pass": true,
+      "settlement_status_preserved": true,
+      "tables": {
+        "payment": {
+          "rows": 23796,
+          "foreign_rows": 2853
+        },
+        "credit_note": {
+          "rows": 1161,
+          "foreign_rows": 153
+        },
+        "payment_allocation": {
+          "rows": 23790,
+          "foreign_rows": 2853
+        },
+        "credit_note_allocation": {
+          "rows": 10,
+          "foreign_rows": 0
+        },
+        "refund": {
+          "rows": 800,
+          "foreign_rows": 111
+        },
+        "credit_note_item": {
+          "rows": 1161,
+          "foreign_rows": 153
+        }
+      }
+    },
+    "supplier": {
+      "foreign_cash_documents": 5628,
+      "closing_invoice_balance_by_currency": {
+        "USD": "1373.73",
+        "EUR": "1266.15"
+      },
+      "chronological_capacity_pass": true,
+      "settlement_status_preserved": true,
+      "tables": {
+        "payment": {
+          "rows": 45456,
+          "foreign_rows": 5464
+        },
+        "credit_note": {
+          "rows": 2161,
+          "foreign_rows": 253
+        },
+        "payment_allocation": {
+          "rows": 45358,
+          "foreign_rows": 5464
+        },
+        "credit_note_allocation": {
+          "rows": 70,
+          "foreign_rows": 7
+        },
+        "refund": {
+          "rows": 1548,
+          "foreign_rows": 164
+        },
+        "credit_note_item": {
+          "rows": 2161,
+          "foreign_rows": 253
+        }
+      }
+    }
+  },
+  "foreign_bank_ids": {
+    "EUR": "13",
+    "USD": "14"
+  },
+  "bank_accounts": 14,
+  "accounts": 69,
+  "planned_additional_opening_funding_gbp": "6900",
+  "proposed_opening_cash_gbp": "100100",
+  "foreign_cash_documents": 8592,
+  "exact_plan_reproduced": true,
+  "source_document_ids_preserved": true,
+  "zero_source_records_removed": true,
+  "sha256": {
+    "accounts.csv": "940e1ea1a9ce23d24891b12cb40e15883593553c6a0be8ffa4f108aa509b67c8",
+    "bank_accounts.csv": "eaa5ae5fd4e8103e1581734395325e32352c97f4013b587623358813fce09a2c",
+    "sales_orders.csv": "793112cea66aad894118ee8c3e85f79a93548ead931e356b2c73aa427081ed52",
+    "sales_order_items.csv": "589aa462fcfce3977e9ad1272f12857d50ddc7c357e9b91c8eed6ed539c32796",
+    "customer_invoices.csv": "c370462a97230d1fdf0d9e350448c44f86029c37a2672f292811074ac29ad5a0",
+    "customer_invoice_items.csv": "ab94e4a88554e9d188b3ebbc02d47e29ac39e80704d9cef2dc6151452527f9c2",
+    "customer_payments.csv": "18c3bfec35c5af12eccfaf20f6037cdcfdaf974be3bb8f358ac5a8bd69b58a21",
+    "customer_payment_allocations.csv": "ce21609d7cc91e9797b4b94504bf04ac1f25ee8171ccc0894ffb1ad063e2d281",
+    "customer_credit_notes.csv": "e8d800da4f48f469a5326b0333668a47c5b7f0fc280e9c0022274636b9c29c90",
+    "customer_credit_note_items.csv": "0d2cc0dab57cd0e74a257b64521f145e57b8a39b48c6c2e68acdd08779b3bc53",
+    "customer_credit_note_allocations.csv": "c4628046c0ea5109cc12df5d03fa05b674a50b148cb3e75af64869090b7f85fc",
+    "customer_refunds.csv": "fc1844114b7637d8fc5790c162392669008a56fcc6dd00dd6bbc8dcfb9184b3c",
+    "purchase_orders.csv": "fb0a0d4e2731e9a5ab6879157fb188c2daefbaf18f595a636ecf9b171f31b051",
+    "purchase_order_items.csv": "78d6863a51a09068c0f866eee6d01f77f7ecfda3c15f49582ed06f21e33ba278",
+    "supplier_invoices.csv": "03a951b2d546de185e94e110668fae40781a21ca818911cd5d648bb54da17678",
+    "supplier_invoice_items.csv": "0f60865eef71f1a8bcd2ba0ae1ef8168cea8f7a82f1d1445b394dd65f26b4c8d",
+    "supplier_payments.csv": "67765defad484773b09d7c15dda023a1f032978d64f60641a85830c5c780654b",
+    "supplier_payment_allocations.csv": "274673ac2d76192a9c01c36802be3e1680eefea9aca6de2660bdb458891a0cd2",
+    "supplier_credit_notes.csv": "cab2f23a0e22d7fa6a968d9c8f31ede85efc5223aeed050c2af4ae8e1135a763",
+    "supplier_credit_note_items.csv": "f016471a2b07ca0fb772293124e804433b940c38cece12aef047bbfc51849f38",
+    "supplier_credit_note_allocations.csv": "747c2a700a7829b7d6845808129f2889d00785d02c1203a743acd38ded639988",
+    "supplier_refunds.csv": "eb44fda14457adb3d6dde8745f8a9bd6d77500ac052a70e0764dbd6b4a1b0255"
+  },
+  "baseline_unchanged": true,
+  "commercial_csv_integration_complete": true,
+  "subledger_csv_integration_complete": true,
+  "bank_master_candidate_complete": true,
+  "bank_funding_final": false,
+  "fx_integration_complete": false,
+  "ageing_realism_approved": false,
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "22 isolated candidate CSVs: commercial pricing, exact source/application/refund amounts, independent native-currency capacity replay and proposed bank masters. Bank transactions, opening journals, inventory, FX GL and SQL not yet integrated. Do not load."
+}

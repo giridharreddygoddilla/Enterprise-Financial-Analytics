@@ -1,0 +1,203 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\ageing_financial_learning_8aqew7xg",
+  "canonical_manifest_sha256": "9d74e359e93ad3411443871bfe4231da72ec4534d18b0dab8e1f4b6c407a9adf",
+  "configuration_sha256": "24adf99f23e03b5d2fbb537073394c494404e19b231bb0e0935eebaf9b53e32e",
+  "commercial_integration_sha256": "b9b61d2374a9fd3139ef3eb883d17df9b3435b69bb0656af5bc805ff605a0742",
+  "bank_integration_sha256": "2ee99a42b137075fb44d392a13ddaf04f30d96987dbb148a9bdfe981528162ba",
+  "inventory_procurement_sha256": "d00fe12bd257100dea74e4b99ae01a01d1b8a35344ffbbee03027cfc8b35e076",
+  "fx_valuation_sha256": "22dfd49916b6819433f571f312da297aa65ca7c43b1d6db8850e6a45fd7c991d",
+  "commercial_workspace": "data\\calibration\\learning\\fx_learning_commercial_b27zqpih",
+  "bank_workspace": "data\\calibration\\learning\\fx_learning_bank_mp9nznfl",
+  "inventory_workspace": "data\\calibration\\learning\\fx_learning_inventory_rtxzok73",
+  "valuation_workspace": "data\\calibration\\learning\\fx_learning_valuation_9xmnvpsc",
+  "plan_path": "data\\calibration\\learning\\fx_learning_gl_y59qklrs",
+  "table_count": 2,
+  "evidence_file_count": 1,
+  "row_counts": {
+    "journal_entries": 335980,
+    "journal_entry_lines": 756828,
+    "trial_balance": 69
+  },
+  "original_journal_count": 335681,
+  "original_line_count": 740088,
+  "journal_count": 335980,
+  "line_count": 756828,
+  "replaced_journals": 25967,
+  "added_credit_tax_journals": 0,
+  "suppressed_zero_credit_tax_journals": 0,
+  "revaluation_journals": 299,
+  "opening_journals": 16,
+  "preserved_line_ids": 679915,
+  "accounts_reconciled": 69,
+  "matched_cash_journal_lines": 72919,
+  "bank_accounts": {
+    "1": {
+      "currency": "GBP",
+      "closing_native": "10917.93",
+      "historical_carrying_gbp": "10917.93",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "10917.93"
+    },
+    "2": {
+      "currency": "GBP",
+      "closing_native": "17103.66",
+      "historical_carrying_gbp": "17103.66",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "17103.66"
+    },
+    "3": {
+      "currency": "GBP",
+      "closing_native": "12689.91",
+      "historical_carrying_gbp": "12689.91",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "12689.91"
+    },
+    "4": {
+      "currency": "GBP",
+      "closing_native": "9592.84",
+      "historical_carrying_gbp": "9592.84",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "9592.84"
+    },
+    "5": {
+      "currency": "GBP",
+      "closing_native": "5026.98",
+      "historical_carrying_gbp": "5026.98",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "5026.98"
+    },
+    "6": {
+      "currency": "GBP",
+      "closing_native": "6522.13",
+      "historical_carrying_gbp": "6522.13",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "6522.13"
+    },
+    "7": {
+      "currency": "GBP",
+      "closing_native": "9930.47",
+      "historical_carrying_gbp": "9930.47",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "9930.47"
+    },
+    "8": {
+      "currency": "GBP",
+      "closing_native": "15747.95",
+      "historical_carrying_gbp": "15747.95",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "15747.95"
+    },
+    "9": {
+      "currency": "GBP",
+      "closing_native": "9392.38",
+      "historical_carrying_gbp": "9392.38",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "9392.38"
+    },
+    "10": {
+      "currency": "GBP",
+      "closing_native": "5149.14",
+      "historical_carrying_gbp": "5149.14",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "5149.14"
+    },
+    "11": {
+      "currency": "GBP",
+      "closing_native": "13320.40",
+      "historical_carrying_gbp": "13320.40",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "13320.40"
+    },
+    "12": {
+      "currency": "GBP",
+      "closing_native": "9580.88",
+      "historical_carrying_gbp": "9580.88",
+      "terminal_adjustment_gbp": 0,
+      "closing_gbp": "9580.88"
+    },
+    "13": {
+      "currency": "EUR",
+      "closing_native": "24833.97",
+      "historical_carrying_gbp": "21267.03",
+      "terminal_adjustment_gbp": "403.09",
+      "closing_gbp": "21670.12"
+    },
+    "14": {
+      "currency": "USD",
+      "closing_native": "25888.29",
+      "historical_carrying_gbp": "20104.85",
+      "terminal_adjustment_gbp": "-879.21",
+      "closing_gbp": "19225.64"
+    }
+  },
+  "historical_controls_signed_gbp": {
+    "2400": "-724.97",
+    "1200": "17736.73",
+    "1510": "755.43",
+    "2100": "-19833.76"
+  },
+  "terminal_controls_signed_gbp": {
+    "2400": "-724.35",
+    "1200": "17738.41",
+    "1510": "753.92",
+    "2100": "-19821.77"
+  },
+  "realised_fx_gbp": "-96.94",
+  "unrealised_fx_gbp": "-463.34",
+  "gross_realised_gains_gbp": "1340.41",
+  "gross_realised_losses_gbp": "1437.35",
+  "gross_unrealised_gains_gbp": "428.29",
+  "gross_unrealised_losses_gbp": "891.63",
+  "net_total_fx_gain_gbp": "-560.28",
+  "closing_cash_gbp": "165870.43",
+  "trial_balance_difference_gbp": "0.00",
+  "financial_statements_gbp": {
+    "net_revenue": "729172.72",
+    "gross_profit": "294787.81",
+    "ebitda": "76035.95",
+    "ebit": "38528.71",
+    "net_fx_gain": "-560.28",
+    "profit_before_tax": "32626.94",
+    "assets": "357192.69",
+    "liabilities": "199408.59",
+    "equity": "157784.10",
+    "balance_sheet_difference": "0.00",
+    "opening_cash": "100100",
+    "closing_cash": "165870.43",
+    "terminal_bank_valuation": "-476.12",
+    "cash_bridge_difference": "0",
+    "closing_trial_balance_debit": "1097134.47",
+    "closing_trial_balance_credit": "1097134.47",
+    "gross_margin_pct": "40.42770689501384527934616095",
+    "ebitda_margin_pct": "10.42770086077822549368001590"
+  },
+  "carrying_cash_movements_by_category_gbp": {
+    "OPERATING": "130873.14",
+    "INTERNAL_TRANSFER": "0.00",
+    "INVESTING": "-77074",
+    "FINANCING": "12447.41"
+  },
+  "inventory_and_grni_control_pass": true,
+  "opening_equity_pass": true,
+  "subledger_control_pass": true,
+  "balanced_draft_journals_pass": true,
+  "bank_functional_carrying_reconciliation_pass": true,
+  "general_ledger_reconstruction_complete": true,
+  "native_bank_lines_complete": false,
+  "interim_revaluation_complete": false,
+  "monetary_advance_policy": "Refundable synthetic advances and unused credits treated as monetary; confirm before final certification.",
+  "sha256": {
+    "journal_entries.csv": "3631a28157fce6684ba8f81852a38788dd3041a40075a4a7b15c327362b7f231",
+    "journal_entry_lines.csv": "5f2c20dc840b3c6bd47169c7eb7489df4416b119cfefea64997ec8cfccc00a4c",
+    "trial_balance.csv": "c6c549241714afb78d93d8faa03966710ff7ff9d06b0cfda2215c42868fcad00"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "ageing_realism_approved": false,
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Draft functional-GBP ledger, balanced original/changed and terminal journals; full control-account, bank carrying and trial balance checks. Native FX cash-line amounts and reconciliation, spot cash flow statement, interim exchange valuation policy, budget approval and SQL certification pending. Do not load."
+}

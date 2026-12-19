@@ -1,0 +1,5140 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\ageing_financial_learning_8aqew7xg",
+  "parent_workspace": "data\\calibration\\learning\\ageing_learning_5gb89iny",
+  "original_workspace": "data\\calibration\\learning\\financial_learning_6wpf7uor",
+  "ageing_integration_sha256": "332e369f6241afdccbd63eb2874aa1ae2ff05546e2b4f2101d14b0672aeddba6",
+  "canonical_manifest_sha256": "9d74e359e93ad3411443871bfe4231da72ec4534d18b0dab8e1f4b6c407a9adf",
+  "configuration_sha256": "24adf99f23e03b5d2fbb537073394c494404e19b231bb0e0935eebaf9b53e32e",
+  "selected_policy": "balanced",
+  "stages_passed": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ],
+  "table_count": 53,
+  "total_rows": 1894643,
+  "primary_keys_checked": 1894643,
+  "foreign_key_constraints": 308,
+  "foreign_key_values_checked": 9020973,
+  "accounts_reconciled": 67,
+  "matched_bank_transactions": 72919,
+  "monthly_control_balance_checks": 240,
+  "monthly_control_reconciliation_pass": true,
+  "selected_monthly_scenario_reproduced": true,
+  "ageing_correction_complete": true,
+  "ageing_realism_screen_pass": true,
+  "ageing_realism_approved": false,
+  "additional_opening_funding_gbp": "3600",
+  "opening_summary": {
+    "opening_cash_gbp": "93200",
+    "opening_inventory_gbp": "25057.16",
+    "opening_equity_gbp": "118257.16"
+  },
+  "frozen_transfer_economic_schedule_preserved": true,
+  "minimum_bank_balances_gbp": {
+    "1": "5178.78",
+    "2": "5019.15",
+    "3": "5046.15",
+    "4": "6100",
+    "5": "6670.55",
+    "6": "7161.22",
+    "7": "6900",
+    "8": "5200",
+    "9": "5537.31",
+    "10": "5054.16",
+    "11": "6200",
+    "12": "5470.40"
+  },
+  "reserve_target_pass": true,
+  "financial_statements_gbp": {
+    "net_revenue": "729172.85",
+    "gross_profit": "294786.08",
+    "ebitda": "76034.22",
+    "ebit": "38526.98",
+    "profit_before_tax": "33185.49",
+    "assets": "350873.29",
+    "liabilities": "199430.64",
+    "equity": "151442.65",
+    "balance_sheet_difference": "0.00",
+    "opening_cash": "93200",
+    "operating_cash_flow": "130976.17",
+    "investing_cash_flow": "-77074",
+    "financing_cash_flow": "12447.41",
+    "closing_cash": "159549.58",
+    "cash_flow_difference": "0.00",
+    "closing_trial_balance_debit": "1088486.28",
+    "closing_trial_balance_credit": "1088486.28"
+  },
+  "gross_margin_pct": "40.42746243226143156591746388",
+  "ebitda_margin_pct": "10.42746174655296065946503631",
+  "profitability_target_pass": true,
+  "gbp_financial_integration_complete": true,
+  "results": {
+    "customer": {
+      "documents": 48719,
+      "allocation_and_refund_events": 24600,
+      "paid_credit_invoices": 4497,
+      "late_credit_invoices": 676,
+      "late_credit_invoice_pct": "15.0322",
+      "conditional_late_payment_target_pass": true,
+      "fully_cash_settled_credit_invoices": 4476,
+      "fully_cash_settled_late_invoices": 676,
+      "fully_cash_settled_late_pct": "15.1028",
+      "total_by_event_type_gbp": {
+        "invoice": "877443.68",
+        "payment": "859713.88",
+        "credit_note": "2450.18",
+        "payment_allocation": "859653.88",
+        "credit_note_allocation": "53.08",
+        "refund": "1732.20"
+      },
+      "monthly_gl_pass": true,
+      "months_181_plus_majority": 0,
+      "closing_181_plus_majority": false,
+      "closing": {
+        "as_of": "2025-12-31",
+        "invoice_outstanding_gbp": "17736.72",
+        "unapplied_advances_and_credits_gbp": "724.90",
+        "ageing_gbp": {
+          "CURRENT": "14537.90",
+          "1-30": "1175.76",
+          "31-60": "365.50",
+          "61-90": "0",
+          "91-180": "218.68",
+          "181+": "1438.88"
+        },
+        "open_invoice_counts": {
+          "CURRENT": 165,
+          "1-30": 17,
+          "31-60": 7,
+          "61-90": 0,
+          "91-180": 4,
+          "181+": 22
+        },
+        "overdue_gbp": "3198.82",
+        "overdue_pct": "18.0350",
+        "aged_181_plus_pct": "8.1124",
+        "oldest_overdue_days": 1659,
+        "overdue_zero_term_gbp": "0",
+        "parties_with_181_plus": 20,
+        "top_181_plus_party_share_pct": "15.1284",
+        "gl_reconciliation": {
+          "1200": {
+            "expected_signed_gbp": "17736.72",
+            "actual_signed_gbp": "17736.72",
+            "difference_gbp": "0.00"
+          },
+          "2400": {
+            "expected_signed_gbp": "-724.90",
+            "actual_signed_gbp": "-724.90",
+            "difference_gbp": "0.00"
+          }
+        },
+        "gl_pass": true
+      },
+      "monthly_snapshots": [
+        {
+          "as_of": "2021-01-31",
+          "invoice_outstanding_gbp": "5628.17",
+          "unapplied_advances_and_credits_gbp": "0.89",
+          "ageing_gbp": {
+            "CURRENT": "5628.17",
+            "1-30": "0",
+            "31-60": "0",
+            "61-90": "0",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 57,
+            "1-30": 0,
+            "31-60": 0,
+            "61-90": 0,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "0.00",
+          "overdue_pct": "0.0000",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": null,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "5628.17",
+              "actual_signed_gbp": "5628.17",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-0.89",
+              "actual_signed_gbp": "-0.89",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-02-28",
+          "invoice_outstanding_gbp": "6679.60",
+          "unapplied_advances_and_credits_gbp": "0.89",
+          "ageing_gbp": {
+            "CURRENT": "6479.42",
+            "1-30": "200.18",
+            "31-60": "0",
+            "61-90": "0",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 73,
+            "1-30": 3,
+            "31-60": 0,
+            "61-90": 0,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "200.18",
+          "overdue_pct": "2.9969",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 19,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "6679.60",
+              "actual_signed_gbp": "6679.60",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-0.89",
+              "actual_signed_gbp": "-0.89",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-03-31",
+          "invoice_outstanding_gbp": "7990.41",
+          "unapplied_advances_and_credits_gbp": "5.37",
+          "ageing_gbp": {
+            "CURRENT": "7077.63",
+            "1-30": "712.60",
+            "31-60": "200.18",
+            "61-90": "0",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 78,
+            "1-30": 7,
+            "31-60": 3,
+            "61-90": 0,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "912.78",
+          "overdue_pct": "11.4234",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 50,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "7990.41",
+              "actual_signed_gbp": "7990.41",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-5.37",
+              "actual_signed_gbp": "-5.37",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-04-30",
+          "invoice_outstanding_gbp": "7552.54",
+          "unapplied_advances_and_credits_gbp": "14.70",
+          "ageing_gbp": {
+            "CURRENT": "6865.16",
+            "1-30": "412.24",
+            "31-60": "242.41",
+            "61-90": "32.73",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 72,
+            "1-30": 8,
+            "31-60": 3,
+            "61-90": 1,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "687.38",
+          "overdue_pct": "9.1013",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 64,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "7552.54",
+              "actual_signed_gbp": "7552.54",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-14.70",
+              "actual_signed_gbp": "-14.70",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-05-31",
+          "invoice_outstanding_gbp": "7494.34",
+          "unapplied_advances_and_credits_gbp": "13.67",
+          "ageing_gbp": {
+            "CURRENT": "6854.76",
+            "1-30": "302.32",
+            "31-60": "228.73",
+            "61-90": "108.53",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 82,
+            "1-30": 6,
+            "31-60": 4,
+            "61-90": 2,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "639.58",
+          "overdue_pct": "8.5342",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 83,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "7494.34",
+              "actual_signed_gbp": "7494.34",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-13.67",
+              "actual_signed_gbp": "-13.67",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-06-30",
+          "invoice_outstanding_gbp": "8750.86",
+          "unapplied_advances_and_credits_gbp": "25.83",
+          "ageing_gbp": {
+            "CURRENT": "7908.99",
+            "1-30": "546.60",
+            "31-60": "114.42",
+            "61-90": "180.85",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 95,
+            "1-30": 6,
+            "31-60": 2,
+            "61-90": 3,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "841.87",
+          "overdue_pct": "9.6204",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 76,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "8750.86",
+              "actual_signed_gbp": "8750.86",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-25.83",
+              "actual_signed_gbp": "-25.83",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-07-31",
+          "invoice_outstanding_gbp": "9333.01",
+          "unapplied_advances_and_credits_gbp": "34.71",
+          "ageing_gbp": {
+            "CURRENT": "8243.08",
+            "1-30": "426.56",
+            "31-60": "522.69",
+            "61-90": "52.07",
+            "91-180": "88.61",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 89,
+            "1-30": 7,
+            "31-60": 6,
+            "61-90": 1,
+            "91-180": 1,
+            "181+": 0
+          },
+          "overdue_gbp": "1089.93",
+          "overdue_pct": "11.6782",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 102,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "9333.01",
+              "actual_signed_gbp": "9333.01",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-34.71",
+              "actual_signed_gbp": "-34.71",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-08-31",
+          "invoice_outstanding_gbp": "8491.49",
+          "unapplied_advances_and_credits_gbp": "35.42",
+          "ageing_gbp": {
+            "CURRENT": "7664.00",
+            "1-30": "431.21",
+            "31-60": "111.32",
+            "61-90": "144.28",
+            "91-180": "140.68",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 83,
+            "1-30": 6,
+            "31-60": 3,
+            "61-90": 2,
+            "91-180": 2,
+            "181+": 0
+          },
+          "overdue_gbp": "827.49",
+          "overdue_pct": "9.7449",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 133,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "8491.49",
+              "actual_signed_gbp": "8491.49",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-35.42",
+              "actual_signed_gbp": "-35.42",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-09-30",
+          "invoice_outstanding_gbp": "10200.34",
+          "unapplied_advances_and_credits_gbp": "56.68",
+          "ageing_gbp": {
+            "CURRENT": "8991.92",
+            "1-30": "560.35",
+            "31-60": "313.13",
+            "61-90": "70.04",
+            "91-180": "264.90",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 100,
+            "1-30": 8,
+            "31-60": 4,
+            "61-90": 2,
+            "91-180": 3,
+            "181+": 0
+          },
+          "overdue_gbp": "1208.42",
+          "overdue_pct": "11.8469",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 163,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "10200.34",
+              "actual_signed_gbp": "10200.34",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-56.68",
+              "actual_signed_gbp": "-56.68",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-10-31",
+          "invoice_outstanding_gbp": "11370.61",
+          "unapplied_advances_and_credits_gbp": "54.28",
+          "ageing_gbp": {
+            "CURRENT": "9589.81",
+            "1-30": "897.69",
+            "31-60": "411.24",
+            "61-90": "136.93",
+            "91-180": "246.33",
+            "181+": "88.61"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 115,
+            "1-30": 9,
+            "31-60": 6,
+            "61-90": 2,
+            "91-180": 4,
+            "181+": 1
+          },
+          "overdue_gbp": "1780.80",
+          "overdue_pct": "15.6614",
+          "aged_181_plus_pct": "0.7793",
+          "oldest_overdue_days": 194,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 1,
+          "top_181_plus_party_share_pct": "100.0000",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11370.61",
+              "actual_signed_gbp": "11370.61",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-54.28",
+              "actual_signed_gbp": "-54.28",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-11-30",
+          "invoice_outstanding_gbp": "11096.24",
+          "unapplied_advances_and_credits_gbp": "62.17",
+          "ageing_gbp": {
+            "CURRENT": "8866.28",
+            "1-30": "930.60",
+            "31-60": "623.92",
+            "61-90": "340.50",
+            "91-180": "194.26",
+            "181+": "140.68"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 113,
+            "1-30": 12,
+            "31-60": 5,
+            "61-90": 5,
+            "91-180": 3,
+            "181+": 2
+          },
+          "overdue_gbp": "2229.96",
+          "overdue_pct": "20.0965",
+          "aged_181_plus_pct": "1.2678",
+          "oldest_overdue_days": 224,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 2,
+          "top_181_plus_party_share_pct": "62.9869",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11096.24",
+              "actual_signed_gbp": "11096.24",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-62.17",
+              "actual_signed_gbp": "-62.17",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-12-31",
+          "invoice_outstanding_gbp": "12220.42",
+          "unapplied_advances_and_credits_gbp": "68.91",
+          "ageing_gbp": {
+            "CURRENT": "10101.25",
+            "1-30": "948.93",
+            "31-60": "620.18",
+            "61-90": "0",
+            "91-180": "373.77",
+            "181+": "176.29"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 115,
+            "1-30": 14,
+            "31-60": 8,
+            "61-90": 0,
+            "91-180": 6,
+            "181+": 2
+          },
+          "overdue_gbp": "2119.17",
+          "overdue_pct": "17.3412",
+          "aged_181_plus_pct": "1.4426",
+          "oldest_overdue_days": 219,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 2,
+          "top_181_plus_party_share_pct": "70.4634",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "12220.42",
+              "actual_signed_gbp": "12220.42",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-68.91",
+              "actual_signed_gbp": "-68.91",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-01-31",
+          "invoice_outstanding_gbp": "10433.27",
+          "unapplied_advances_and_credits_gbp": "94.85",
+          "ageing_gbp": {
+            "CURRENT": "8413.18",
+            "1-30": "697.31",
+            "31-60": "537.92",
+            "61-90": "234.80",
+            "91-180": "303.73",
+            "181+": "246.33"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 88,
+            "1-30": 11,
+            "31-60": 8,
+            "61-90": 3,
+            "91-180": 4,
+            "181+": 4
+          },
+          "overdue_gbp": "2020.09",
+          "overdue_pct": "19.3620",
+          "aged_181_plus_pct": "2.3610",
+          "oldest_overdue_days": 250,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 4,
+          "top_181_plus_party_share_pct": "50.4283",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "10433.27",
+              "actual_signed_gbp": "10433.27",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-94.85",
+              "actual_signed_gbp": "-94.85",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-02-28",
+          "invoice_outstanding_gbp": "8798.79",
+          "unapplied_advances_and_credits_gbp": "100.16",
+          "ageing_gbp": {
+            "CURRENT": "6980.92",
+            "1-30": "442.79",
+            "31-60": "435.12",
+            "61-90": "322.06",
+            "91-180": "423.64",
+            "181+": "194.26"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 75,
+            "1-30": 10,
+            "31-60": 8,
+            "61-90": 5,
+            "91-180": 6,
+            "181+": 3
+          },
+          "overdue_gbp": "1817.87",
+          "overdue_pct": "20.6605",
+          "aged_181_plus_pct": "2.2078",
+          "oldest_overdue_days": 257,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 3,
+          "top_181_plus_party_share_pct": "63.9452",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "8798.79",
+              "actual_signed_gbp": "8798.79",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-100.16",
+              "actual_signed_gbp": "-100.16",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-03-31",
+          "invoice_outstanding_gbp": "10728.29",
+          "unapplied_advances_and_credits_gbp": "120.46",
+          "ageing_gbp": {
+            "CURRENT": "8936.27",
+            "1-30": "629.27",
+            "31-60": "228.98",
+            "61-90": "208.01",
+            "91-180": "295.52",
+            "181+": "430.24"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 91,
+            "1-30": 7,
+            "31-60": 5,
+            "61-90": 3,
+            "91-180": 5,
+            "181+": 6
+          },
+          "overdue_gbp": "1792.02",
+          "overdue_pct": "16.7037",
+          "aged_181_plus_pct": "4.0103",
+          "oldest_overdue_days": 288,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 6,
+          "top_181_plus_party_share_pct": "28.8723",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "10728.29",
+              "actual_signed_gbp": "10728.29",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-120.46",
+              "actual_signed_gbp": "-120.46",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-04-30",
+          "invoice_outstanding_gbp": "10312.09",
+          "unapplied_advances_and_credits_gbp": "134.16",
+          "ageing_gbp": {
+            "CURRENT": "8940.92",
+            "1-30": "247.85",
+            "31-60": "312.74",
+            "61-90": "35.22",
+            "91-180": "386.62",
+            "181+": "388.74"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 90,
+            "1-30": 5,
+            "31-60": 4,
+            "61-90": 1,
+            "91-180": 6,
+            "181+": 5
+          },
+          "overdue_gbp": "1371.17",
+          "overdue_pct": "13.2967",
+          "aged_181_plus_pct": "3.7697",
+          "oldest_overdue_days": 318,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 5,
+          "top_181_plus_party_share_pct": "31.9545",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "10312.09",
+              "actual_signed_gbp": "10312.09",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-134.16",
+              "actual_signed_gbp": "-134.16",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-05-31",
+          "invoice_outstanding_gbp": "9634.60",
+          "unapplied_advances_and_credits_gbp": "149.35",
+          "ageing_gbp": {
+            "CURRENT": "7583.27",
+            "1-30": "862.84",
+            "31-60": "247.85",
+            "61-90": "84.88",
+            "91-180": "347.11",
+            "181+": "508.65"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 87,
+            "1-30": 10,
+            "31-60": 5,
+            "61-90": 1,
+            "91-180": 5,
+            "181+": 7
+          },
+          "overdue_gbp": "2051.33",
+          "overdue_pct": "21.2913",
+          "aged_181_plus_pct": "5.2794",
+          "oldest_overdue_days": 349,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 7,
+          "top_181_plus_party_share_pct": "24.4215",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "9634.60",
+              "actual_signed_gbp": "9634.60",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-149.35",
+              "actual_signed_gbp": "-149.35",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-06-30",
+          "invoice_outstanding_gbp": "9473.58",
+          "unapplied_advances_and_credits_gbp": "149.35",
+          "ageing_gbp": {
+            "CURRENT": "7459.40",
+            "1-30": "796.20",
+            "31-60": "323.10",
+            "61-90": "39.12",
+            "91-180": "171.50",
+            "181+": "684.26"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 88,
+            "1-30": 10,
+            "31-60": 5,
+            "61-90": 1,
+            "91-180": 2,
+            "181+": 10
+          },
+          "overdue_gbp": "2014.18",
+          "overdue_pct": "21.2610",
+          "aged_181_plus_pct": "7.2228",
+          "oldest_overdue_days": 379,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 10,
+          "top_181_plus_party_share_pct": "18.1539",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "9473.58",
+              "actual_signed_gbp": "9473.58",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-149.35",
+              "actual_signed_gbp": "-149.35",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-07-31",
+          "invoice_outstanding_gbp": "8245.09",
+          "unapplied_advances_and_credits_gbp": "166.08",
+          "ageing_gbp": {
+            "CURRENT": "6216.90",
+            "1-30": "543.38",
+            "31-60": "397.31",
+            "61-90": "263.09",
+            "91-180": "119.52",
+            "181+": "704.89"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 71,
+            "1-30": 8,
+            "31-60": 6,
+            "61-90": 4,
+            "91-180": 2,
+            "181+": 10
+          },
+          "overdue_gbp": "2028.19",
+          "overdue_pct": "24.5988",
+          "aged_181_plus_pct": "8.5492",
+          "oldest_overdue_days": 410,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 10,
+          "top_181_plus_party_share_pct": "17.6226",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "8245.09",
+              "actual_signed_gbp": "8245.09",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-166.08",
+              "actual_signed_gbp": "-166.08",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-08-31",
+          "invoice_outstanding_gbp": "10183.41",
+          "unapplied_advances_and_credits_gbp": "174.13",
+          "ageing_gbp": {
+            "CURRENT": "7994.06",
+            "1-30": "621.30",
+            "31-60": "511.61",
+            "61-90": "56.68",
+            "91-180": "276.22",
+            "181+": "723.54"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 88,
+            "1-30": 6,
+            "31-60": 7,
+            "61-90": 1,
+            "91-180": 4,
+            "181+": 10
+          },
+          "overdue_gbp": "2189.35",
+          "overdue_pct": "21.4992",
+          "aged_181_plus_pct": "7.1051",
+          "oldest_overdue_days": 441,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 10,
+          "top_181_plus_party_share_pct": "17.1684",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "10183.41",
+              "actual_signed_gbp": "10183.41",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-174.13",
+              "actual_signed_gbp": "-174.13",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-09-30",
+          "invoice_outstanding_gbp": "11980.70",
+          "unapplied_advances_and_credits_gbp": "185.21",
+          "ageing_gbp": {
+            "CURRENT": "10160.40",
+            "1-30": "220.76",
+            "31-60": "403.59",
+            "61-90": "182.90",
+            "91-180": "332.90",
+            "181+": "680.15"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 111,
+            "1-30": 4,
+            "31-60": 4,
+            "61-90": 2,
+            "91-180": 5,
+            "181+": 9
+          },
+          "overdue_gbp": "1820.30",
+          "overdue_pct": "15.1936",
+          "aged_181_plus_pct": "5.6770",
+          "oldest_overdue_days": 471,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 9,
+          "top_181_plus_party_share_pct": "18.2636",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11980.70",
+              "actual_signed_gbp": "11980.70",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-185.21",
+              "actual_signed_gbp": "-185.21",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-10-31",
+          "invoice_outstanding_gbp": "13692.42",
+          "unapplied_advances_and_credits_gbp": "194.79",
+          "ageing_gbp": {
+            "CURRENT": "11724.30",
+            "1-30": "586.21",
+            "31-60": "193.36",
+            "61-90": "118.96",
+            "91-180": "317.34",
+            "181+": "752.25"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 126,
+            "1-30": 8,
+            "31-60": 3,
+            "61-90": 1,
+            "91-180": 4,
+            "181+": 11
+          },
+          "overdue_gbp": "1968.12",
+          "overdue_pct": "14.3738",
+          "aged_181_plus_pct": "5.4939",
+          "oldest_overdue_days": 502,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 11,
+          "top_181_plus_party_share_pct": "16.5131",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "13692.42",
+              "actual_signed_gbp": "13692.42",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-194.79",
+              "actual_signed_gbp": "-194.79",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-11-30",
+          "invoice_outstanding_gbp": "12435.11",
+          "unapplied_advances_and_credits_gbp": "214.94",
+          "ageing_gbp": {
+            "CURRENT": "10047.49",
+            "1-30": "785.76",
+            "31-60": "447.03",
+            "61-90": "46.68",
+            "91-180": "232.18",
+            "181+": "875.97"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 130,
+            "1-30": 10,
+            "31-60": 6,
+            "61-90": 1,
+            "91-180": 3,
+            "181+": 12
+          },
+          "overdue_gbp": "2387.62",
+          "overdue_pct": "19.2006",
+          "aged_181_plus_pct": "7.0443",
+          "oldest_overdue_days": 532,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 11,
+          "top_181_plus_party_share_pct": "21.2496",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "12435.11",
+              "actual_signed_gbp": "12435.11",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-214.94",
+              "actual_signed_gbp": "-214.94",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-12-31",
+          "invoice_outstanding_gbp": "13800.24",
+          "unapplied_advances_and_credits_gbp": "230.54",
+          "ageing_gbp": {
+            "CURRENT": "11001.96",
+            "1-30": "1065.63",
+            "31-60": "480.44",
+            "61-90": "97.38",
+            "91-180": "165.64",
+            "181+": "989.19"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 128,
+            "1-30": 14,
+            "31-60": 4,
+            "61-90": 2,
+            "91-180": 2,
+            "181+": 14
+          },
+          "overdue_gbp": "2798.28",
+          "overdue_pct": "20.2770",
+          "aged_181_plus_pct": "7.1679",
+          "oldest_overdue_days": 563,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8174",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "13800.24",
+              "actual_signed_gbp": "13800.24",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-230.54",
+              "actual_signed_gbp": "-230.54",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-01-31",
+          "invoice_outstanding_gbp": "9992.91",
+          "unapplied_advances_and_credits_gbp": "239.91",
+          "ageing_gbp": {
+            "CURRENT": "7856.31",
+            "1-30": "465.44",
+            "31-60": "503.76",
+            "61-90": "178.19",
+            "91-180": "165.64",
+            "181+": "823.57"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 89,
+            "1-30": 9,
+            "31-60": 7,
+            "61-90": 1,
+            "91-180": 2,
+            "181+": 12
+          },
+          "overdue_gbp": "2136.60",
+          "overdue_pct": "21.3812",
+          "aged_181_plus_pct": "8.2415",
+          "oldest_overdue_days": 594,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 11,
+          "top_181_plus_party_share_pct": "22.6016",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "9992.91",
+              "actual_signed_gbp": "9992.91",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-239.91",
+              "actual_signed_gbp": "-239.91",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-02-28",
+          "invoice_outstanding_gbp": "10601.98",
+          "unapplied_advances_and_credits_gbp": "240.79",
+          "ageing_gbp": {
+            "CURRENT": "8434.42",
+            "1-30": "885.35",
+            "31-60": "188.41",
+            "61-90": "104.59",
+            "91-180": "46.68",
+            "181+": "942.53"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 91,
+            "1-30": 11,
+            "31-60": 4,
+            "61-90": 2,
+            "91-180": 1,
+            "181+": 13
+          },
+          "overdue_gbp": "2167.56",
+          "overdue_pct": "20.4449",
+          "aged_181_plus_pct": "8.8901",
+          "oldest_overdue_days": 622,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 12,
+          "top_181_plus_party_share_pct": "19.7490",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "10601.98",
+              "actual_signed_gbp": "10601.98",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-240.79",
+              "actual_signed_gbp": "-240.79",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-03-31",
+          "invoice_outstanding_gbp": "12021.73",
+          "unapplied_advances_and_credits_gbp": "251.65",
+          "ageing_gbp": {
+            "CURRENT": "9360.16",
+            "1-30": "1207.72",
+            "31-60": "384.80",
+            "61-90": "0",
+            "91-180": "79.84",
+            "181+": "989.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 106,
+            "1-30": 14,
+            "31-60": 6,
+            "61-90": 0,
+            "91-180": 1,
+            "181+": 14
+          },
+          "overdue_gbp": "2661.57",
+          "overdue_pct": "22.1397",
+          "aged_181_plus_pct": "8.2285",
+          "oldest_overdue_days": 653,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8170",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "12021.73",
+              "actual_signed_gbp": "12021.73",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-251.65",
+              "actual_signed_gbp": "-251.65",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-04-30",
+          "invoice_outstanding_gbp": "13341.94",
+          "unapplied_advances_and_credits_gbp": "264.41",
+          "ageing_gbp": {
+            "CURRENT": "10935.27",
+            "1-30": "736.58",
+            "31-60": "528.75",
+            "61-90": "72.29",
+            "91-180": "79.84",
+            "181+": "989.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 111,
+            "1-30": 8,
+            "31-60": 8,
+            "61-90": 1,
+            "91-180": 1,
+            "181+": 14
+          },
+          "overdue_gbp": "2406.67",
+          "overdue_pct": "18.0384",
+          "aged_181_plus_pct": "7.4143",
+          "oldest_overdue_days": 683,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8170",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "13341.94",
+              "actual_signed_gbp": "13341.94",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-264.41",
+              "actual_signed_gbp": "-264.41",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-05-31",
+          "invoice_outstanding_gbp": "11349.36",
+          "unapplied_advances_and_credits_gbp": "287.95",
+          "ageing_gbp": {
+            "CURRENT": "8599.13",
+            "1-30": "1027.76",
+            "31-60": "553.84",
+            "61-90": "99.58",
+            "91-180": "79.84",
+            "181+": "989.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 94,
+            "1-30": 14,
+            "31-60": 6,
+            "61-90": 2,
+            "91-180": 1,
+            "181+": 14
+          },
+          "overdue_gbp": "2750.23",
+          "overdue_pct": "24.2325",
+          "aged_181_plus_pct": "8.7160",
+          "oldest_overdue_days": 714,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8170",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11349.36",
+              "actual_signed_gbp": "11349.36",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-287.95",
+              "actual_signed_gbp": "-287.95",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-06-30",
+          "invoice_outstanding_gbp": "13211.15",
+          "unapplied_advances_and_credits_gbp": "299.06",
+          "ageing_gbp": {
+            "CURRENT": "9835.71",
+            "1-30": "1583.76",
+            "31-60": "561.45",
+            "61-90": "161.18",
+            "91-180": "0",
+            "181+": "1069.05"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 113,
+            "1-30": 11,
+            "31-60": 7,
+            "61-90": 1,
+            "91-180": 0,
+            "181+": 15
+          },
+          "overdue_gbp": "3375.44",
+          "overdue_pct": "25.5499",
+          "aged_181_plus_pct": "8.0920",
+          "oldest_overdue_days": 744,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 14,
+          "top_181_plus_party_share_pct": "17.4117",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "13211.15",
+              "actual_signed_gbp": "13211.15",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-299.06",
+              "actual_signed_gbp": "-299.06",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-07-31",
+          "invoice_outstanding_gbp": "12550.87",
+          "unapplied_advances_and_credits_gbp": "324.30",
+          "ageing_gbp": {
+            "CURRENT": "8919.94",
+            "1-30": "1154.65",
+            "31-60": "1299.50",
+            "61-90": "187.57",
+            "91-180": "0",
+            "181+": "989.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 105,
+            "1-30": 13,
+            "31-60": 9,
+            "61-90": 3,
+            "91-180": 0,
+            "181+": 14
+          },
+          "overdue_gbp": "3630.93",
+          "overdue_pct": "28.9297",
+          "aged_181_plus_pct": "7.8816",
+          "oldest_overdue_days": 775,
+          "overdue_zero_term_gbp": "34.05",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8170",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "12550.87",
+              "actual_signed_gbp": "12550.87",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-324.30",
+              "actual_signed_gbp": "-324.30",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-08-31",
+          "invoice_outstanding_gbp": "11991.71",
+          "unapplied_advances_and_credits_gbp": "331.61",
+          "ageing_gbp": {
+            "CURRENT": "9383.49",
+            "1-30": "405.82",
+            "31-60": "325.75",
+            "61-90": "887.44",
+            "91-180": "0",
+            "181+": "989.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 104,
+            "1-30": 8,
+            "31-60": 6,
+            "61-90": 4,
+            "91-180": 0,
+            "181+": 14
+          },
+          "overdue_gbp": "2608.22",
+          "overdue_pct": "21.7502",
+          "aged_181_plus_pct": "8.2491",
+          "oldest_overdue_days": 806,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8170",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11991.71",
+              "actual_signed_gbp": "11991.71",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-331.61",
+              "actual_signed_gbp": "-331.61",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-09-30",
+          "invoice_outstanding_gbp": "11589.08",
+          "unapplied_advances_and_credits_gbp": "343.67",
+          "ageing_gbp": {
+            "CURRENT": "9839.04",
+            "1-30": "511.38",
+            "31-60": "210.27",
+            "61-90": "39.18",
+            "91-180": "0",
+            "181+": "989.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 112,
+            "1-30": 9,
+            "31-60": 5,
+            "61-90": 1,
+            "91-180": 0,
+            "181+": 14
+          },
+          "overdue_gbp": "1750.04",
+          "overdue_pct": "15.1008",
+          "aged_181_plus_pct": "8.5357",
+          "oldest_overdue_days": 836,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8170",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11589.08",
+              "actual_signed_gbp": "11589.08",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-343.67",
+              "actual_signed_gbp": "-343.67",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-10-31",
+          "invoice_outstanding_gbp": "13318.40",
+          "unapplied_advances_and_credits_gbp": "359.53",
+          "ageing_gbp": {
+            "CURRENT": "11561.91",
+            "1-30": "532.96",
+            "31-60": "195.14",
+            "61-90": "0",
+            "91-180": "39.18",
+            "181+": "989.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 129,
+            "1-30": 11,
+            "31-60": 4,
+            "61-90": 0,
+            "91-180": 1,
+            "181+": 14
+          },
+          "overdue_gbp": "1756.49",
+          "overdue_pct": "13.1884",
+          "aged_181_plus_pct": "7.4274",
+          "oldest_overdue_days": 867,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8170",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "13318.40",
+              "actual_signed_gbp": "13318.40",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-359.53",
+              "actual_signed_gbp": "-359.53",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-11-30",
+          "invoice_outstanding_gbp": "12755.52",
+          "unapplied_advances_and_credits_gbp": "365.96",
+          "ageing_gbp": {
+            "CURRENT": "10264.08",
+            "1-30": "1073.75",
+            "31-60": "254.97",
+            "61-90": "134.33",
+            "91-180": "39.18",
+            "181+": "989.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 121,
+            "1-30": 15,
+            "31-60": 5,
+            "61-90": 2,
+            "91-180": 1,
+            "181+": 14
+          },
+          "overdue_gbp": "2491.44",
+          "overdue_pct": "19.5322",
+          "aged_181_plus_pct": "7.7552",
+          "oldest_overdue_days": 897,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8170",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "12755.52",
+              "actual_signed_gbp": "12755.52",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-365.96",
+              "actual_signed_gbp": "-365.96",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-12-31",
+          "invoice_outstanding_gbp": "14683.23",
+          "unapplied_advances_and_credits_gbp": "376.26",
+          "ageing_gbp": {
+            "CURRENT": "11516.57",
+            "1-30": "960.17",
+            "31-60": "1009.38",
+            "61-90": "168.72",
+            "91-180": "39.18",
+            "181+": "989.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 135,
+            "1-30": 12,
+            "31-60": 11,
+            "61-90": 3,
+            "91-180": 1,
+            "181+": 14
+          },
+          "overdue_gbp": "3166.66",
+          "overdue_pct": "21.5665",
+          "aged_181_plus_pct": "6.7370",
+          "oldest_overdue_days": 928,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8170",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "14683.23",
+              "actual_signed_gbp": "14683.23",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-376.26",
+              "actual_signed_gbp": "-376.26",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-01-31",
+          "invoice_outstanding_gbp": "12513.46",
+          "unapplied_advances_and_credits_gbp": "380.91",
+          "ageing_gbp": {
+            "CURRENT": "9231.10",
+            "1-30": "1301.94",
+            "31-60": "600.40",
+            "61-90": "283.85",
+            "91-180": "67.78",
+            "181+": "1028.39"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 101,
+            "1-30": 19,
+            "31-60": 7,
+            "61-90": 3,
+            "91-180": 1,
+            "181+": 15
+          },
+          "overdue_gbp": "3282.36",
+          "overdue_pct": "26.2306",
+          "aged_181_plus_pct": "8.2183",
+          "oldest_overdue_days": 959,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 14,
+          "top_181_plus_party_share_pct": "18.1001",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "12513.46",
+              "actual_signed_gbp": "12513.46",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-380.91",
+              "actual_signed_gbp": "-380.91",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-02-29",
+          "invoice_outstanding_gbp": "11945.26",
+          "unapplied_advances_and_credits_gbp": "386.71",
+          "ageing_gbp": {
+            "CURRENT": "8727.69",
+            "1-30": "1161.14",
+            "31-60": "422.59",
+            "61-90": "293.00",
+            "91-180": "351.63",
+            "181+": "989.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 101,
+            "1-30": 15,
+            "31-60": 5,
+            "61-90": 2,
+            "91-180": 4,
+            "181+": 14
+          },
+          "overdue_gbp": "3217.57",
+          "overdue_pct": "26.9360",
+          "aged_181_plus_pct": "8.2812",
+          "oldest_overdue_days": 988,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8170",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11945.26",
+              "actual_signed_gbp": "11945.26",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-386.71",
+              "actual_signed_gbp": "-386.71",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-03-31",
+          "invoice_outstanding_gbp": "11875.57",
+          "unapplied_advances_and_credits_gbp": "411.44",
+          "ageing_gbp": {
+            "CURRENT": "8533.02",
+            "1-30": "933.78",
+            "31-60": "859.92",
+            "61-90": "208.01",
+            "91-180": "351.63",
+            "181+": "989.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 92,
+            "1-30": 12,
+            "31-60": 10,
+            "61-90": 2,
+            "91-180": 4,
+            "181+": 14
+          },
+          "overdue_gbp": "3342.55",
+          "overdue_pct": "28.1464",
+          "aged_181_plus_pct": "8.3298",
+          "oldest_overdue_days": 1019,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 13,
+          "top_181_plus_party_share_pct": "18.8170",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11875.57",
+              "actual_signed_gbp": "11875.57",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-411.44",
+              "actual_signed_gbp": "-411.44",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-04-30",
+          "invoice_outstanding_gbp": "11166.83",
+          "unapplied_advances_and_credits_gbp": "412.52",
+          "ageing_gbp": {
+            "CURRENT": "8098.16",
+            "1-30": "367.24",
+            "31-60": "823.16",
+            "61-90": "329.42",
+            "91-180": "491.86",
+            "181+": "1056.99"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 87,
+            "1-30": 5,
+            "31-60": 10,
+            "61-90": 6,
+            "91-180": 5,
+            "181+": 15
+          },
+          "overdue_gbp": "3068.67",
+          "overdue_pct": "27.4802",
+          "aged_181_plus_pct": "9.4654",
+          "oldest_overdue_days": 1049,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 14,
+          "top_181_plus_party_share_pct": "17.6104",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11166.83",
+              "actual_signed_gbp": "11166.83",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-412.52",
+              "actual_signed_gbp": "-412.52",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-05-31",
+          "invoice_outstanding_gbp": "11039.86",
+          "unapplied_advances_and_credits_gbp": "420.50",
+          "ageing_gbp": {
+            "CURRENT": "8594.76",
+            "1-30": "467.69",
+            "31-60": "179.50",
+            "61-90": "263.21",
+            "91-180": "290.26",
+            "181+": "1244.44"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 88,
+            "1-30": 7,
+            "31-60": 3,
+            "61-90": 2,
+            "91-180": 4,
+            "181+": 17
+          },
+          "overdue_gbp": "2445.10",
+          "overdue_pct": "22.1479",
+          "aged_181_plus_pct": "11.2722",
+          "oldest_overdue_days": 1080,
+          "overdue_zero_term_gbp": "34.02",
+          "parties_with_181_plus": 15,
+          "top_181_plus_party_share_pct": "17.4922",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11039.86",
+              "actual_signed_gbp": "11039.86",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-420.50",
+              "actual_signed_gbp": "-420.50",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-06-30",
+          "invoice_outstanding_gbp": "10332.80",
+          "unapplied_advances_and_credits_gbp": "441.07",
+          "ageing_gbp": {
+            "CURRENT": "7750.47",
+            "1-30": "842.13",
+            "31-60": "71.05",
+            "61-90": "134.45",
+            "91-180": "290.26",
+            "181+": "1244.44"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 92,
+            "1-30": 11,
+            "31-60": 2,
+            "61-90": 1,
+            "91-180": 4,
+            "181+": 17
+          },
+          "overdue_gbp": "2582.33",
+          "overdue_pct": "24.9916",
+          "aged_181_plus_pct": "12.0436",
+          "oldest_overdue_days": 1110,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 15,
+          "top_181_plus_party_share_pct": "17.4922",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "10332.80",
+              "actual_signed_gbp": "10332.80",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-441.07",
+              "actual_signed_gbp": "-441.07",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-07-31",
+          "invoice_outstanding_gbp": "11071.39",
+          "unapplied_advances_and_credits_gbp": "456.97",
+          "ageing_gbp": {
+            "CURRENT": "8014.78",
+            "1-30": "1076.72",
+            "31-60": "441.92",
+            "61-90": "71.05",
+            "91-180": "82.25",
+            "181+": "1384.67"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 106,
+            "1-30": 13,
+            "31-60": 7,
+            "61-90": 2,
+            "91-180": 2,
+            "181+": 18
+          },
+          "overdue_gbp": "3056.61",
+          "overdue_pct": "27.6082",
+          "aged_181_plus_pct": "12.5067",
+          "oldest_overdue_days": 1141,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 16,
+          "top_181_plus_party_share_pct": "15.7207",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11071.39",
+              "actual_signed_gbp": "11071.39",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-456.97",
+              "actual_signed_gbp": "-456.97",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-08-31",
+          "invoice_outstanding_gbp": "11464.23",
+          "unapplied_advances_and_credits_gbp": "501.81",
+          "ageing_gbp": {
+            "CURRENT": "8419.46",
+            "1-30": "771.66",
+            "31-60": "759.87",
+            "61-90": "193.49",
+            "91-180": "0",
+            "181+": "1319.75"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 102,
+            "1-30": 13,
+            "31-60": 10,
+            "61-90": 3,
+            "91-180": 0,
+            "181+": 19
+          },
+          "overdue_gbp": "3044.77",
+          "overdue_pct": "26.5589",
+          "aged_181_plus_pct": "11.5119",
+          "oldest_overdue_days": 1172,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 17,
+          "top_181_plus_party_share_pct": "16.4940",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11464.23",
+              "actual_signed_gbp": "11464.23",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-501.81",
+              "actual_signed_gbp": "-501.81",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-09-30",
+          "invoice_outstanding_gbp": "10589.68",
+          "unapplied_advances_and_credits_gbp": "518.03",
+          "ageing_gbp": {
+            "CURRENT": "7719.28",
+            "1-30": "580.79",
+            "31-60": "560.57",
+            "61-90": "470.13",
+            "91-180": "0",
+            "181+": "1258.91"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 101,
+            "1-30": 11,
+            "31-60": 10,
+            "61-90": 5,
+            "91-180": 0,
+            "181+": 18
+          },
+          "overdue_gbp": "2870.40",
+          "overdue_pct": "27.1056",
+          "aged_181_plus_pct": "11.8881",
+          "oldest_overdue_days": 1202,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 16,
+          "top_181_plus_party_share_pct": "17.2911",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "10589.68",
+              "actual_signed_gbp": "10589.68",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-518.03",
+              "actual_signed_gbp": "-518.03",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-10-31",
+          "invoice_outstanding_gbp": "10897.95",
+          "unapplied_advances_and_credits_gbp": "523.89",
+          "ageing_gbp": {
+            "CURRENT": "8025.15",
+            "1-30": "732.12",
+            "31-60": "311.34",
+            "61-90": "245.49",
+            "91-180": "370.14",
+            "181+": "1213.71"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 110,
+            "1-30": 8,
+            "31-60": 6,
+            "61-90": 3,
+            "91-180": 4,
+            "181+": 17
+          },
+          "overdue_gbp": "2872.80",
+          "overdue_pct": "26.3609",
+          "aged_181_plus_pct": "11.1370",
+          "oldest_overdue_days": 1233,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 15,
+          "top_181_plus_party_share_pct": "17.9351",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "10897.95",
+              "actual_signed_gbp": "10897.95",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-523.89",
+              "actual_signed_gbp": "-523.89",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-11-30",
+          "invoice_outstanding_gbp": "14180.65",
+          "unapplied_advances_and_credits_gbp": "539.29",
+          "ageing_gbp": {
+            "CURRENT": "11763.26",
+            "1-30": "341.63",
+            "31-60": "419.02",
+            "61-90": "44.90",
+            "91-180": "398.13",
+            "181+": "1213.71"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 158,
+            "1-30": 6,
+            "31-60": 5,
+            "61-90": 1,
+            "91-180": 5,
+            "181+": 17
+          },
+          "overdue_gbp": "2417.39",
+          "overdue_pct": "17.0471",
+          "aged_181_plus_pct": "8.5589",
+          "oldest_overdue_days": 1263,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 15,
+          "top_181_plus_party_share_pct": "17.9351",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "14180.65",
+              "actual_signed_gbp": "14180.65",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-539.29",
+              "actual_signed_gbp": "-539.29",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-12-31",
+          "invoice_outstanding_gbp": "18004.46",
+          "unapplied_advances_and_credits_gbp": "553.55",
+          "ageing_gbp": {
+            "CURRENT": "15391.99",
+            "1-30": "494.07",
+            "31-60": "192.86",
+            "61-90": "268.80",
+            "91-180": "443.03",
+            "181+": "1213.71"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 174,
+            "1-30": 13,
+            "31-60": 3,
+            "61-90": 3,
+            "91-180": 6,
+            "181+": 17
+          },
+          "overdue_gbp": "2612.47",
+          "overdue_pct": "14.5101",
+          "aged_181_plus_pct": "6.7412",
+          "oldest_overdue_days": 1294,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 15,
+          "top_181_plus_party_share_pct": "17.9351",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "18004.46",
+              "actual_signed_gbp": "18004.46",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-553.55",
+              "actual_signed_gbp": "-553.55",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-01-31",
+          "invoice_outstanding_gbp": "12733.40",
+          "unapplied_advances_and_credits_gbp": "578.25",
+          "ageing_gbp": {
+            "CURRENT": "9830.79",
+            "1-30": "758.60",
+            "31-60": "387.85",
+            "61-90": "56.09",
+            "91-180": "116.22",
+            "181+": "1583.85"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 106,
+            "1-30": 14,
+            "31-60": 10,
+            "61-90": 1,
+            "91-180": 3,
+            "181+": 21
+          },
+          "overdue_gbp": "2902.61",
+          "overdue_pct": "22.7952",
+          "aged_181_plus_pct": "12.4385",
+          "oldest_overdue_days": 1325,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "13.7437",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "12733.40",
+              "actual_signed_gbp": "12733.40",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-578.25",
+              "actual_signed_gbp": "-578.25",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-02-28",
+          "invoice_outstanding_gbp": "11909.81",
+          "unapplied_advances_and_credits_gbp": "588.26",
+          "ageing_gbp": {
+            "CURRENT": "8173.04",
+            "1-30": "1448.91",
+            "31-60": "492.78",
+            "61-90": "180.27",
+            "91-180": "88.23",
+            "181+": "1526.58"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 90,
+            "1-30": 14,
+            "31-60": 8,
+            "61-90": 5,
+            "91-180": 2,
+            "181+": 21
+          },
+          "overdue_gbp": "3736.77",
+          "overdue_pct": "31.3756",
+          "aged_181_plus_pct": "12.8178",
+          "oldest_overdue_days": 1353,
+          "overdue_zero_term_gbp": "47.65",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "14.2593",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11909.81",
+              "actual_signed_gbp": "11909.81",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-588.26",
+              "actual_signed_gbp": "-588.26",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-03-31",
+          "invoice_outstanding_gbp": "13191.52",
+          "unapplied_advances_and_credits_gbp": "608.51",
+          "ageing_gbp": {
+            "CURRENT": "9541.94",
+            "1-30": "1138.67",
+            "31-60": "961.92",
+            "61-90": "42.23",
+            "91-180": "94.59",
+            "181+": "1412.17"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 109,
+            "1-30": 11,
+            "31-60": 9,
+            "61-90": 1,
+            "91-180": 3,
+            "181+": 21
+          },
+          "overdue_gbp": "3649.58",
+          "overdue_pct": "27.6661",
+          "aged_181_plus_pct": "10.7051",
+          "oldest_overdue_days": 1384,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 18,
+          "top_181_plus_party_share_pct": "15.4146",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "13191.52",
+              "actual_signed_gbp": "13191.52",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-608.51",
+              "actual_signed_gbp": "-608.51",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-04-30",
+          "invoice_outstanding_gbp": "11627.29",
+          "unapplied_advances_and_credits_gbp": "609.43",
+          "ageing_gbp": {
+            "CURRENT": "8838.28",
+            "1-30": "334.75",
+            "31-60": "755.25",
+            "61-90": "220.24",
+            "91-180": "51.26",
+            "181+": "1427.51"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 102,
+            "1-30": 7,
+            "31-60": 8,
+            "61-90": 3,
+            "91-180": 2,
+            "181+": 21
+          },
+          "overdue_gbp": "2789.01",
+          "overdue_pct": "23.9868",
+          "aged_181_plus_pct": "12.2772",
+          "oldest_overdue_days": 1414,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "15.2489",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11627.29",
+              "actual_signed_gbp": "11627.29",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-609.43",
+              "actual_signed_gbp": "-609.43",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-05-31",
+          "invoice_outstanding_gbp": "12372.74",
+          "unapplied_advances_and_credits_gbp": "615.54",
+          "ageing_gbp": {
+            "CURRENT": "9648.09",
+            "1-30": "1067.70",
+            "31-60": "178.18",
+            "61-90": "0",
+            "91-180": "51.26",
+            "181+": "1427.51"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 105,
+            "1-30": 9,
+            "31-60": 4,
+            "61-90": 0,
+            "91-180": 2,
+            "181+": 21
+          },
+          "overdue_gbp": "2724.65",
+          "overdue_pct": "22.0214",
+          "aged_181_plus_pct": "11.5375",
+          "oldest_overdue_days": 1445,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "15.2489",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "12372.74",
+              "actual_signed_gbp": "12372.74",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-615.54",
+              "actual_signed_gbp": "-615.54",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-06-30",
+          "invoice_outstanding_gbp": "12605.21",
+          "unapplied_advances_and_credits_gbp": "622.24",
+          "ageing_gbp": {
+            "CURRENT": "9360.56",
+            "1-30": "1030.15",
+            "31-60": "740.77",
+            "61-90": "39.86",
+            "91-180": "0",
+            "181+": "1433.87"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 106,
+            "1-30": 17,
+            "31-60": 5,
+            "61-90": 2,
+            "91-180": 0,
+            "181+": 22
+          },
+          "overdue_gbp": "3244.65",
+          "overdue_pct": "25.7405",
+          "aged_181_plus_pct": "11.3752",
+          "oldest_overdue_days": 1475,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "15.1813",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "12605.21",
+              "actual_signed_gbp": "12605.21",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-622.24",
+              "actual_signed_gbp": "-622.24",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-07-31",
+          "invoice_outstanding_gbp": "12326.06",
+          "unapplied_advances_and_credits_gbp": "642.32",
+          "ageing_gbp": {
+            "CURRENT": "9375.30",
+            "1-30": "698.31",
+            "31-60": "573.50",
+            "61-90": "245.08",
+            "91-180": "0",
+            "181+": "1433.87"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 112,
+            "1-30": 11,
+            "31-60": 11,
+            "61-90": 2,
+            "91-180": 0,
+            "181+": 22
+          },
+          "overdue_gbp": "2950.76",
+          "overdue_pct": "23.9392",
+          "aged_181_plus_pct": "11.6328",
+          "oldest_overdue_days": 1506,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "15.1813",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "12326.06",
+              "actual_signed_gbp": "12326.06",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-642.32",
+              "actual_signed_gbp": "-642.32",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-08-31",
+          "invoice_outstanding_gbp": "11505.36",
+          "unapplied_advances_and_credits_gbp": "663.90",
+          "ageing_gbp": {
+            "CURRENT": "8618.15",
+            "1-30": "646.09",
+            "31-60": "627.03",
+            "61-90": "212.55",
+            "91-180": "0",
+            "181+": "1401.54"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 102,
+            "1-30": 8,
+            "31-60": 8,
+            "61-90": 3,
+            "91-180": 0,
+            "181+": 21
+          },
+          "overdue_gbp": "2887.21",
+          "overdue_pct": "25.0945",
+          "aged_181_plus_pct": "12.1816",
+          "oldest_overdue_days": 1537,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "15.5315",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11505.36",
+              "actual_signed_gbp": "11505.36",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-663.90",
+              "actual_signed_gbp": "-663.90",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-09-30",
+          "invoice_outstanding_gbp": "11606.46",
+          "unapplied_advances_and_credits_gbp": "681.76",
+          "ageing_gbp": {
+            "CURRENT": "8856.16",
+            "1-30": "953.67",
+            "31-60": "271.54",
+            "61-90": "123.55",
+            "91-180": "0",
+            "181+": "1401.54"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 108,
+            "1-30": 16,
+            "31-60": 4,
+            "61-90": 3,
+            "91-180": 0,
+            "181+": 21
+          },
+          "overdue_gbp": "2750.30",
+          "overdue_pct": "23.6963",
+          "aged_181_plus_pct": "12.0755",
+          "oldest_overdue_days": 1567,
+          "overdue_zero_term_gbp": "20.56",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "15.5315",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "11606.46",
+              "actual_signed_gbp": "11606.46",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-681.76",
+              "actual_signed_gbp": "-681.76",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-10-31",
+          "invoice_outstanding_gbp": "14312.94",
+          "unapplied_advances_and_credits_gbp": "695.53",
+          "ageing_gbp": {
+            "CURRENT": "11646.18",
+            "1-30": "602.16",
+            "31-60": "537.49",
+            "61-90": "88.23",
+            "91-180": "37.34",
+            "181+": "1401.54"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 134,
+            "1-30": 10,
+            "31-60": 11,
+            "61-90": 2,
+            "91-180": 1,
+            "181+": 21
+          },
+          "overdue_gbp": "2666.76",
+          "overdue_pct": "18.6318",
+          "aged_181_plus_pct": "9.7921",
+          "oldest_overdue_days": 1598,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "15.5315",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "14312.94",
+              "actual_signed_gbp": "14312.94",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-695.53",
+              "actual_signed_gbp": "-695.53",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-11-30",
+          "invoice_outstanding_gbp": "18083.48",
+          "unapplied_advances_and_credits_gbp": "716.66",
+          "ageing_gbp": {
+            "CURRENT": "15250.43",
+            "1-30": "744.18",
+            "31-60": "372.37",
+            "61-90": "277.62",
+            "91-180": "37.34",
+            "181+": "1401.54"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 178,
+            "1-30": 11,
+            "31-60": 7,
+            "61-90": 6,
+            "91-180": 1,
+            "181+": 21
+          },
+          "overdue_gbp": "2833.05",
+          "overdue_pct": "15.6665",
+          "aged_181_plus_pct": "7.7504",
+          "oldest_overdue_days": 1628,
+          "overdue_zero_term_gbp": "33.96",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "15.5315",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "18083.48",
+              "actual_signed_gbp": "18083.48",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-716.66",
+              "actual_signed_gbp": "-716.66",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-12-31",
+          "invoice_outstanding_gbp": "17736.72",
+          "unapplied_advances_and_credits_gbp": "724.90",
+          "ageing_gbp": {
+            "CURRENT": "14537.90",
+            "1-30": "1175.76",
+            "31-60": "365.50",
+            "61-90": "0",
+            "91-180": "218.68",
+            "181+": "1438.88"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 165,
+            "1-30": 17,
+            "31-60": 7,
+            "61-90": 0,
+            "91-180": 4,
+            "181+": 22
+          },
+          "overdue_gbp": "3198.82",
+          "overdue_pct": "18.0350",
+          "aged_181_plus_pct": "8.1124",
+          "oldest_overdue_days": 1659,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 20,
+          "top_181_plus_party_share_pct": "15.1284",
+          "gl_reconciliation": {
+            "1200": {
+              "expected_signed_gbp": "17736.72",
+              "actual_signed_gbp": "17736.72",
+              "difference_gbp": "0.00"
+            },
+            "2400": {
+              "expected_signed_gbp": "-724.90",
+              "actual_signed_gbp": "-724.90",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        }
+      ]
+    },
+    "supplier": {
+      "documents": 92581,
+      "allocation_and_refund_events": 46976,
+      "paid_credit_invoices": 43298,
+      "late_credit_invoices": 6299,
+      "late_credit_invoice_pct": "14.5480",
+      "conditional_late_payment_target_pass": true,
+      "fully_cash_settled_credit_invoices": 43187,
+      "fully_cash_settled_late_invoices": 6299,
+      "fully_cash_settled_late_pct": "14.5854",
+      "total_by_event_type_gbp": {
+        "invoice": "510891.15",
+        "payment": "491091.27",
+        "credit_note": "2492.44",
+        "payment_allocation": "490974.15",
+        "credit_note_allocation": "71.95",
+        "refund": "1781.86"
+      },
+      "monthly_gl_pass": true,
+      "months_181_plus_majority": 0,
+      "closing_181_plus_majority": false,
+      "closing": {
+        "as_of": "2025-12-31",
+        "invoice_outstanding_gbp": "19845.05",
+        "unapplied_advances_and_credits_gbp": "755.75",
+        "ageing_gbp": {
+          "CURRENT": "17209.41",
+          "1-30": "939.42",
+          "31-60": "577.97",
+          "61-90": "265.15",
+          "91-180": "161.85",
+          "181+": "691.25"
+        },
+        "open_invoice_counts": {
+          "CURRENT": 1470,
+          "1-30": 110,
+          "31-60": 71,
+          "61-90": 26,
+          "91-180": 18,
+          "181+": 82
+        },
+        "overdue_gbp": "2635.64",
+        "overdue_pct": "13.2811",
+        "aged_181_plus_pct": "3.4832",
+        "oldest_overdue_days": 1727,
+        "overdue_zero_term_gbp": "0",
+        "parties_with_181_plus": 28,
+        "top_181_plus_party_share_pct": "10.7313",
+        "gl_reconciliation": {
+          "2100": {
+            "expected_signed_gbp": "-19845.05",
+            "actual_signed_gbp": "-19845.05",
+            "difference_gbp": "0.00"
+          },
+          "1510": {
+            "expected_signed_gbp": "755.75",
+            "actual_signed_gbp": "755.75",
+            "difference_gbp": "0.00"
+          }
+        },
+        "gl_pass": true
+      },
+      "monthly_snapshots": [
+        {
+          "as_of": "2021-01-31",
+          "invoice_outstanding_gbp": "1026.68",
+          "unapplied_advances_and_credits_gbp": "0",
+          "ageing_gbp": {
+            "CURRENT": "1026.68",
+            "1-30": "0",
+            "31-60": "0",
+            "61-90": "0",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 72,
+            "1-30": 0,
+            "31-60": 0,
+            "61-90": 0,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "0.00",
+          "overdue_pct": "0.0000",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": null,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-1026.68",
+              "actual_signed_gbp": "-1026.68",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "0",
+              "actual_signed_gbp": "0",
+              "difference_gbp": "0"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-02-28",
+          "invoice_outstanding_gbp": "5385.66",
+          "unapplied_advances_and_credits_gbp": "0.00",
+          "ageing_gbp": {
+            "CURRENT": "5380.52",
+            "1-30": "5.14",
+            "31-60": "0",
+            "61-90": "0",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 417,
+            "1-30": 2,
+            "31-60": 0,
+            "61-90": 0,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "5.14",
+          "overdue_pct": "0.0954",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 8,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-5385.66",
+              "actual_signed_gbp": "-5385.66",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "0.00",
+              "actual_signed_gbp": "0.00",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-03-31",
+          "invoice_outstanding_gbp": "7779.12",
+          "unapplied_advances_and_credits_gbp": "1.83",
+          "ageing_gbp": {
+            "CURRENT": "7402.97",
+            "1-30": "371.01",
+            "31-60": "5.14",
+            "61-90": "0",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 641,
+            "1-30": 36,
+            "31-60": 2,
+            "61-90": 0,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "376.15",
+          "overdue_pct": "4.8354",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 39,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-7779.12",
+              "actual_signed_gbp": "-7779.12",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "1.83",
+              "actual_signed_gbp": "1.83",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-04-30",
+          "invoice_outstanding_gbp": "9457.75",
+          "unapplied_advances_and_credits_gbp": "3.26",
+          "ageing_gbp": {
+            "CURRENT": "8476.52",
+            "1-30": "722.12",
+            "31-60": "256.59",
+            "61-90": "2.52",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 730,
+            "1-30": 69,
+            "31-60": 24,
+            "61-90": 1,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "981.23",
+          "overdue_pct": "10.3749",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 65,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-9457.75",
+              "actual_signed_gbp": "-9457.75",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "3.26",
+              "actual_signed_gbp": "3.26",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-05-31",
+          "invoice_outstanding_gbp": "10361.53",
+          "unapplied_advances_and_credits_gbp": "8.75",
+          "ageing_gbp": {
+            "CURRENT": "9077.56",
+            "1-30": "741.58",
+            "31-60": "417.63",
+            "61-90": "124.76",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 838,
+            "1-30": 62,
+            "31-60": 41,
+            "61-90": 11,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "1283.97",
+          "overdue_pct": "12.3917",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 84,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-10361.53",
+              "actual_signed_gbp": "-10361.53",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "8.75",
+              "actual_signed_gbp": "8.75",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-06-30",
+          "invoice_outstanding_gbp": "10432.13",
+          "unapplied_advances_and_credits_gbp": "12.55",
+          "ageing_gbp": {
+            "CURRENT": "8992.16",
+            "1-30": "714.35",
+            "31-60": "583.29",
+            "61-90": "142.33",
+            "91-180": "0",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 845,
+            "1-30": 74,
+            "31-60": 42,
+            "61-90": 15,
+            "91-180": 0,
+            "181+": 0
+          },
+          "overdue_gbp": "1439.97",
+          "overdue_pct": "13.8032",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 82,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-10432.13",
+              "actual_signed_gbp": "-10432.13",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "12.55",
+              "actual_signed_gbp": "12.55",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-07-31",
+          "invoice_outstanding_gbp": "11326.78",
+          "unapplied_advances_and_credits_gbp": "16.16",
+          "ageing_gbp": {
+            "CURRENT": "9830.46",
+            "1-30": "854.98",
+            "31-60": "411.00",
+            "61-90": "194.12",
+            "91-180": "36.22",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 861,
+            "1-30": 94,
+            "31-60": 47,
+            "61-90": 16,
+            "91-180": 3,
+            "181+": 0
+          },
+          "overdue_gbp": "1496.32",
+          "overdue_pct": "13.2105",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 113,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-11326.78",
+              "actual_signed_gbp": "-11326.78",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "16.16",
+              "actual_signed_gbp": "16.16",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-08-31",
+          "invoice_outstanding_gbp": "10948.79",
+          "unapplied_advances_and_credits_gbp": "20.30",
+          "ageing_gbp": {
+            "CURRENT": "9611.04",
+            "1-30": "670.96",
+            "31-60": "436.35",
+            "61-90": "168.25",
+            "91-180": "62.19",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 817,
+            "1-30": 76,
+            "31-60": 60,
+            "61-90": 16,
+            "91-180": 8,
+            "181+": 0
+          },
+          "overdue_gbp": "1337.75",
+          "overdue_pct": "12.2182",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 144,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-10948.79",
+              "actual_signed_gbp": "-10948.79",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "20.30",
+              "actual_signed_gbp": "20.30",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-09-30",
+          "invoice_outstanding_gbp": "10525.49",
+          "unapplied_advances_and_credits_gbp": "31.22",
+          "ageing_gbp": {
+            "CURRENT": "9029.12",
+            "1-30": "769.59",
+            "31-60": "345.24",
+            "61-90": "251.73",
+            "91-180": "129.81",
+            "181+": "0"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 801,
+            "1-30": 78,
+            "31-60": 41,
+            "61-90": 25,
+            "91-180": 13,
+            "181+": 0
+          },
+          "overdue_gbp": "1496.37",
+          "overdue_pct": "14.2166",
+          "aged_181_plus_pct": "0.0000",
+          "oldest_overdue_days": 174,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 0,
+          "top_181_plus_party_share_pct": null,
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-10525.49",
+              "actual_signed_gbp": "-10525.49",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "31.22",
+              "actual_signed_gbp": "31.22",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-10-31",
+          "invoice_outstanding_gbp": "12055.80",
+          "unapplied_advances_and_credits_gbp": "49.69",
+          "ageing_gbp": {
+            "CURRENT": "10572.41",
+            "1-30": "529.88",
+            "31-60": "625.47",
+            "61-90": "168.70",
+            "91-180": "121.45",
+            "181+": "37.89"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 874,
+            "1-30": 59,
+            "31-60": 56,
+            "61-90": 18,
+            "91-180": 16,
+            "181+": 4
+          },
+          "overdue_gbp": "1483.39",
+          "overdue_pct": "12.3044",
+          "aged_181_plus_pct": "0.3143",
+          "oldest_overdue_days": 205,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 4,
+          "top_181_plus_party_share_pct": "50.0132",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12055.80",
+              "actual_signed_gbp": "-12055.80",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "49.69",
+              "actual_signed_gbp": "49.69",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-11-30",
+          "invoice_outstanding_gbp": "12611.28",
+          "unapplied_advances_and_credits_gbp": "57.06",
+          "ageing_gbp": {
+            "CURRENT": "10741.82",
+            "1-30": "1138.72",
+            "31-60": "271.89",
+            "61-90": "250.72",
+            "91-180": "145.94",
+            "181+": "62.19"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 936,
+            "1-30": 101,
+            "31-60": 34,
+            "61-90": 22,
+            "91-180": 16,
+            "181+": 8
+          },
+          "overdue_gbp": "1869.46",
+          "overdue_pct": "14.8237",
+          "aged_181_plus_pct": "0.4931",
+          "oldest_overdue_days": 235,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 8,
+          "top_181_plus_party_share_pct": "30.4711",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12611.28",
+              "actual_signed_gbp": "-12611.28",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "57.06",
+              "actual_signed_gbp": "57.06",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2021-12-31",
+          "invoice_outstanding_gbp": "13672.92",
+          "unapplied_advances_and_credits_gbp": "67.22",
+          "ageing_gbp": {
+            "CURRENT": "11485.27",
+            "1-30": "952.19",
+            "31-60": "813.28",
+            "61-90": "103.81",
+            "91-180": "188.56",
+            "181+": "129.81"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1076,
+            "1-30": 83,
+            "31-60": 61,
+            "61-90": 12,
+            "91-180": 20,
+            "181+": 13
+          },
+          "overdue_gbp": "2187.65",
+          "overdue_pct": "15.9999",
+          "aged_181_plus_pct": "0.9494",
+          "oldest_overdue_days": 266,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 12,
+          "top_181_plus_party_share_pct": "37.9247",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13672.92",
+              "actual_signed_gbp": "-13672.92",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "67.22",
+              "actual_signed_gbp": "67.22",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-01-31",
+          "invoice_outstanding_gbp": "13991.78",
+          "unapplied_advances_and_credits_gbp": "90.01",
+          "ageing_gbp": {
+            "CURRENT": "11715.46",
+            "1-30": "977.17",
+            "31-60": "732.48",
+            "61-90": "290.08",
+            "91-180": "168.12",
+            "181+": "108.47"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1094,
+            "1-30": 103,
+            "31-60": 53,
+            "61-90": 27,
+            "91-180": 15,
+            "181+": 16
+          },
+          "overdue_gbp": "2276.32",
+          "overdue_pct": "16.2690",
+          "aged_181_plus_pct": "0.7752",
+          "oldest_overdue_days": 297,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 12,
+          "top_181_plus_party_share_pct": "21.4068",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13991.78",
+              "actual_signed_gbp": "-13991.78",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "90.01",
+              "actual_signed_gbp": "90.01",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-02-28",
+          "invoice_outstanding_gbp": "12942.43",
+          "unapplied_advances_and_credits_gbp": "100.74",
+          "ageing_gbp": {
+            "CURRENT": "10642.95",
+            "1-30": "1134.96",
+            "31-60": "623.12",
+            "61-90": "208.24",
+            "91-180": "205.65",
+            "181+": "127.51"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 927,
+            "1-30": 117,
+            "31-60": 69,
+            "61-90": 16,
+            "91-180": 19,
+            "181+": 17
+          },
+          "overdue_gbp": "2299.48",
+          "overdue_pct": "17.7670",
+          "aged_181_plus_pct": "0.9852",
+          "oldest_overdue_days": 325,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 11,
+          "top_181_plus_party_share_pct": "31.4093",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12942.43",
+              "actual_signed_gbp": "-12942.43",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "100.74",
+              "actual_signed_gbp": "100.74",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-03-31",
+          "invoice_outstanding_gbp": "10729.12",
+          "unapplied_advances_and_credits_gbp": "114.68",
+          "ageing_gbp": {
+            "CURRENT": "8736.99",
+            "1-30": "639.13",
+            "31-60": "717.31",
+            "61-90": "261.98",
+            "91-180": "162.65",
+            "181+": "211.06"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 767,
+            "1-30": 81,
+            "31-60": 75,
+            "61-90": 21,
+            "91-180": 14,
+            "181+": 22
+          },
+          "overdue_gbp": "1992.13",
+          "overdue_pct": "18.5675",
+          "aged_181_plus_pct": "1.9672",
+          "oldest_overdue_days": 356,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 15,
+          "top_181_plus_party_share_pct": "20.6387",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-10729.12",
+              "actual_signed_gbp": "-10729.12",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "114.68",
+              "actual_signed_gbp": "114.68",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-04-30",
+          "invoice_outstanding_gbp": "12042.87",
+          "unapplied_advances_and_credits_gbp": "126.05",
+          "ageing_gbp": {
+            "CURRENT": "10158.78",
+            "1-30": "802.59",
+            "31-60": "405.23",
+            "61-90": "259.37",
+            "91-180": "273.69",
+            "181+": "143.21"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 838,
+            "1-30": 69,
+            "31-60": 51,
+            "61-90": 27,
+            "91-180": 21,
+            "181+": 17
+          },
+          "overdue_gbp": "1884.09",
+          "overdue_pct": "15.6449",
+          "aged_181_plus_pct": "1.1892",
+          "oldest_overdue_days": 386,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 12,
+          "top_181_plus_party_share_pct": "30.4169",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12042.87",
+              "actual_signed_gbp": "-12042.87",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "126.05",
+              "actual_signed_gbp": "126.05",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-05-31",
+          "invoice_outstanding_gbp": "11697.03",
+          "unapplied_advances_and_credits_gbp": "137.23",
+          "ageing_gbp": {
+            "CURRENT": "9794.58",
+            "1-30": "858.95",
+            "31-60": "451.01",
+            "61-90": "150.28",
+            "91-180": "230.01",
+            "181+": "212.20"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 851,
+            "1-30": 92,
+            "31-60": 44,
+            "61-90": 22,
+            "91-180": 20,
+            "181+": 22
+          },
+          "overdue_gbp": "1902.45",
+          "overdue_pct": "16.2644",
+          "aged_181_plus_pct": "1.8141",
+          "oldest_overdue_days": 417,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 16,
+          "top_181_plus_party_share_pct": "20.5278",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-11697.03",
+              "actual_signed_gbp": "-11697.03",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "137.23",
+              "actual_signed_gbp": "137.23",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-06-30",
+          "invoice_outstanding_gbp": "11675.57",
+          "unapplied_advances_and_credits_gbp": "145.77",
+          "ageing_gbp": {
+            "CURRENT": "10183.53",
+            "1-30": "517.88",
+            "31-60": "458.96",
+            "61-90": "110.33",
+            "91-180": "194.21",
+            "181+": "210.66"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 897,
+            "1-30": 67,
+            "31-60": 51,
+            "61-90": 15,
+            "91-180": 21,
+            "181+": 23
+          },
+          "overdue_gbp": "1492.04",
+          "overdue_pct": "12.7792",
+          "aged_181_plus_pct": "1.8043",
+          "oldest_overdue_days": 447,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 15,
+          "top_181_plus_party_share_pct": "36.3619",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-11675.57",
+              "actual_signed_gbp": "-11675.57",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "145.77",
+              "actual_signed_gbp": "145.77",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-07-31",
+          "invoice_outstanding_gbp": "10315.50",
+          "unapplied_advances_and_credits_gbp": "155.34",
+          "ageing_gbp": {
+            "CURRENT": "8836.44",
+            "1-30": "644.32",
+            "31-60": "318.96",
+            "61-90": "166.85",
+            "91-180": "82.71",
+            "181+": "266.22"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 848,
+            "1-30": 77,
+            "31-60": 43,
+            "61-90": 17,
+            "91-180": 13,
+            "181+": 28
+          },
+          "overdue_gbp": "1479.06",
+          "overdue_pct": "14.3382",
+          "aged_181_plus_pct": "2.5808",
+          "oldest_overdue_days": 478,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 17,
+          "top_181_plus_party_share_pct": "17.1024",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-10315.50",
+              "actual_signed_gbp": "-10315.50",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "155.34",
+              "actual_signed_gbp": "155.34",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-08-31",
+          "invoice_outstanding_gbp": "10904.02",
+          "unapplied_advances_and_credits_gbp": "177.51",
+          "ageing_gbp": {
+            "CURRENT": "9444.05",
+            "1-30": "628.56",
+            "31-60": "401.96",
+            "61-90": "105.04",
+            "91-180": "62.67",
+            "181+": "261.74"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 896,
+            "1-30": 88,
+            "31-60": 51,
+            "61-90": 17,
+            "91-180": 10,
+            "181+": 33
+          },
+          "overdue_gbp": "1459.97",
+          "overdue_pct": "13.3893",
+          "aged_181_plus_pct": "2.4004",
+          "oldest_overdue_days": 509,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "15.7752",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-10904.02",
+              "actual_signed_gbp": "-10904.02",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "177.51",
+              "actual_signed_gbp": "177.51",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-09-30",
+          "invoice_outstanding_gbp": "12491.29",
+          "unapplied_advances_and_credits_gbp": "183.50",
+          "ageing_gbp": {
+            "CURRENT": "10830.78",
+            "1-30": "730.48",
+            "31-60": "398.16",
+            "61-90": "246.85",
+            "91-180": "49.92",
+            "181+": "235.10"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 943,
+            "1-30": 85,
+            "31-60": 51,
+            "61-90": 27,
+            "91-180": 8,
+            "181+": 30
+          },
+          "overdue_gbp": "1660.51",
+          "overdue_pct": "13.2933",
+          "aged_181_plus_pct": "1.8821",
+          "oldest_overdue_days": 539,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 18,
+          "top_181_plus_party_share_pct": "17.2692",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12491.29",
+              "actual_signed_gbp": "-12491.29",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "183.50",
+              "actual_signed_gbp": "183.50",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-10-31",
+          "invoice_outstanding_gbp": "12813.08",
+          "unapplied_advances_and_credits_gbp": "212.38",
+          "ageing_gbp": {
+            "CURRENT": "11113.73",
+            "1-30": "912.77",
+            "31-60": "486.90",
+            "61-90": "51.99",
+            "91-180": "64.84",
+            "181+": "182.85"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 929,
+            "1-30": 90,
+            "31-60": 61,
+            "61-90": 13,
+            "91-180": 11,
+            "181+": 28
+          },
+          "overdue_gbp": "1699.35",
+          "overdue_pct": "13.2626",
+          "aged_181_plus_pct": "1.4271",
+          "oldest_overdue_days": 570,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 18,
+          "top_181_plus_party_share_pct": "14.5310",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12813.08",
+              "actual_signed_gbp": "-12813.08",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "212.38",
+              "actual_signed_gbp": "212.38",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-11-30",
+          "invoice_outstanding_gbp": "14804.15",
+          "unapplied_advances_and_credits_gbp": "223.53",
+          "ageing_gbp": {
+            "CURRENT": "12925.24",
+            "1-30": "847.32",
+            "31-60": "602.28",
+            "61-90": "170.21",
+            "91-180": "75.76",
+            "181+": "183.34"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1083,
+            "1-30": 79,
+            "31-60": 59,
+            "61-90": 20,
+            "91-180": 10,
+            "181+": 29
+          },
+          "overdue_gbp": "1878.91",
+          "overdue_pct": "12.6918",
+          "aged_181_plus_pct": "1.2384",
+          "oldest_overdue_days": 600,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "14.4922",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-14804.15",
+              "actual_signed_gbp": "-14804.15",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "223.53",
+              "actual_signed_gbp": "223.53",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2022-12-31",
+          "invoice_outstanding_gbp": "14817.47",
+          "unapplied_advances_and_credits_gbp": "257.90",
+          "ageing_gbp": {
+            "CURRENT": "12444.93",
+            "1-30": "1248.42",
+            "31-60": "569.44",
+            "61-90": "261.94",
+            "91-180": "108.72",
+            "181+": "184.02"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1187,
+            "1-30": 104,
+            "31-60": 48,
+            "61-90": 23,
+            "91-180": 11,
+            "181+": 29
+          },
+          "overdue_gbp": "2372.54",
+          "overdue_pct": "16.0118",
+          "aged_181_plus_pct": "1.2419",
+          "oldest_overdue_days": 631,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 18,
+          "top_181_plus_party_share_pct": "14.4386",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-14817.47",
+              "actual_signed_gbp": "-14817.47",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "257.90",
+              "actual_signed_gbp": "257.90",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-01-31",
+          "invoice_outstanding_gbp": "14860.29",
+          "unapplied_advances_and_credits_gbp": "272.31",
+          "ageing_gbp": {
+            "CURRENT": "12775.23",
+            "1-30": "1001.75",
+            "31-60": "564.59",
+            "61-90": "220.07",
+            "91-180": "94.65",
+            "181+": "204.00"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1138,
+            "1-30": 120,
+            "31-60": 63,
+            "61-90": 18,
+            "91-180": 10,
+            "181+": 31
+          },
+          "overdue_gbp": "2085.06",
+          "overdue_pct": "14.0311",
+          "aged_181_plus_pct": "1.3728",
+          "oldest_overdue_days": 662,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 18,
+          "top_181_plus_party_share_pct": "15.0392",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-14860.29",
+              "actual_signed_gbp": "-14860.29",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "272.31",
+              "actual_signed_gbp": "272.31",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-02-28",
+          "invoice_outstanding_gbp": "12418.79",
+          "unapplied_advances_and_credits_gbp": "275.94",
+          "ageing_gbp": {
+            "CURRENT": "10268.88",
+            "1-30": "1109.74",
+            "31-60": "623.61",
+            "61-90": "129.55",
+            "91-180": "83.58",
+            "181+": "203.43"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 895,
+            "1-30": 105,
+            "31-60": 76,
+            "61-90": 22,
+            "91-180": 8,
+            "181+": 30
+          },
+          "overdue_gbp": "2149.91",
+          "overdue_pct": "17.3118",
+          "aged_181_plus_pct": "1.6381",
+          "oldest_overdue_days": 690,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 17,
+          "top_181_plus_party_share_pct": "15.0814",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12418.79",
+              "actual_signed_gbp": "-12418.79",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "275.94",
+              "actual_signed_gbp": "275.94",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-03-31",
+          "invoice_outstanding_gbp": "12308.32",
+          "unapplied_advances_and_credits_gbp": "290.56",
+          "ageing_gbp": {
+            "CURRENT": "10457.94",
+            "1-30": "777.15",
+            "31-60": "620.37",
+            "61-90": "165.68",
+            "91-180": "56.41",
+            "181+": "230.77"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 871,
+            "1-30": 94,
+            "31-60": 55,
+            "61-90": 22,
+            "91-180": 9,
+            "181+": 31
+          },
+          "overdue_gbp": "1850.38",
+          "overdue_pct": "15.0336",
+          "aged_181_plus_pct": "1.8749",
+          "oldest_overdue_days": 721,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "14.7983",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12308.32",
+              "actual_signed_gbp": "-12308.32",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "290.56",
+              "actual_signed_gbp": "290.56",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-04-30",
+          "invoice_outstanding_gbp": "12562.00",
+          "unapplied_advances_and_credits_gbp": "313.60",
+          "ageing_gbp": {
+            "CURRENT": "10709.96",
+            "1-30": "998.16",
+            "31-60": "408.24",
+            "61-90": "172.04",
+            "91-180": "71.71",
+            "181+": "201.89"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 905,
+            "1-30": 92,
+            "31-60": 47,
+            "61-90": 22,
+            "91-180": 10,
+            "181+": 31
+          },
+          "overdue_gbp": "1852.04",
+          "overdue_pct": "14.7432",
+          "aged_181_plus_pct": "1.6071",
+          "oldest_overdue_days": 751,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 18,
+          "top_181_plus_party_share_pct": "15.1964",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12562.00",
+              "actual_signed_gbp": "-12562.00",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "313.60",
+              "actual_signed_gbp": "313.60",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-05-31",
+          "invoice_outstanding_gbp": "12747.03",
+          "unapplied_advances_and_credits_gbp": "331.84",
+          "ageing_gbp": {
+            "CURRENT": "10891.30",
+            "1-30": "750.08",
+            "31-60": "685.67",
+            "61-90": "137.23",
+            "91-180": "81.32",
+            "181+": "201.43"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 963,
+            "1-30": 90,
+            "31-60": 57,
+            "61-90": 16,
+            "91-180": 14,
+            "181+": 29
+          },
+          "overdue_gbp": "1855.73",
+          "overdue_pct": "14.5581",
+          "aged_181_plus_pct": "1.5802",
+          "oldest_overdue_days": 782,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 18,
+          "top_181_plus_party_share_pct": "15.2311",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12747.03",
+              "actual_signed_gbp": "-12747.03",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "331.84",
+              "actual_signed_gbp": "331.84",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-06-30",
+          "invoice_outstanding_gbp": "11395.00",
+          "unapplied_advances_and_credits_gbp": "348.41",
+          "ageing_gbp": {
+            "CURRENT": "10008.08",
+            "1-30": "650.00",
+            "31-60": "346.85",
+            "61-90": "106.92",
+            "91-180": "73.52",
+            "181+": "209.63"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 938,
+            "1-30": 76,
+            "31-60": 50,
+            "61-90": 14,
+            "91-180": 12,
+            "181+": 33
+          },
+          "overdue_gbp": "1386.92",
+          "overdue_pct": "12.1713",
+          "aged_181_plus_pct": "1.8397",
+          "oldest_overdue_days": 812,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "14.6353",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-11395.00",
+              "actual_signed_gbp": "-11395.00",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "348.41",
+              "actual_signed_gbp": "348.41",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-07-31",
+          "invoice_outstanding_gbp": "12854.05",
+          "unapplied_advances_and_credits_gbp": "362.44",
+          "ageing_gbp": {
+            "CURRENT": "11347.58",
+            "1-30": "710.77",
+            "31-60": "387.23",
+            "61-90": "123.02",
+            "91-180": "59.39",
+            "181+": "226.06"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 970,
+            "1-30": 88,
+            "31-60": 43,
+            "61-90": 13,
+            "91-180": 11,
+            "181+": 35
+          },
+          "overdue_gbp": "1506.47",
+          "overdue_pct": "11.7198",
+          "aged_181_plus_pct": "1.7587",
+          "oldest_overdue_days": 843,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "16.0577",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12854.05",
+              "actual_signed_gbp": "-12854.05",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "362.44",
+              "actual_signed_gbp": "362.44",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-08-31",
+          "invoice_outstanding_gbp": "13027.59",
+          "unapplied_advances_and_credits_gbp": "367.33",
+          "ageing_gbp": {
+            "CURRENT": "11117.51",
+            "1-30": "1081.82",
+            "31-60": "425.64",
+            "61-90": "72.91",
+            "91-180": "83.57",
+            "181+": "246.14"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 961,
+            "1-30": 96,
+            "31-60": 47,
+            "61-90": 12,
+            "91-180": 10,
+            "181+": 39
+          },
+          "overdue_gbp": "1910.08",
+          "overdue_pct": "14.6618",
+          "aged_181_plus_pct": "1.8894",
+          "oldest_overdue_days": 874,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 20,
+          "top_181_plus_party_share_pct": "14.7477",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13027.59",
+              "actual_signed_gbp": "-13027.59",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "367.33",
+              "actual_signed_gbp": "367.33",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-09-30",
+          "invoice_outstanding_gbp": "13394.10",
+          "unapplied_advances_and_credits_gbp": "378.82",
+          "ageing_gbp": {
+            "CURRENT": "11530.30",
+            "1-30": "680.96",
+            "31-60": "658.96",
+            "61-90": "199.11",
+            "91-180": "87.33",
+            "181+": "237.44"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 979,
+            "1-30": 84,
+            "31-60": 59,
+            "61-90": 21,
+            "91-180": 9,
+            "181+": 37
+          },
+          "overdue_gbp": "1863.80",
+          "overdue_pct": "13.9151",
+          "aged_181_plus_pct": "1.7727",
+          "oldest_overdue_days": 904,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 18,
+          "top_181_plus_party_share_pct": "17.6044",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13394.10",
+              "actual_signed_gbp": "-13394.10",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "378.82",
+              "actual_signed_gbp": "378.82",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-10-31",
+          "invoice_outstanding_gbp": "14760.06",
+          "unapplied_advances_and_credits_gbp": "394.52",
+          "ageing_gbp": {
+            "CURRENT": "12657.43",
+            "1-30": "869.44",
+            "31-60": "526.91",
+            "61-90": "332.39",
+            "91-180": "150.23",
+            "181+": "223.66"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1078,
+            "1-30": 78,
+            "31-60": 54,
+            "61-90": 24,
+            "91-180": 12,
+            "181+": 36
+          },
+          "overdue_gbp": "2102.63",
+          "overdue_pct": "14.2454",
+          "aged_181_plus_pct": "1.5153",
+          "oldest_overdue_days": 935,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 18,
+          "top_181_plus_party_share_pct": "16.2300",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-14760.06",
+              "actual_signed_gbp": "-14760.06",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "394.52",
+              "actual_signed_gbp": "394.52",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-11-30",
+          "invoice_outstanding_gbp": "15495.92",
+          "unapplied_advances_and_credits_gbp": "403.10",
+          "ageing_gbp": {
+            "CURRENT": "13281.04",
+            "1-30": "993.83",
+            "31-60": "465.90",
+            "61-90": "317.02",
+            "91-180": "179.52",
+            "181+": "258.61"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1180,
+            "1-30": 97,
+            "31-60": 43,
+            "61-90": 26,
+            "91-180": 13,
+            "181+": 37
+          },
+          "overdue_gbp": "2214.88",
+          "overdue_pct": "14.2933",
+          "aged_181_plus_pct": "1.6689",
+          "oldest_overdue_days": 965,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 17,
+          "top_181_plus_party_share_pct": "21.4068",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-15495.92",
+              "actual_signed_gbp": "-15495.92",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "403.10",
+              "actual_signed_gbp": "403.10",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2023-12-31",
+          "invoice_outstanding_gbp": "16996.69",
+          "unapplied_advances_and_credits_gbp": "408.23",
+          "ageing_gbp": {
+            "CURRENT": "14793.70",
+            "1-30": "839.85",
+            "31-60": "687.38",
+            "61-90": "223.25",
+            "91-180": "174.00",
+            "181+": "278.51"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1316,
+            "1-30": 105,
+            "31-60": 64,
+            "61-90": 21,
+            "91-180": 14,
+            "181+": 39
+          },
+          "overdue_gbp": "2202.99",
+          "overdue_pct": "12.9613",
+          "aged_181_plus_pct": "1.6386",
+          "oldest_overdue_days": 996,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 20,
+          "top_181_plus_party_share_pct": "19.8772",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-16996.69",
+              "actual_signed_gbp": "-16996.69",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "408.23",
+              "actual_signed_gbp": "408.23",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-01-31",
+          "invoice_outstanding_gbp": "16499.19",
+          "unapplied_advances_and_credits_gbp": "439.20",
+          "ageing_gbp": {
+            "CURRENT": "14070.26",
+            "1-30": "923.92",
+            "31-60": "521.63",
+            "61-90": "468.58",
+            "91-180": "160.43",
+            "181+": "354.37"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1236,
+            "1-30": 115,
+            "31-60": 64,
+            "61-90": 31,
+            "91-180": 14,
+            "181+": 43
+          },
+          "overdue_gbp": "2428.93",
+          "overdue_pct": "14.7215",
+          "aged_181_plus_pct": "2.1478",
+          "oldest_overdue_days": 1027,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 21,
+          "top_181_plus_party_share_pct": "15.8591",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-16499.19",
+              "actual_signed_gbp": "-16499.19",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "439.20",
+              "actual_signed_gbp": "439.20",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-02-29",
+          "invoice_outstanding_gbp": "14443.28",
+          "unapplied_advances_and_credits_gbp": "457.45",
+          "ageing_gbp": {
+            "CURRENT": "11589.27",
+            "1-30": "1349.06",
+            "31-60": "489.91",
+            "61-90": "213.54",
+            "91-180": "406.86",
+            "181+": "394.64"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 967,
+            "1-30": 123,
+            "31-60": 66,
+            "61-90": 26,
+            "91-180": 17,
+            "181+": 43
+          },
+          "overdue_gbp": "2854.01",
+          "overdue_pct": "19.7601",
+          "aged_181_plus_pct": "2.7323",
+          "oldest_overdue_days": 1056,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 21,
+          "top_181_plus_party_share_pct": "14.2408",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-14443.28",
+              "actual_signed_gbp": "-14443.28",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "457.45",
+              "actual_signed_gbp": "457.45",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-03-31",
+          "invoice_outstanding_gbp": "12814.39",
+          "unapplied_advances_and_credits_gbp": "484.55",
+          "ageing_gbp": {
+            "CURRENT": "9929.91",
+            "1-30": "1084.04",
+            "31-60": "957.51",
+            "61-90": "125.79",
+            "91-180": "375.69",
+            "181+": "341.45"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 870,
+            "1-30": 110,
+            "31-60": 73,
+            "61-90": 25,
+            "91-180": 17,
+            "181+": 41
+          },
+          "overdue_gbp": "2884.48",
+          "overdue_pct": "22.5097",
+          "aged_181_plus_pct": "2.6646",
+          "oldest_overdue_days": 1087,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 19,
+          "top_181_plus_party_share_pct": "17.3583",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12814.39",
+              "actual_signed_gbp": "-12814.39",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "484.55",
+              "actual_signed_gbp": "484.55",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-04-30",
+          "invoice_outstanding_gbp": "13814.50",
+          "unapplied_advances_and_credits_gbp": "488.84",
+          "ageing_gbp": {
+            "CURRENT": "11047.32",
+            "1-30": "906.10",
+            "31-60": "713.01",
+            "61-90": "414.98",
+            "91-180": "391.39",
+            "181+": "341.70"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 974,
+            "1-30": 90,
+            "31-60": 67,
+            "61-90": 33,
+            "91-180": 19,
+            "181+": 43
+          },
+          "overdue_gbp": "2767.18",
+          "overdue_pct": "20.0310",
+          "aged_181_plus_pct": "2.4735",
+          "oldest_overdue_days": 1117,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 20,
+          "top_181_plus_party_share_pct": "17.3456",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13814.50",
+              "actual_signed_gbp": "-13814.50",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "488.84",
+              "actual_signed_gbp": "488.84",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-05-31",
+          "invoice_outstanding_gbp": "13263.03",
+          "unapplied_advances_and_credits_gbp": "493.94",
+          "ageing_gbp": {
+            "CURRENT": "10721.04",
+            "1-30": "940.43",
+            "31-60": "574.52",
+            "61-90": "235.81",
+            "91-180": "179.01",
+            "181+": "612.22"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 966,
+            "1-30": 97,
+            "31-60": 59,
+            "61-90": 28,
+            "91-180": 17,
+            "181+": 50
+          },
+          "overdue_gbp": "2541.99",
+          "overdue_pct": "19.1660",
+          "aged_181_plus_pct": "4.6160",
+          "oldest_overdue_days": 1148,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 23,
+          "top_181_plus_party_share_pct": "24.9257",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13263.03",
+              "actual_signed_gbp": "-13263.03",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "493.94",
+              "actual_signed_gbp": "493.94",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-06-30",
+          "invoice_outstanding_gbp": "14834.30",
+          "unapplied_advances_and_credits_gbp": "502.08",
+          "ageing_gbp": {
+            "CURRENT": "12204.34",
+            "1-30": "853.63",
+            "31-60": "689.04",
+            "61-90": "289.03",
+            "91-180": "166.38",
+            "181+": "631.88"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1069,
+            "1-30": 93,
+            "31-60": 60,
+            "61-90": 27,
+            "91-180": 17,
+            "181+": 53
+          },
+          "overdue_gbp": "2629.96",
+          "overdue_pct": "17.7289",
+          "aged_181_plus_pct": "4.2596",
+          "oldest_overdue_days": 1178,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 23,
+          "top_181_plus_party_share_pct": "24.1502",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-14834.30",
+              "actual_signed_gbp": "-14834.30",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "502.08",
+              "actual_signed_gbp": "502.08",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-07-31",
+          "invoice_outstanding_gbp": "13124.53",
+          "unapplied_advances_and_credits_gbp": "511.22",
+          "ageing_gbp": {
+            "CURRENT": "11151.84",
+            "1-30": "708.43",
+            "31-60": "476.07",
+            "61-90": "170.18",
+            "91-180": "254.74",
+            "181+": "363.27"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1123,
+            "1-30": 77,
+            "31-60": 57,
+            "61-90": 21,
+            "91-180": 18,
+            "181+": 54
+          },
+          "overdue_gbp": "1972.69",
+          "overdue_pct": "15.0306",
+          "aged_181_plus_pct": "2.7679",
+          "oldest_overdue_days": 1209,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 23,
+          "top_181_plus_party_share_pct": "15.2394",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13124.53",
+              "actual_signed_gbp": "-13124.53",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "511.22",
+              "actual_signed_gbp": "511.22",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-08-31",
+          "invoice_outstanding_gbp": "13595.62",
+          "unapplied_advances_and_credits_gbp": "528.14",
+          "ageing_gbp": {
+            "CURRENT": "11310.96",
+            "1-30": "967.52",
+            "31-60": "479.94",
+            "61-90": "255.82",
+            "91-180": "151.45",
+            "181+": "429.93"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1093,
+            "1-30": 116,
+            "31-60": 48,
+            "61-90": 25,
+            "91-180": 15,
+            "181+": 57
+          },
+          "overdue_gbp": "2284.66",
+          "overdue_pct": "16.8044",
+          "aged_181_plus_pct": "3.1623",
+          "oldest_overdue_days": 1240,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 23,
+          "top_181_plus_party_share_pct": "14.5512",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13595.62",
+              "actual_signed_gbp": "-13595.62",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "528.14",
+              "actual_signed_gbp": "528.14",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-09-30",
+          "invoice_outstanding_gbp": "13082.04",
+          "unapplied_advances_and_credits_gbp": "549.10",
+          "ageing_gbp": {
+            "CURRENT": "10701.20",
+            "1-30": "915.23",
+            "31-60": "645.22",
+            "61-90": "191.91",
+            "91-180": "201.00",
+            "181+": "427.48"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 994,
+            "1-30": 114,
+            "31-60": 73,
+            "61-90": 19,
+            "91-180": 14,
+            "181+": 57
+          },
+          "overdue_gbp": "2380.84",
+          "overdue_pct": "18.1993",
+          "aged_181_plus_pct": "3.2677",
+          "oldest_overdue_days": 1270,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 24,
+          "top_181_plus_party_share_pct": "14.6346",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13082.04",
+              "actual_signed_gbp": "-13082.04",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "549.10",
+              "actual_signed_gbp": "549.10",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-10-31",
+          "invoice_outstanding_gbp": "12756.49",
+          "unapplied_advances_and_credits_gbp": "553.57",
+          "ageing_gbp": {
+            "CURRENT": "10541.93",
+            "1-30": "920.54",
+            "31-60": "504.09",
+            "61-90": "223.59",
+            "91-180": "91.19",
+            "181+": "475.15"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1040,
+            "1-30": 101,
+            "31-60": 62,
+            "61-90": 31,
+            "91-180": 8,
+            "181+": 60
+          },
+          "overdue_gbp": "2214.56",
+          "overdue_pct": "17.3603",
+          "aged_181_plus_pct": "3.7248",
+          "oldest_overdue_days": 1301,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 24,
+          "top_181_plus_party_share_pct": "18.2174",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-12756.49",
+              "actual_signed_gbp": "-12756.49",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "553.57",
+              "actual_signed_gbp": "553.57",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-11-30",
+          "invoice_outstanding_gbp": "14802.03",
+          "unapplied_advances_and_credits_gbp": "557.21",
+          "ageing_gbp": {
+            "CURRENT": "12464.64",
+            "1-30": "853.95",
+            "31-60": "601.84",
+            "61-90": "306.51",
+            "91-180": "142.77",
+            "181+": "432.32"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1171,
+            "1-30": 95,
+            "31-60": 66,
+            "61-90": 30,
+            "91-180": 13,
+            "181+": 58
+          },
+          "overdue_gbp": "2337.39",
+          "overdue_pct": "15.7910",
+          "aged_181_plus_pct": "2.9207",
+          "oldest_overdue_days": 1331,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 25,
+          "top_181_plus_party_share_pct": "12.8053",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-14802.03",
+              "actual_signed_gbp": "-14802.03",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "557.21",
+              "actual_signed_gbp": "557.21",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2024-12-31",
+          "invoice_outstanding_gbp": "16567.84",
+          "unapplied_advances_and_credits_gbp": "576.91",
+          "ageing_gbp": {
+            "CURRENT": "14362.95",
+            "1-30": "794.73",
+            "31-60": "531.79",
+            "61-90": "196.42",
+            "91-180": "203.44",
+            "181+": "478.51"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1372,
+            "1-30": 109,
+            "31-60": 58,
+            "61-90": 30,
+            "91-180": 16,
+            "181+": 59
+          },
+          "overdue_gbp": "2204.89",
+          "overdue_pct": "13.3083",
+          "aged_181_plus_pct": "2.8882",
+          "oldest_overdue_days": 1362,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 25,
+          "top_181_plus_party_share_pct": "18.3465",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-16567.84",
+              "actual_signed_gbp": "-16567.84",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "576.91",
+              "actual_signed_gbp": "576.91",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-01-31",
+          "invoice_outstanding_gbp": "17914.27",
+          "unapplied_advances_and_credits_gbp": "595.53",
+          "ageing_gbp": {
+            "CURRENT": "15680.59",
+            "1-30": "890.22",
+            "31-60": "503.78",
+            "61-90": "210.91",
+            "91-180": "225.34",
+            "181+": "403.43"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1366,
+            "1-30": 116,
+            "31-60": 63,
+            "61-90": 24,
+            "91-180": 20,
+            "181+": 56
+          },
+          "overdue_gbp": "2233.68",
+          "overdue_pct": "12.4687",
+          "aged_181_plus_pct": "2.2520",
+          "oldest_overdue_days": 1393,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 24,
+          "top_181_plus_party_share_pct": "14.8650",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-17914.27",
+              "actual_signed_gbp": "-17914.27",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "595.53",
+              "actual_signed_gbp": "595.53",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-02-28",
+          "invoice_outstanding_gbp": "14234.27",
+          "unapplied_advances_and_credits_gbp": "615.57",
+          "ageing_gbp": {
+            "CURRENT": "11459.19",
+            "1-30": "1350.15",
+            "31-60": "576.51",
+            "61-90": "200.50",
+            "91-180": "201.84",
+            "181+": "446.08"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1086,
+            "1-30": 132,
+            "31-60": 75,
+            "61-90": 24,
+            "91-180": 18,
+            "181+": 61
+          },
+          "overdue_gbp": "2775.08",
+          "overdue_pct": "19.4958",
+          "aged_181_plus_pct": "3.1338",
+          "oldest_overdue_days": 1421,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 24,
+          "top_181_plus_party_share_pct": "16.0308",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-14234.27",
+              "actual_signed_gbp": "-14234.27",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "615.57",
+              "actual_signed_gbp": "615.57",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-03-31",
+          "invoice_outstanding_gbp": "13536.23",
+          "unapplied_advances_and_credits_gbp": "646.42",
+          "ageing_gbp": {
+            "CURRENT": "10680.04",
+            "1-30": "1079.97",
+            "31-60": "906.68",
+            "61-90": "202.58",
+            "91-180": "101.78",
+            "181+": "565.18"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 951,
+            "1-30": 125,
+            "31-60": 97,
+            "61-90": 28,
+            "91-180": 18,
+            "181+": 66
+          },
+          "overdue_gbp": "2856.19",
+          "overdue_pct": "21.1003",
+          "aged_181_plus_pct": "4.1753",
+          "oldest_overdue_days": 1452,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 24,
+          "top_181_plus_party_share_pct": "13.9265",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13536.23",
+              "actual_signed_gbp": "-13536.23",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "646.42",
+              "actual_signed_gbp": "646.42",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-04-30",
+          "invoice_outstanding_gbp": "13707.54",
+          "unapplied_advances_and_credits_gbp": "651.81",
+          "ageing_gbp": {
+            "CURRENT": "11062.48",
+            "1-30": "958.44",
+            "31-60": "679.62",
+            "61-90": "372.87",
+            "91-180": "78.74",
+            "181+": "555.39"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1051,
+            "1-30": 94,
+            "31-60": 81,
+            "61-90": 46,
+            "91-180": 14,
+            "181+": 66
+          },
+          "overdue_gbp": "2645.06",
+          "overdue_pct": "19.2964",
+          "aged_181_plus_pct": "4.0517",
+          "oldest_overdue_days": 1482,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 25,
+          "top_181_plus_party_share_pct": "12.8756",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13707.54",
+              "actual_signed_gbp": "-13707.54",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "651.81",
+              "actual_signed_gbp": "651.81",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-05-31",
+          "invoice_outstanding_gbp": "13653.93",
+          "unapplied_advances_and_credits_gbp": "673.08",
+          "ageing_gbp": {
+            "CURRENT": "11244.25",
+            "1-30": "1024.16",
+            "31-60": "463.29",
+            "61-90": "308.67",
+            "91-180": "93.95",
+            "181+": "519.61"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1042,
+            "1-30": 97,
+            "31-60": 51,
+            "61-90": 31,
+            "91-180": 15,
+            "181+": 67
+          },
+          "overdue_gbp": "2409.68",
+          "overdue_pct": "17.6483",
+          "aged_181_plus_pct": "3.8056",
+          "oldest_overdue_days": 1513,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 26,
+          "top_181_plus_party_share_pct": "11.5413",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13653.93",
+              "actual_signed_gbp": "-13653.93",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "673.08",
+              "actual_signed_gbp": "673.08",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-06-30",
+          "invoice_outstanding_gbp": "14210.71",
+          "unapplied_advances_and_credits_gbp": "679.52",
+          "ageing_gbp": {
+            "CURRENT": "11970.23",
+            "1-30": "811.98",
+            "31-60": "627.75",
+            "61-90": "134.20",
+            "91-180": "132.43",
+            "181+": "534.12"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1081,
+            "1-30": 95,
+            "31-60": 65,
+            "61-90": 14,
+            "91-180": 16,
+            "181+": 71
+          },
+          "overdue_gbp": "2240.48",
+          "overdue_pct": "15.7661",
+          "aged_181_plus_pct": "3.7586",
+          "oldest_overdue_days": 1543,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 26,
+          "top_181_plus_party_share_pct": "11.2278",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-14210.71",
+              "actual_signed_gbp": "-14210.71",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "679.52",
+              "actual_signed_gbp": "679.52",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-07-31",
+          "invoice_outstanding_gbp": "14937.75",
+          "unapplied_advances_and_credits_gbp": "688.92",
+          "ageing_gbp": {
+            "CURRENT": "12861.27",
+            "1-30": "698.66",
+            "31-60": "478.92",
+            "61-90": "213.91",
+            "91-180": "179.72",
+            "181+": "505.27"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1170,
+            "1-30": 94,
+            "31-60": 60,
+            "61-90": 20,
+            "91-180": 21,
+            "181+": 67
+          },
+          "overdue_gbp": "2076.48",
+          "overdue_pct": "13.9009",
+          "aged_181_plus_pct": "3.3825",
+          "oldest_overdue_days": 1574,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 26,
+          "top_181_plus_party_share_pct": "11.8689",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-14937.75",
+              "actual_signed_gbp": "-14937.75",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "688.92",
+              "actual_signed_gbp": "688.92",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-08-31",
+          "invoice_outstanding_gbp": "15453.91",
+          "unapplied_advances_and_credits_gbp": "700.94",
+          "ageing_gbp": {
+            "CURRENT": "12695.25",
+            "1-30": "1412.02",
+            "31-60": "432.28",
+            "61-90": "149.79",
+            "91-180": "224.75",
+            "181+": "539.82"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1207,
+            "1-30": 124,
+            "31-60": 59,
+            "61-90": 21,
+            "91-180": 23,
+            "181+": 72
+          },
+          "overdue_gbp": "2758.66",
+          "overdue_pct": "17.8509",
+          "aged_181_plus_pct": "3.4931",
+          "oldest_overdue_days": 1605,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 26,
+          "top_181_plus_party_share_pct": "11.1093",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-15453.91",
+              "actual_signed_gbp": "-15453.91",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "700.94",
+              "actual_signed_gbp": "700.94",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-09-30",
+          "invoice_outstanding_gbp": "13839.79",
+          "unapplied_advances_and_credits_gbp": "721.26",
+          "ageing_gbp": {
+            "CURRENT": "11303.61",
+            "1-30": "693.43",
+            "31-60": "921.98",
+            "61-90": "127.72",
+            "91-180": "222.01",
+            "181+": "571.04"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1132,
+            "1-30": 95,
+            "31-60": 74,
+            "61-90": 20,
+            "91-180": 22,
+            "181+": 74
+          },
+          "overdue_gbp": "2536.18",
+          "overdue_pct": "18.3253",
+          "aged_181_plus_pct": "4.1261",
+          "oldest_overdue_days": 1635,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 27,
+          "top_181_plus_party_share_pct": "11.7715",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-13839.79",
+              "actual_signed_gbp": "-13839.79",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "721.26",
+              "actual_signed_gbp": "721.26",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-10-31",
+          "invoice_outstanding_gbp": "14905.42",
+          "unapplied_advances_and_credits_gbp": "727.17",
+          "ageing_gbp": {
+            "CURRENT": "12340.58",
+            "1-30": "947.47",
+            "31-60": "518.06",
+            "61-90": "293.71",
+            "91-180": "204.41",
+            "181+": "601.19"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1171,
+            "1-30": 116,
+            "31-60": 67,
+            "61-90": 31,
+            "91-180": 21,
+            "181+": 76
+          },
+          "overdue_gbp": "2564.84",
+          "overdue_pct": "17.2074",
+          "aged_181_plus_pct": "4.0334",
+          "oldest_overdue_days": 1666,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 27,
+          "top_181_plus_party_share_pct": "10.9616",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-14905.42",
+              "actual_signed_gbp": "-14905.42",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "727.17",
+              "actual_signed_gbp": "727.17",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-11-30",
+          "invoice_outstanding_gbp": "17112.94",
+          "unapplied_advances_and_credits_gbp": "737.67",
+          "ageing_gbp": {
+            "CURRENT": "14463.81",
+            "1-30": "1096.77",
+            "31-60": "502.28",
+            "61-90": "207.25",
+            "91-180": "172.96",
+            "181+": "669.87"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1272,
+            "1-30": 103,
+            "31-60": 67,
+            "61-90": 30,
+            "91-180": 17,
+            "181+": 81
+          },
+          "overdue_gbp": "2649.13",
+          "overdue_pct": "15.4803",
+          "aged_181_plus_pct": "3.9144",
+          "oldest_overdue_days": 1696,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 28,
+          "top_181_plus_party_share_pct": "10.0273",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-17112.94",
+              "actual_signed_gbp": "-17112.94",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "737.67",
+              "actual_signed_gbp": "737.67",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        },
+        {
+          "as_of": "2025-12-31",
+          "invoice_outstanding_gbp": "19845.05",
+          "unapplied_advances_and_credits_gbp": "755.75",
+          "ageing_gbp": {
+            "CURRENT": "17209.41",
+            "1-30": "939.42",
+            "31-60": "577.97",
+            "61-90": "265.15",
+            "91-180": "161.85",
+            "181+": "691.25"
+          },
+          "open_invoice_counts": {
+            "CURRENT": 1470,
+            "1-30": 110,
+            "31-60": 71,
+            "61-90": 26,
+            "91-180": 18,
+            "181+": 82
+          },
+          "overdue_gbp": "2635.64",
+          "overdue_pct": "13.2811",
+          "aged_181_plus_pct": "3.4832",
+          "oldest_overdue_days": 1727,
+          "overdue_zero_term_gbp": "0",
+          "parties_with_181_plus": 28,
+          "top_181_plus_party_share_pct": "10.7313",
+          "gl_reconciliation": {
+            "2100": {
+              "expected_signed_gbp": "-19845.05",
+              "actual_signed_gbp": "-19845.05",
+              "difference_gbp": "0.00"
+            },
+            "1510": {
+              "expected_signed_gbp": "755.75",
+              "actual_signed_gbp": "755.75",
+              "difference_gbp": "0.00"
+            }
+          },
+          "gl_pass": true
+        }
+      ]
+    }
+  },
+  "budget_status": "DRAFT",
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Rebuilt GBP stages 22\u201333 and 240 independent monthly AR/AP GL checks, including the additional opening equity and the frozen economic transfer schedule. Commercial ageing screen passes; formal approval, FX, budget approval and PostgreSQL certification remain pending. No parent or SQL changes."
+}

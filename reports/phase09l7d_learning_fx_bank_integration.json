@@ -1,0 +1,232 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\ageing_financial_learning_8aqew7xg",
+  "canonical_manifest_sha256": "9d74e359e93ad3411443871bfe4231da72ec4534d18b0dab8e1f4b6c407a9adf",
+  "configuration_sha256": "24adf99f23e03b5d2fbb537073394c494404e19b231bb0e0935eebaf9b53e32e",
+  "commercial_integration_sha256": "b9b61d2374a9fd3139ef3eb883d17df9b3435b69bb0656af5bc805ff605a0742",
+  "subledger_plan_sha256": "7065b95bac995a26a528c7d774e307351b42a2f9b514f6ecac10b6f7b99d0614",
+  "commercial_workspace": "data\\calibration\\learning\\fx_learning_commercial_b27zqpih",
+  "subledger_plan_path": "data\\calibration\\learning\\fx_learning_subledger__o3ezbw4",
+  "plan_path": "data\\calibration\\learning\\fx_learning_bank_mp9nznfl",
+  "table_count": 3,
+  "row_counts": {
+    "bank_transactions": 72919,
+    "opening_journal_entries": 16,
+    "opening_journal_entry_lines": 32
+  },
+  "bank_transactions": 72919,
+  "bank_accounts": {
+    "1": {
+      "currency": "GBP",
+      "opening": "14200",
+      "minimum": "5177.31",
+      "conservative_minimum": "5053.65",
+      "inflow": "62110.97",
+      "outflow": "65393.04",
+      "closing": "10917.93",
+      "net_transaction_value_gbp": "-3282.07"
+    },
+    "2": {
+      "currency": "GBP",
+      "opening": "5400",
+      "minimum": "5036.28",
+      "conservative_minimum": "5006.81",
+      "inflow": "84692.41",
+      "outflow": "72988.75",
+      "closing": "17103.66",
+      "net_transaction_value_gbp": "11703.66"
+    },
+    "3": {
+      "currency": "GBP",
+      "opening": "7400",
+      "minimum": "5104.97",
+      "conservative_minimum": "5064.76",
+      "inflow": "78519.96",
+      "outflow": "73230.05",
+      "closing": "12689.91",
+      "net_transaction_value_gbp": "5289.91"
+    },
+    "4": {
+      "currency": "GBP",
+      "opening": "6600",
+      "minimum": "5100.78",
+      "conservative_minimum": "5096.00",
+      "inflow": "70075.65",
+      "outflow": "67082.81",
+      "closing": "9592.84",
+      "net_transaction_value_gbp": "2992.84"
+    },
+    "5": {
+      "currency": "GBP",
+      "opening": "11500",
+      "minimum": "5026.98",
+      "conservative_minimum": "5010.24",
+      "inflow": "78859.09",
+      "outflow": "85332.11",
+      "closing": "5026.98",
+      "net_transaction_value_gbp": "-6473.02"
+    },
+    "6": {
+      "currency": "GBP",
+      "opening": "9700",
+      "minimum": "5169.58",
+      "conservative_minimum": "5050.01",
+      "inflow": "73126.73",
+      "outflow": "76304.60",
+      "closing": "6522.13",
+      "net_transaction_value_gbp": "-3177.87"
+    },
+    "7": {
+      "currency": "GBP",
+      "opening": "7500",
+      "minimum": "5086.82",
+      "conservative_minimum": "5082.39",
+      "inflow": "59869.23",
+      "outflow": "57438.76",
+      "closing": "9930.47",
+      "net_transaction_value_gbp": "2430.47"
+    },
+    "8": {
+      "currency": "GBP",
+      "opening": "5200",
+      "minimum": "5200",
+      "conservative_minimum": "5200",
+      "inflow": "80013.95",
+      "outflow": "69466.00",
+      "closing": "15747.95",
+      "net_transaction_value_gbp": "10547.95"
+    },
+    "9": {
+      "currency": "GBP",
+      "opening": "11300",
+      "minimum": "5177.67",
+      "conservative_minimum": "5060.14",
+      "inflow": "58987.66",
+      "outflow": "60895.28",
+      "closing": "9392.38",
+      "net_transaction_value_gbp": "-1907.62"
+    },
+    "10": {
+      "currency": "GBP",
+      "opening": "9600",
+      "minimum": "5119.36",
+      "conservative_minimum": "5058.97",
+      "inflow": "70732.30",
+      "outflow": "75183.16",
+      "closing": "5149.14",
+      "net_transaction_value_gbp": "-4450.86"
+    },
+    "11": {
+      "currency": "GBP",
+      "opening": "6200",
+      "minimum": "5501.26",
+      "conservative_minimum": "5495.63",
+      "inflow": "62332.71",
+      "outflow": "55212.31",
+      "closing": "13320.40",
+      "net_transaction_value_gbp": "7120.40"
+    },
+    "12": {
+      "currency": "GBP",
+      "opening": "5500",
+      "minimum": "5470.40",
+      "conservative_minimum": "5470.40",
+      "inflow": "68870.17",
+      "outflow": "64789.29",
+      "closing": "9580.88",
+      "net_transaction_value_gbp": "4080.88"
+    },
+    "13": {
+      "currency": "EUR",
+      "opening": "0",
+      "minimum": "0",
+      "conservative_minimum": "0",
+      "inflow": "58426.14",
+      "outflow": "33592.17",
+      "closing": "24833.97",
+      "net_transaction_value_gbp": "21308.66"
+    },
+    "14": {
+      "currency": "USD",
+      "opening": "0",
+      "minimum": "0",
+      "conservative_minimum": "0",
+      "inflow": "63283.40",
+      "outflow": "37395.11",
+      "closing": "25888.29",
+      "net_transaction_value_gbp": "20196.18"
+    }
+  },
+  "foreign_bank_ids": {
+    "EUR": "13",
+    "USD": "14"
+  },
+  "foreign_cashflows": {
+    "customer_payment": 2853,
+    "supplier_payment": 5464,
+    "customer_refund": 111,
+    "supplier_refund": 164
+  },
+  "matched_foreign_cashflows": 8592,
+  "matched_cash_documents": 71600,
+  "bank_transaction_ids_preserved": true,
+  "frozen_transfers_preserved": true,
+  "transfers_checked": 20,
+  "transfer_legs_checked": 40,
+  "opening_funding": {
+    "before": {
+      "opening_cash_gbp": "93200",
+      "opening_inventory_gbp": "25057.16",
+      "opening_equity_gbp": "118257.16",
+      "opening_debits_gbp": "118257.16",
+      "opening_credits_gbp": "118257.16"
+    },
+    "after": {
+      "opening_cash_gbp": "100100",
+      "opening_inventory_gbp": "25057.16",
+      "opening_equity_gbp": "125157.16",
+      "opening_debits_gbp": "125157.16",
+      "opening_credits_gbp": "125157.16"
+    },
+    "additional_funding_by_bank_gbp": {
+      "1": "1300",
+      "2": "200",
+      "3": "1200",
+      "4": "500",
+      "5": "1300",
+      "6": "200",
+      "7": "600",
+      "9": "500",
+      "10": "1100"
+    },
+    "opening_journals_adjusted": 9,
+    "additional_opening_equity_gbp": "6900"
+  },
+  "gbp_opening_cash": "100100",
+  "gbp_closing_cash": "124974.67",
+  "minimum_gbp_bank_balance": "5026.98",
+  "minimum_conservative_gbp_bank_balance": "5006.81",
+  "foreign_closing_cash": {
+    "EUR": "24833.97",
+    "USD": "25888.29"
+  },
+  "independent_cash_replay_pass": true,
+  "bank_cash_replay_pass": true,
+  "opening_funding_reconciled": true,
+  "projected_reserve_pass": true,
+  "bank_funding_final": true,
+  "bank_carrying_values_complete": false,
+  "sha256": {
+    "bank_transactions.csv": "17718bd930d8b980bb2ff87badd94dc36d625da543d1afda5dd8eb109b2fb726",
+    "opening_journal_entries.csv": "e252a2a6f06bd5aac246f4f7e3c3d500626589040471b94f733c4a576b182c99",
+    "opening_journal_entry_lines.csv": "349041782924997511a6c2110a3b91a21ddb076ca70d8d834df6a03503d94906"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "ageing_realism_approved": false,
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Isolated physical bank transactions and opening journal subset. Exact cash rerouting, GBP reserve and nonnegative native-currency balances, unchanged transfer economics, and paired opening GBP equity funding. Foreign carrying values, inventory, GL, reconciliation, budget and SQL pending. Do not load."
+}

@@ -1,0 +1,233 @@
+{
+  "validation_pass": true,
+  "profile": "learning",
+  "workspace": "data\\calibration\\learning\\ageing_financial_learning_8aqew7xg",
+  "canonical_manifest_sha256": "9d74e359e93ad3411443871bfe4231da72ec4534d18b0dab8e1f4b6c407a9adf",
+  "configuration_sha256": "24adf99f23e03b5d2fbb537073394c494404e19b231bb0e0935eebaf9b53e32e",
+  "commercial_integration_sha256": "b9b61d2374a9fd3139ef3eb883d17df9b3435b69bb0656af5bc805ff605a0742",
+  "bank_integration_sha256": "2ee99a42b137075fb44d392a13ddaf04f30d96987dbb148a9bdfe981528162ba",
+  "inventory_procurement_sha256": "d00fe12bd257100dea74e4b99ae01a01d1b8a35344ffbbee03027cfc8b35e076",
+  "commercial_workspace": "data\\calibration\\learning\\fx_learning_commercial_b27zqpih",
+  "bank_workspace": "data\\calibration\\learning\\fx_learning_bank_mp9nznfl",
+  "inventory_workspace": "data\\calibration\\learning\\fx_learning_inventory_rtxzok73",
+  "subledger_plan_sha256": "7065b95bac995a26a528c7d774e307351b42a2f9b514f6ecac10b6f7b99d0614",
+  "plan_path": "data\\calibration\\learning\\fx_learning_valuation_9xmnvpsc",
+  "file_count": 6,
+  "row_counts": {
+    "customer_realised_fx": 2964,
+    "customer_open_carrying_values": 5851,
+    "supplier_realised_fx": 5635,
+    "supplier_open_carrying_values": 11111,
+    "bank_fx_carrying_events": 8592,
+    "closing_fx_valuation": 399
+  },
+  "valuation_date": "2025-12-31",
+  "closing_rates": {
+    "EUR": {
+      "rate_date": "2025-12-31",
+      "exchange_rate_id": "7007",
+      "exchange_rate_to_gbp": "0.87260000"
+    },
+    "USD": {
+      "rate_date": "2025-12-31",
+      "exchange_rate_id": "7010",
+      "exchange_rate_to_gbp": "0.74263830"
+    }
+  },
+  "results": {
+    "customer": {
+      "payment_allocation": 2853,
+      "net_realised_gain_gbp": "33.92",
+      "refund": 111,
+      "foreign_documents": {
+        "invoice": 2845,
+        "payment": 2853,
+        "credit_note": 153
+      },
+      "foreign_events": 2964,
+      "foreign_open_positions": 80,
+      "gross_realised_gains_gbp": "334.12",
+      "gross_realised_losses_gbp": "300.20",
+      "net_realised_gain_by_currency_gbp": {
+        "USD": "17.95",
+        "EUR": "15.97"
+      },
+      "closing_native_by_document_type": {
+        "credit_note": {
+          "GBP": "640.83",
+          "EUR": "43.01",
+          "USD": "61.89"
+        },
+        "invoice": {
+          "GBP": "16346.00",
+          "EUR": "701.68",
+          "USD": "1050.47"
+        },
+        "payment": {
+          "GBP": "0.00",
+          "USD": "0.00",
+          "EUR": "0.00"
+        }
+      },
+      "recognised_controls_signed_gbp": {
+        "1200": "877445.08",
+        "2400": "-862199.11"
+      },
+      "released_controls_signed_gbp": {
+        "2400": "-861474.14",
+        "1200": "859708.35"
+      },
+      "historical_controls_signed_gbp": {
+        "2400": "-724.97",
+        "1200": "17736.73"
+      },
+      "foreign_document_count": 5851,
+      "document_carrying_rollforward_pass": true
+    },
+    "supplier": {
+      "payment_allocation": 5464,
+      "net_realised_gain_gbp": "2.10",
+      "refund": 164,
+      "credit_note_allocation": 7,
+      "foreign_documents": {
+        "invoice": 5394,
+        "payment": 5464,
+        "credit_note": 253
+      },
+      "foreign_events": 5635,
+      "foreign_open_positions": 317,
+      "gross_realised_gains_gbp": "448.42",
+      "gross_realised_losses_gbp": "446.32",
+      "net_realised_gain_by_currency_gbp": {
+        "EUR": "11.20",
+        "USD": "-9.10"
+      },
+      "closing_native_by_document_type": {
+        "credit_note": {
+          "GBP": "656.70",
+          "USD": "64.61",
+          "EUR": "46.53"
+        },
+        "invoice": {
+          "GBP": "17696.74",
+          "EUR": "1266.15",
+          "USD": "1373.73"
+        },
+        "payment": {
+          "GBP": "8.58",
+          "EUR": "0.00",
+          "USD": "0.00"
+        }
+      },
+      "recognised_controls_signed_gbp": {
+        "2100": "-510886.90",
+        "1510": "493587.60"
+      },
+      "released_controls_signed_gbp": {
+        "1510": "492832.17",
+        "2100": "-491053.14"
+      },
+      "historical_controls_signed_gbp": {
+        "1510": "755.43",
+        "2100": "-19833.76"
+      },
+      "foreign_document_count": 11111,
+      "document_carrying_rollforward_pass": true
+    }
+  },
+  "bank_accounts": {
+    "13": {
+      "currency": "EUR",
+      "closing_foreign": "24833.97",
+      "carrying_gbp": "21267.03",
+      "net_spot_movements_gbp": "21308.66",
+      "realised_gain_gbp": "-41.63",
+      "gross_realised_gains_gbp": "186.07",
+      "gross_realised_losses_gbp": "227.70",
+      "event_count": 4298,
+      "closing_gbp": "21670.12",
+      "unrealised_gain_gbp": "403.09",
+      "combined_gain_gbp": "361.46"
+    },
+    "14": {
+      "currency": "USD",
+      "closing_foreign": "25888.29",
+      "carrying_gbp": "20104.85",
+      "net_spot_movements_gbp": "20196.18",
+      "realised_gain_gbp": "-91.33",
+      "gross_realised_gains_gbp": "371.80",
+      "gross_realised_losses_gbp": "463.13",
+      "event_count": 4294,
+      "closing_gbp": "19225.64",
+      "unrealised_gain_gbp": "-879.21",
+      "combined_gain_gbp": "-970.54"
+    }
+  },
+  "bank_carrying_event_count": 8592,
+  "realised_subledger_gain_gbp": "36.02",
+  "net_realised_bank_gain_gbp": "-132.96",
+  "gross_realised_gains_gbp": "1340.41",
+  "gross_realised_losses_gbp": "1437.35",
+  "net_realised_gain_gbp": "-96.94",
+  "net_unrealised_bank_gain_gbp": "-476.12",
+  "net_unrealised_subledger_gain_gbp": "12.78",
+  "position_counts": {
+    "customer_credit_note": 61,
+    "customer_invoice": 19,
+    "supplier_credit_note": 104,
+    "supplier_invoice": 213,
+    "bank": 2
+  },
+  "net_fx_gain_by_position_gbp": {
+    "customer_credit_note": "0.62",
+    "customer_invoice": "1.68",
+    "supplier_credit_note": "-1.51",
+    "supplier_invoice": "11.99",
+    "bank": "-476.12"
+  },
+  "gross_unrealised_gains_gbp": "428.29",
+  "gross_unrealised_losses_gbp": "891.63",
+  "net_unrealised_gain_gbp": "-463.34",
+  "valuation_adjustments_signed_gbp": {
+    "2400": "0.62",
+    "1200": "1.68",
+    "1510": "-1.51",
+    "2100": "11.99",
+    "1100-EUR": "403.09",
+    "1100-USD": "-879.21"
+  },
+  "net_total_fx_gain_gbp": "-560.28",
+  "historical_subledger_controls_signed_gbp": {
+    "2400": "-724.97",
+    "1200": "17736.73",
+    "1510": "755.43",
+    "2100": "-19833.76"
+  },
+  "expected_terminal_subledger_controls_signed_gbp": {
+    "2400": "-724.35",
+    "1200": "17738.41",
+    "1510": "753.92",
+    "2100": "-19821.77"
+  },
+  "gbp_functional_closing_cash": "165870.43",
+  "realised_fx_bridge_complete": true,
+  "bank_carrying_values_complete": true,
+  "terminal_valuation_complete": true,
+  "interim_revaluation_complete": false,
+  "monetary_advance_policy": "Refundable synthetic advances and unused credits treated as monetary; confirm before final certification.",
+  "sha256": {
+    "customer_realised_fx.csv": "8655184d3b53f47442dc889e5347e8db5e991afd4fd8a2a402580d62b7b02e8b",
+    "customer_open_carrying_values.csv": "9617f236e14a6b9c6b0dcf140631d668b0a9327bf376350d0bb81e078ae973bb",
+    "supplier_realised_fx.csv": "b411cb775dae6f47d0994812c1a8235a65af4894d67414f2ec3a53e2f42444da",
+    "supplier_open_carrying_values.csv": "abf43ad6610e3561fd8810c429cf3d6c67a95820417a038b9af8973fbb3fd57f",
+    "bank_fx_carrying_events.csv": "112a743f02de4be7bfbc5a0e5d5cb06c3b1393f492a43ad9b96d648f369edbfc",
+    "closing_fx_valuation.csv": "b53acf92285339f9b92ae252ae9e72280091445732cb4b5ca94c2b62deef9d4e"
+  },
+  "baseline_unchanged": true,
+  "fx_integration_complete": false,
+  "ageing_realism_approved": false,
+  "capital_calibrated": false,
+  "learning_generation_ready": false,
+  "database_loaded": false,
+  "scope": "Historical document carrying and proportional settlements, cash disposal WAC, and final-date monetary revaluation, including full GBP+FX control-balance targets. Terminal net gain excludes already-realised bank gains. No monthly or annual interim revaluation journals, GL or SQL posting. Refundable advances and unused credits modelled as monetary. Do not load."
+}

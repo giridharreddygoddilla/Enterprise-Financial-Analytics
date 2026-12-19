@@ -43,3 +43,7 @@ desktop.ini
 *.log
 *.zip
 *.bak
+
+# PostgreSQL database backups
+/data/backups/
+*.dump
